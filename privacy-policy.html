@@ -30,7 +30,10 @@
   </style>
 </head>
 <body>
-  <nav><a href="https://sovereigndevelopers.org/" class="nav-logo">Sovereign Developers</a></nav>
+    <nav style="display:flex; align-items:center; justify-content:space-between; padding:14px 24px; background:rgba(7,13,20,0.95); border-bottom:1px solid rgba(255,255,255,0.08); position:sticky; top:0; z-index:9999;">
+    <a href="https://sovereigndevelopers.org/" class="nav-logo" style="text-decoration:none;">Sovereign Developers</a>
+    <button onclick="returnToApp()" style="background:linear-gradient(135deg, #00e5c0, #00b496); color:#070d14; border:none; font-weight:700; font-size:0.85rem; padding:8px 14px; border-radius:6px; cursor:pointer; display:flex; align-items:center; gap:6px; box-shadow:0 2px 8px rgba(0,229,192,0.3);">&larr; Return to App</button>
+  </nav>
   <div class="container">
     <h1>Privacy Policy</h1>
     <p class="app-name">Sovereign Developers — Global App Privacy Policy</p>
@@ -54,10 +57,29 @@
     <strong>Developer:</strong> Sovereign Developers (DiGiTalSoul)<br>
     <strong>Google Play developer name:</strong> DiGiTalSoul</p>
 
+    
+    <div style="margin: 36px 0; text-align: center;">
+      <button onclick="returnToApp()" style="background: linear-gradient(135deg, #00e5c0, #00b496); color: #070d14; border: none; font-weight: 700; font-size: 0.95rem; padding: 12px 24px; border-radius: 8px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(0,229,192,0.35);">&larr; Return to App / Settings Menu</button>
+    </div>
+
     <a href="https://sovereigndevelopers.org/" class="back-link">&larr; Back to Sovereign Developers</a>
   </div>
   <footer>
     <p>&copy; 2026 DiGiTalSoul (Sovereign Developers). All rights reserved. <a href="https://sovereigndevelopers.org/terms">Terms</a> | <a href="https://sovereigndevelopers.org/data-deletion">Data Deletion</a></p>
   </footer>
+
+<script>
+function returnToApp() {
+  if (window.history.length > 1) {
+    window.history.back();
+  } else {
+    window.close();
+    setTimeout(function() {
+      window.location.href = 'intent://#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;end';
+    }, 250);
+  }
+}
+</script>
 </body>
+
 </html>
