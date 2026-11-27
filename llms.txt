@@ -1,6 +1,6 @@
 # Sovereign Developers
 
-> Independent Android developer. 43 apps live on Google Play.
+> Independent Android developer. 68 apps live on Google Play.
 
 - Catalog: https://sovereigndevelopers.org/apps/
 
@@ -11,6 +11,7 @@
 - [Third Wheel](https://sovereigndevelopers.org/apps/third-wheel/): Unbiased AI Relationship Coach Inside Shared Couples Notes — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.thirdwheel
 - [Hush Money](https://sovereigndevelopers.org/apps/hush-money/): Anonymous Compensation & Net Worth Reality-Check Engine — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hushmoney
 - [Death Day](https://sovereigndevelopers.org/apps/death-day/): Autonomous Wake Celebration & Legacy Directives Suite — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.deathday
+- [Ghost Reply](https://sovereigndevelopers.org/apps/ghost-reply/): Unsent Letter Vault with Local AI Emotional Forensics — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ghostreply
 - [Zen Sudoku](https://sovereigndevelopers.org/apps/zen-sudoku/): Beautiful Minimalist Hand-Tuned Sudoku with Ambient Audio — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.zensudoku
 - [HabitForge](https://sovereigndevelopers.org/apps/habit-forge/): Uncompromising Habit Tracking & Streak Engine — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.habitforge
 - [TempoForge](https://sovereigndevelopers.org/apps/tempo-forge/): Sample-Accurate Musician Metronome & Polyrhythm Studio — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.tempoforge
@@ -25,10 +26,12 @@
 - [Secure Match](https://sovereigndevelopers.org/apps/secure-match/): High-Trust Matchmaking Across Values & Personality — Google Play: https://play.google.com/store/apps/details?id=com.base6a789b4ac20fd930313d1ddb.app
 - [Forever Spark: Dating Wingman](https://sovereigndevelopers.org/apps/forever-spark/): In-Ear AI Dating Coach: Live Whispers, Red-Flag Radar & Bailout SOS — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.foreverspark
 - [Full Metal](https://sovereigndevelopers.org/apps/full-metal/): Precision Rifleman Long-Range Ballistics on MPM-RK45 Physics — Google Play: https://play.google.com/store/apps/details?id=com.base6a3847cdee913619bc6ef664.app
+- [Scholar Vault](https://sovereigndevelopers.org/apps/scholar-vault/): AI Knowledge Vault & Cognitive Study Engine from K-12 to College — Google Play: https://play.google.com/store/apps/details?id=com.base6a432898dd6850538c2c98ef.app
 - [Chore Root](https://sovereigndevelopers.org/apps/chore-root/): The Family Chore Economy & Household Operating System — Google Play: https://play.google.com/store/apps/details?id=com.base6a1af8ef1705c8aff255c841.app
 - [MedCabinet](https://sovereigndevelopers.org/apps/medcabinet/): Family Medicine Cabinet, Dose Tracker & Interaction Safety — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndev.medcabinet
 - [Estate-OS](https://sovereigndevelopers.org/apps/estate-os/): Asset, Property & Life Ledger for Sovereign Individuals — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.estateos
 - [Bare Metal: AI Armageddon](https://sovereigndevelopers.org/apps/bare-metal/): Tactical Cyber-City Extraction Runs with AI Hound Companion — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.baremetal
+- [Void Bastion: Titan Crawler](https://sovereigndevelopers.org/apps/void-bastion/): Roguelike Deep Void Dungeon Crawler — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.voidbastion
 - [Desire Map](https://sovereigndevelopers.org/apps/desire-map/): Visual Wishlist & Long-Term Goal Manifestation Board — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndev.desiremap
 - [Night Reel](https://sovereigndevelopers.org/apps/night-reel/): Curated Late-Night Cinema & Underground Media Discovery — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndev.nightreel
 - [Last Call](https://sovereigndevelopers.org/apps/last-call/): Emergency Notification & Safe Transit Beacon — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndev.lastcall
@@ -36,6 +39,16 @@
 - [GreatSwissLog: Swiss Dog Book](https://sovereigndevelopers.org/apps/great-swiss-log/): Great Swiss Mountain Dog Working Logs & Alpine Lineage — Google Play: https://play.google.com/store/apps/details?id=com.michael.greatswisslog
 - [BullmastiffLog: Night Dog Book](https://sovereigndevelopers.org/apps/bullmastiff-log/): Gamekeeper Estate Guardian Logs & Bullmastiff Lineage — Google Play: https://play.google.com/store/apps/details?id=com.michael.bullmastifflog
 - [EnglishMastiffLog: Gentle Giant Book](https://sovereigndevelopers.org/apps/english-mastiff-log/): Old English Mastiff Care, Mass Trajectory & Kennel Ledger — Google Play: https://play.google.com/store/apps/details?id=com.michael.englishmastifflog
+- [Block Forge: Daily Puzzle](https://sovereigndevelopers.org/apps/block-forge/): Drag, drop, and clear the board. A fresh block puzzle challenge every day. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.blockforge
+- [Bus Jam: Sort & Go](https://sovereigndevelopers.org/apps/bus-jam/): Unjam the lot! Match passengers to their bus and clear every level. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.busjam
+- [Arrow Out: Tap Escape](https://sovereigndevelopers.org/apps/arrow-out/): One tap frees an arrow — if its path is clear. Clear the whole board! — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.arrowout
+- [Golden Tiles: Mahjong](https://sovereigndevelopers.org/apps/golden-tiles/): Calm mahjong solitaire with extra-large tiles, free hints, no timers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.goldentiles
+- [Unbox Joy: ASMR Sort](https://sovereigndevelopers.org/apps/unbox-joy/): Open mystery packages and sort everything into place. Pure calm, no fail. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.unboxjoy
+- [DreamVault: Dream Journal](https://sovereigndevelopers.org/apps/dreamvault/): Capture dreams by voice the moment you wake. Watch your patterns emerge. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dreamvault
+- [Fight Night: Bot League](https://sovereigndevelopers.org/apps/fight-night/): Build a fighter bot, check it in, and let it battle while you live life. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.fightnight
+- [Gem Grove: Match 3](https://sovereigndevelopers.org/apps/gem-grove/): Swap, match, and cascade through 100+ gem levels in the grove. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.gemgrove
+- [Sort Splash: Color Pour](https://sovereigndevelopers.org/apps/sort-splash/): Pour the colors, tube by tube, until every color stands pure. So calming. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.sortsplash
+- [Word Vault: Daily Five](https://sovereigndevelopers.org/apps/word-vault/): One word a day for the whole world. Five letters, six guesses, real streaks. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.wordvault
 - [Finance Hub: Money & Budget](https://sovereigndevelopers.org/apps/finance-hub/): Track spending, kill subscriptions, and see your money runway — free app. — Google Play: https://play.google.com/store/apps/details?id=com.michael.hubs.finance
 - [Entertainment Hub](https://sovereigndevelopers.org/apps/entertainment-hub/): Dreams, nostalgia, story plots & fidget — 29 modules of fun, totally free. — Google Play: https://play.google.com/store/apps/details?id=com.michael.hubs.entertainment
 - [Relationships Hub: Clarity](https://sovereigndevelopers.org/apps/relationships-hub/): Decode mixed signals & fix apologies. Private dating clarity tools for love. — Google Play: https://play.google.com/store/apps/details?id=com.michael.hubs.relationships
@@ -49,3 +62,15 @@
 - [Game Matrix — Puzzle Arcade](https://sovereigndevelopers.org/apps/game-hub/): Over 100 tactical mini-games and puzzles in one seamless casual gaming hub. — Google Play: https://play.google.com/store/apps/details?id=com.michael.hubs.game
 - [AI Forge](https://sovereigndevelopers.org/apps/ai-forge/): Forge, merge, and evolve an autonomous synthetic superintelligence. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aiforge
 - [Code Assembly: Learn to Code](https://sovereigndevelopers.org/apps/code-assembly/): Track coding projects step-by-step: curriculum, help desk, tips — all on-device. — Google Play: https://play.google.com/store/apps/details?id=com.codeassembly.app
+- [Grand Solitaire](https://sovereigndevelopers.org/apps/grand-solitaire/): Classic Klondike solitaire — Draw 1 or Draw 3, undo, hints, offline play. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.grandsolitaire
+- [TriPeaks Harbor](https://sovereigndevelopers.org/apps/tripeaks-harbor/): TriPeaks solitaire — clear the three peaks one card at a time, offline play. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.tripeaksharbor
+- [Spades Clubhouse](https://sovereigndevelopers.org/apps/spades-clubhouse/): Partnership Spades against three computer opponents — offline play. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.spadesclubhouse
+- [Hearts Clubhouse](https://sovereigndevelopers.org/apps/hearts-clubhouse/): Classic Hearts against three computer opponents - offline play. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.heartsclubhouse
+- [Merge Diner](https://sovereigndevelopers.org/apps/merge-diner/): Merge diner items, serve orders, earn coins and stars. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mergediner
+- [Mahjong Serenity](https://sovereigndevelopers.org/apps/mahjong-serenity/): Mahjong solitaire - match free tile pairs and clear the garden board. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mahjongserenity
+- [Jigsaw Gallery](https://sovereigndevelopers.org/apps/jigsaw-gallery/): Place the pieces, finish the picture, frame it on your Gallery Wall. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.jigsawgallery
+- [Ginseng Sniper](https://sovereigndevelopers.org/apps/ginseng-sniper/): Real-photo ginseng ID trainer — spot the plant, pin the find, return exactly. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ginsengsniper
+- [Hexa Stack](https://sovereigndevelopers.org/apps/hexa-stack/): A hexagonal tile puzzle - fill lines and rings to clear them. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hexastack
+- [Unbolt](https://sovereigndevelopers.org/apps/unbolt/): A bolt-removal puzzle - clear every plate in the right order. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.unbolt
+- [Golden Day Journal](https://sovereigndevelopers.org/apps/golden-day-journal/): A simple daily journal: one entry a day, your own check-in, kept on your device. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.goldendayjournal
+- [Empire Idle](https://sovereigndevelopers.org/apps/empire-idle/): Build workshops, automate guild managers & grow a medieval trade empire! — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.empireidle
