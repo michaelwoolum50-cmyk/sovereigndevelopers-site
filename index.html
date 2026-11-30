@@ -58,7 +58,7 @@
     /* Ambient Lighting Glows */
     .glow-cyan {
       position: absolute;
-      width: 600px;
+      width: min(600px, 90vw);
       height: 600px;
       background: radial-gradient(circle, rgba(0, 229, 192, 0.08) 0%, transparent 70%);
       top: -100px;
@@ -70,7 +70,7 @@
 
     .glow-purple {
       position: absolute;
-      width: 700px;
+      width: min(700px, 95vw);
       height: 700px;
       background: radial-gradient(circle, rgba(139, 92, 246, 0.07) 0%, transparent 70%);
       top: 30%;
@@ -1080,10 +1080,19 @@
     @media (max-width: 768px) {
       header.site-header { padding: 12px 18px; }
       .nav-links { display: none; }
-      .metrics-strip { grid-template-columns: 1fr; }
+      main { padding: 32px 16px 64px; }
+      .hero-title { font-size: clamp(2.5rem, 11vw, 4.5rem); letter-spacing: 1px; }
+      .hero-title .gradient-text { letter-spacing: 1px; }
+      .badge-pill { flex-wrap: wrap; justify-content: center; max-width: 100%; }
+      .hero-chip-ghost { height: 55%; opacity: 0.35; }
+      .metrics-strip { grid-template-columns: minmax(0, 1fr); padding: 28px 20px; }
       .footer-inner { grid-template-columns: 1fr; }
-      .featured-grid { grid-template-columns: 1fr; }
-      .apps-grid { grid-template-columns: 1fr; }
+      .featured-grid { grid-template-columns: minmax(0, 1fr); }
+      .apps-grid { grid-template-columns: minmax(0, 1fr); }
+      .arch-grid { grid-template-columns: minmax(0, 1fr); }
+      .app-card, .featured-card, .arch-card { min-width: 0; }
+      .arch-section { padding: 36px 20px; }
+      .whop-card { padding: 32px 22px; }
     }
 
     /* $HOPE Charity Coin Section */
