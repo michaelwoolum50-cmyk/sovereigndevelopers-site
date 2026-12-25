@@ -1,6 +1,6 @@
 # Sovereign Developers
 
-> Independent Android developer. 68 apps live on Google Play.
+> Independent Android developer. 73 apps live on Google Play.
 
 - Catalog: https://sovereigndevelopers.org/apps/
 
@@ -15,7 +15,7 @@
 - [Zen Sudoku](https://sovereigndevelopers.org/apps/zen-sudoku/): Beautiful Minimalist Hand-Tuned Sudoku with Ambient Audio — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.zensudoku
 - [HabitForge](https://sovereigndevelopers.org/apps/habit-forge/): Uncompromising Habit Tracking & Streak Engine — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.habitforge
 - [TempoForge](https://sovereigndevelopers.org/apps/tempo-forge/): Sample-Accurate Musician Metronome & Polyrhythm Studio — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.tempoforge
-- [OmniConvert](https://sovereigndevelopers.org/apps/omni-convert/): Universal Multi-Unit & Currency Converter Without Ads — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.omniconvert
+- [OmniConvert](https://sovereigndevelopers.org/apps/omni-convert/): Universal Multi-Unit & Currency Converter — 450+ Offline Units — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.omniconvert
 - [ScanArmor](https://sovereigndevelopers.org/apps/scan-armor/): Hardened OCR Scanner & Document Security Vault — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.scanarmor
 - [Fidget: Calm Focus Toy](https://sovereigndevelopers.org/apps/fidget/): Sensory Haptic Focus Tools for Deep Work & Stress Relief — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndev.fidget
 - [Forever Us](https://sovereigndevelopers.org/apps/forever-us/): Family Legacy, Digital Soul & Milestone Memory Vault — Google Play: https://play.google.com/store/apps/details?id=com.base69d970d81cb16a6eee03a20b.app
@@ -25,6 +25,7 @@
 - [MultiMind](https://sovereigndevelopers.org/apps/multimind/): AI Journal & Evolving Mind Map — Google Play: https://play.google.com/store/apps/details?id=com.base6a5a99c2466cf344cccae3f9.app
 - [Secure Match](https://sovereigndevelopers.org/apps/secure-match/): High-Trust Matchmaking Across Values & Personality — Google Play: https://play.google.com/store/apps/details?id=com.base6a789b4ac20fd930313d1ddb.app
 - [Forever Spark: Dating Wingman](https://sovereigndevelopers.org/apps/forever-spark/): In-Ear AI Dating Coach: Live Whispers, Red-Flag Radar & Bailout SOS — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.foreverspark
+- [ACI Trainer: Train Your AI](https://sovereigndevelopers.org/apps/aci-trainer/): Artificial Career Intelligence & Autonomous University Simulation — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aci
 - [Full Metal](https://sovereigndevelopers.org/apps/full-metal/): Precision Rifleman Long-Range Ballistics on MPM-RK45 Physics — Google Play: https://play.google.com/store/apps/details?id=com.base6a3847cdee913619bc6ef664.app
 - [Scholar Vault](https://sovereigndevelopers.org/apps/scholar-vault/): AI Knowledge Vault & Cognitive Study Engine from K-12 to College — Google Play: https://play.google.com/store/apps/details?id=com.base6a432898dd6850538c2c98ef.app
 - [Chore Root](https://sovereigndevelopers.org/apps/chore-root/): The Family Chore Economy & Household Operating System — Google Play: https://play.google.com/store/apps/details?id=com.base6a1af8ef1705c8aff255c841.app
@@ -48,6 +49,7 @@
 - [Fight Night: Bot League](https://sovereigndevelopers.org/apps/fight-night/): Build a fighter bot, check it in, and let it battle while you live life. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.fightnight
 - [Gem Grove: Match 3](https://sovereigndevelopers.org/apps/gem-grove/): Swap, match, and cascade through 100+ gem levels in the grove. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.gemgrove
 - [Sort Splash: Color Pour](https://sovereigndevelopers.org/apps/sort-splash/): Pour the colors, tube by tube, until every color stands pure. So calming. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.sortsplash
+- [Neon Serpent: Snake Arena](https://sovereigndevelopers.org/apps/neon-serpent/): Grow long, coil around rivals, and harvest their light. Two-minute runs. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.neonserpent
 - [Word Vault: Daily Five](https://sovereigndevelopers.org/apps/word-vault/): One word a day for the whole world. Five letters, six guesses, real streaks. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.wordvault
 - [Finance Hub: Money & Budget](https://sovereigndevelopers.org/apps/finance-hub/): Track spending, kill subscriptions, and see your money runway — free app. — Google Play: https://play.google.com/store/apps/details?id=com.michael.hubs.finance
 - [Entertainment Hub](https://sovereigndevelopers.org/apps/entertainment-hub/): Dreams, nostalgia, story plots & fidget — 29 modules of fun, totally free. — Google Play: https://play.google.com/store/apps/details?id=com.michael.hubs.entertainment
@@ -70,7 +72,10 @@
 - [Mahjong Serenity](https://sovereigndevelopers.org/apps/mahjong-serenity/): Mahjong solitaire - match free tile pairs and clear the garden board. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mahjongserenity
 - [Jigsaw Gallery](https://sovereigndevelopers.org/apps/jigsaw-gallery/): Place the pieces, finish the picture, frame it on your Gallery Wall. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.jigsawgallery
 - [Ginseng Sniper](https://sovereigndevelopers.org/apps/ginseng-sniper/): Real-photo ginseng ID trainer — spot the plant, pin the find, return exactly. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ginsengsniper
+- [Deckforge](https://sovereigndevelopers.org/apps/deckforge/): Deck-building roguelite - draft cards, temper at the forge, clear 3 acts. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.deckforge
 - [Hexa Stack](https://sovereigndevelopers.org/apps/hexa-stack/): A hexagonal tile puzzle - fill lines and rings to clear them. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hexastack
 - [Unbolt](https://sovereigndevelopers.org/apps/unbolt/): A bolt-removal puzzle - clear every plate in the right order. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.unbolt
+- [Vibe](https://sovereigndevelopers.org/apps/vibe/): Browse 24 open-weight AI models — honest specs, memory math, starter prompts. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.vibe
 - [Golden Day Journal](https://sovereigndevelopers.org/apps/golden-day-journal/): A simple daily journal: one entry a day, your own check-in, kept on your device. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.goldendayjournal
+- [Perfect Gift](https://sovereigndevelopers.org/apps/perfect-gift/): Gift ideas, recipient profiles, countdowns and shortlists. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.perfectgift
 - [Empire Idle](https://sovereigndevelopers.org/apps/empire-idle/): Build workshops, automate guild managers & grow a medieval trade empire! — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.empireidle

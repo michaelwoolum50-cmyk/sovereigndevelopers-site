@@ -25,6 +25,7 @@ SITE = "https://sovereigndevelopers.org"
 DATA = ROOT / "apps" / "apps_data.json"
 BRAND = "Sovereign Developers"
 # Community links shown on every app page (leave "" to hide one).
+YOUTUBE_URL = "https://www.youtube.com/@sovereignibot"
 TELEGRAM_URL = "https://t.me/sovereignapps"
 MASTODON_URL = "https://mastodon.social/@sovereign_developers"
 BLUESKY_URL = "https://bsky.app/profile/sovereigndeveloper.bsky.social"
@@ -33,6 +34,8 @@ DISCORD_URL = ""
 
 def community_links():
   links = []
+  if YOUTUBE_URL:
+    links.append(f'<a href="{YOUTUBE_URL}" rel="noopener">YouTube</a>')
   if TELEGRAM_URL:
     links.append(f'<a href="{TELEGRAM_URL}" rel="noopener">Telegram</a>')
   if MASTODON_URL:
