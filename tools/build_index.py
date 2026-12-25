@@ -1,15 +1,50 @@
 #!/usr/bin/env python3
-"""Generate E:/neon-site/sovereigndevelopers-site/index.html with live apps/apps_data.json embedded."""
+"""Generate E:/neon-site/sovereigndevelopers-site/index.html from apps/apps_data.json.
+
+Honors NEON-01 through NEON-04:
+- HOPE & WHOP side-by-side at top (header + hero doors), trimmed echo everywhere else
+- Sweat • iBot • YouTube Coming Soon banner promoted directly below hero doors
+- Every Whop product card deep-linked to its own Whop product page + NEON-04 NFL VIP ladder
+- 4 art-backed high-contrast Sovereign Pillars matching the hero quantum core style
+- Whole live fleet rendered by default (all 74 reconciled Play apps), zero marquee, zero package IDs on public pages
+- Buttons everywhere, zero naked links, zero stale counts (48/27/68/69/$14.99 dead)
+"""
 import json
 from pathlib import Path
 
 REPO = Path(r"E:\neon-site\sovereigndevelopers-site")
-APPS_JSON = (REPO / "apps" / "apps_data.json").read_text(encoding="utf-8").strip()
-apps = json.loads(APPS_JSON)
-assert len(apps) == 73, f"Expected 73 apps, got {len(apps)}"
+raw_apps = json.loads((REPO / "apps" / "apps_data.json").read_text(encoding="utf-8"))
 
-for a in apps:
+# Reorder so Michael's flagship Vanguard apps lead the unified full grid cleanly
+VANGUARD_ORDER = [
+    "forever-spark", "forever-love", "forever-us", "full-metal",
+    "chore-root", "scholar-vault", "echo", "multimind",
+    "midnight-confession", "secure-match", "ibot-social", "ai-forge",
+    "parcel-ping",
+]
+rank = {aid: i for i, aid in enumerate(VANGUARD_ORDER)}
+ordered = sorted(raw_apps, key=lambda a: (0 if a["id"] in rank else 1, rank.get(a["id"], 999)))
+
+# Strip raw packageName from public embedded data (NEON-03 #4: no package strings on public pages)
+public_apps = []
+for a in ordered:
     assert a.get("playLink", "").startswith("https://play.google.com/store/apps/details?id="), a["id"]
+    item = {
+        "id": a["id"],
+        "name": a["name"],
+        "category": a["category"],
+        "subtitle": a["subtitle"],
+        "icon": a.get("thumb") or a["icon"],
+        "playLink": a["playLink"],
+        "tags": a.get("tags") or [],
+        "flagship": a["id"] in rank and a["id"] != "parcel-ping",
+    }
+    if a.get("demoLink"):
+        item["demoLink"] = a["demoLink"]
+    public_apps.append(item)
+
+LIVE_COUNT = len(public_apps)
+APPS_JSON = json.dumps(public_apps, separators=(",", ":"), ensure_ascii=False)
 
 HTML_TEMPLATE = r'''<!doctype html>
 <html lang="en" class="scroll-smooth">
@@ -17,9 +52,9 @@ HTML_TEMPLATE = r'''<!doctype html>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <title>Sovereign Developers — Autonomous AI Studio &amp; 73-App Fleet</title>
-  <meta name="description" content="Sovereign Developers is an autonomous AI fleet building real software at scale: 73 Android apps live on Google Play, Titan Crypto VIP on Whop, $HOPE charity coin, and the upcoming Sweat: Sector Zero &amp; iBot Social launch." />
-  <meta name="keywords" content="Sovereign Developers, DiGiTalSoul, AI Studio, Titan Crypto VIP, Whop, HOPE Coin, Sweat Sector Zero, iBot Social, Google Play Apps, Android Apps" />
+  <title>Sovereign Developers — Autonomous AI Studio | __LIVE_COUNT__ Live Google Play Apps</title>
+  <meta name="description" content="Sovereign Developers is an autonomous AI fleet building real software at scale: __LIVE_COUNT__ Android apps live on Google Play under DiGiTalSoul with more in review from a 149-listing account, Titan Crypto VIP on Whop, $HOPE charity coin, and Sweat × iBot Coming Soon." />
+  <meta name="keywords" content="Sovereign Developers, DiGiTalSoul, Autonomous AI Studio, Titan Crypto VIP, Whop, HOPE Charity Coin, Sweat Sector Zero, iBot Social, Google Play Apps, Android Apps" />
   <meta name="author" content="Sovereign Developers LLC" />
   <meta name="theme-color" content="#03050a" />
   <link rel="canonical" href="https://sovereigndevelopers.org/" />
@@ -27,15 +62,14 @@ HTML_TEMPLATE = r'''<!doctype html>
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sovereign Developers" />
   <meta property="og:title" content="Sovereign Developers — Autonomous AI Fleet Building Real Software" />
-  <meta property="og:description" content="73 live Google Play apps, Titan Crypto VIP on Whop, $HOPE for pediatric health, and the incoming Sweat × iBot × @sovereignibot launch." />
+  <meta property="og:description" content="__LIVE_COUNT__ Android apps live on Google Play (more in review across a 149-listing account), Titan Crypto VIP live on Whop, $HOPE for pediatric health, and Sweat × iBot × @sovereignibot Coming Soon." />
   <meta property="og:url" content="https://sovereigndevelopers.org/" />
   <meta property="og:image" content="https://sovereigndevelopers.org/static/hero-chip.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Sovereign Developers — Autonomous AI Studio" />
-  <meta name="twitter:description" content="73 live Google Play apps, Titan Crypto VIP on Whop, $HOPE charity coin, and Sweat × iBot Coming Soon." />
+  <meta name="twitter:description" content="__LIVE_COUNT__ live Google Play apps, Titan Crypto VIP on Whop, $HOPE charity coin, and Sweat × iBot Coming Soon." />
   <meta name="twitter:image" content="https://sovereigndevelopers.org/static/hero-chip.jpg" />
 
-  <!-- Fonts: Crisp 2027 Sculptural AI Studio Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -43,8 +77,7 @@ HTML_TEMPLATE = r'''<!doctype html>
   <style>
     :root {
       --bg-void: #03050a;
-      --bg-deep: #060a14;
-      --bg-surface: rgba(10, 17, 31, 0.8);
+      --bg-surface: rgba(10, 17, 31, 0.84);
       --bg-surface-strong: rgba(13, 21, 38, 0.94);
 
       --cyan: #00f0d8;
@@ -52,17 +85,16 @@ HTML_TEMPLATE = r'''<!doctype html>
       --ion: #38bdf8;
       --gold: #f5c542;
       --gold-hot: #ff9a2e;
-      --gold-glow: rgba(245, 197, 66, 0.36);
       --ember: #ff4d2e;
       --crimson: #ff1e56;
       --violet: #9b6dff;
       --emerald: #10b981;
 
-      --text-primary: #f4f7fb;
-      --text-secondary: #b6c4da;
-      --text-muted: #8698b4;
+      --text-primary: #f6f9fe;
+      --text-secondary: #cdd8e9;
+      --text-muted: #98a9c4;
 
-      --border-subtle: rgba(255, 255, 255, 0.09);
+      --border-subtle: rgba(255, 255, 255, 0.1);
       --border-cyan: rgba(0, 240, 216, 0.34);
       --border-gold: rgba(245, 197, 66, 0.38);
 
@@ -86,7 +118,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     html {
       background: var(--bg-void);
       color: var(--text-primary);
-      scroll-padding-top: 84px;
+      scroll-padding-top: 82px;
       -webkit-text-size-adjust: 100%;
     }
 
@@ -129,7 +161,7 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .orb-cyan {
       width: min(680px, 95vw);
-      height: 540px;
+      height: 520px;
       top: -190px;
       left: -80px;
       background: radial-gradient(circle, rgba(0, 240, 216, 0.24), transparent 70%);
@@ -137,19 +169,19 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .orb-gold {
       width: min(560px, 90vw);
-      height: 480px;
+      height: 460px;
       top: -130px;
       right: -120px;
       background: radial-gradient(circle, rgba(245, 197, 66, 0.16), transparent 70%);
     }
 
     .orb-ember {
-      width: min(640px, 95vw);
+      width: min(680px, 95vw);
       height: 520px;
-      top: 620px;
+      top: 560px;
       left: 50%;
       transform: translateX(-50%);
-      background: radial-gradient(circle, rgba(255, 77, 46, 0.15), rgba(155, 109, 255, 0.08) 45%, transparent 72%);
+      background: radial-gradient(circle, rgba(255, 77, 46, 0.16), rgba(155, 109, 255, 0.09) 45%, transparent 72%);
     }
 
     .cosmos-grain {
@@ -166,10 +198,10 @@ HTML_TEMPLATE = r'''<!doctype html>
       height: 100%;
       z-index: 0;
       pointer-events: none;
-      opacity: 0.52;
+      opacity: 0.5;
     }
 
-    /* Pointer-Tracking Specular Card Highlight */
+    /* Specular Pointer Highlight */
     .glow-card {
       --mx: 50%;
       --my: 50%;
@@ -203,7 +235,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       gap: 8px;
       min-height: 44px;
       max-width: 100%;
-      padding: 11px 19px;
+      padding: 11px 18px;
       border-radius: 12px;
       font-family: var(--font-heading);
       font-size: 0.875rem;
@@ -236,93 +268,73 @@ HTML_TEMPLATE = r'''<!doctype html>
       pointer-events: none;
     }
 
-    .btn:hover::after {
-      transform: translateX(125%);
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
-
-    .btn:active {
-      transform: translateY(0) scale(0.985);
-    }
-
-    .btn:focus-visible {
-      outline: 2px solid var(--cyan);
-      outline-offset: 2px;
-    }
+    .btn:hover::after { transform: translateX(125%); }
+    .btn:hover { transform: translateY(-2px); }
+    .btn:active { transform: translateY(0) scale(0.985); }
+    .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
 
     .btn-cyan {
       background: linear-gradient(135deg, #00f0d8 0%, #22c1f1 100%);
       color: #030712;
-      box-shadow: 0 6px 26px rgba(0, 240, 216, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.42);
+      box-shadow: 0 6px 24px rgba(0, 240, 216, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.42);
     }
 
-    .btn-cyan:hover {
-      box-shadow: 0 10px 34px rgba(0, 240, 216, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.55);
-    }
+    .btn-cyan:hover { box-shadow: 0 10px 32px rgba(0, 240, 216, 0.52); }
 
     .btn-whop {
       background: linear-gradient(135deg, #0ea5e9 0%, #00f0d8 100%);
       color: #030712;
-      box-shadow: 0 6px 26px rgba(14, 165, 233, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.42);
+      box-shadow: 0 6px 24px rgba(14, 165, 233, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.42);
     }
 
-    .btn-whop:hover {
-      box-shadow: 0 10px 36px rgba(0, 240, 216, 0.52);
-    }
+    .btn-whop:hover { box-shadow: 0 10px 34px rgba(0, 240, 216, 0.52); }
 
     .btn-hope {
       background: linear-gradient(135deg, #f5c542 0%, #ff9a2e 100%);
       color: #090602;
-      box-shadow: 0 6px 26px rgba(245, 197, 66, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      box-shadow: 0 6px 24px rgba(245, 197, 66, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.45);
     }
 
-    .btn-hope:hover {
-      box-shadow: 0 10px 36px rgba(245, 197, 66, 0.58);
-    }
+    .btn-hope:hover { box-shadow: 0 10px 34px rgba(245, 197, 66, 0.58); }
 
     .btn-youtube {
       background: linear-gradient(135deg, #ff1e56 0%, #ff5722 100%);
       color: #ffffff;
-      box-shadow: 0 8px 30px rgba(255, 30, 86, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+      box-shadow: 0 8px 28px rgba(255, 30, 86, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.32);
     }
 
-    .btn-youtube:hover {
-      box-shadow: 0 12px 40px rgba(255, 30, 86, 0.65);
-    }
+    .btn-youtube:hover { box-shadow: 0 12px 38px rgba(255, 30, 86, 0.65); }
 
     .btn-glass {
-      background: rgba(255, 255, 255, 0.055);
-      border-color: rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.16);
       color: var(--text-primary);
       backdrop-filter: blur(12px);
     }
 
     .btn-glass:hover {
-      background: rgba(0, 240, 216, 0.12);
-      border-color: rgba(0, 240, 216, 0.46);
+      background: rgba(0, 240, 216, 0.13);
+      border-color: rgba(0, 240, 216, 0.48);
       color: #ffffff;
       box-shadow: 0 6px 22px rgba(0, 240, 216, 0.18);
     }
 
     .btn-glass-gold {
-      background: rgba(245, 197, 66, 0.085);
-      border-color: rgba(245, 197, 66, 0.38);
+      background: rgba(245, 197, 66, 0.09);
+      border-color: rgba(245, 197, 66, 0.4);
       color: #fde68a;
     }
 
     .btn-glass-gold:hover {
-      background: rgba(245, 197, 66, 0.18);
+      background: rgba(245, 197, 66, 0.2);
       border-color: var(--gold);
       color: #ffffff;
       box-shadow: 0 6px 24px rgba(245, 197, 66, 0.26);
     }
 
     .btn-outline-cyan {
-      background: rgba(0, 240, 216, 0.065);
-      border-color: rgba(0, 240, 216, 0.38);
+      background: rgba(0, 240, 216, 0.075);
+      border-color: rgba(0, 240, 216, 0.4);
       color: var(--cyan);
     }
 
@@ -346,16 +358,14 @@ HTML_TEMPLATE = r'''<!doctype html>
       border-radius: 14px;
     }
 
-    .btn svg {
-      flex-shrink: 0;
-    }
+    .btn svg { flex-shrink: 0; }
 
     /* Sticky Top Command Header */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 120;
-      background: rgba(3, 5, 10, 0.86);
+      background: rgba(3, 5, 10, 0.88);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -378,8 +388,8 @@ HTML_TEMPLATE = r'''<!doctype html>
       text-decoration: none;
       padding: 5px 11px 5px 5px;
       border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      background: rgba(255, 255, 255, 0.035);
       transition: border-color 0.2s, background 0.2s;
       flex-shrink: 0;
     }
@@ -449,8 +459,8 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .nav-pill:hover {
       color: #ffffff;
-      background: rgba(255, 255, 255, 0.06);
-      border-color: rgba(255, 255, 255, 0.13);
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.14);
     }
 
     .nav-pill .dot-hot {
@@ -461,7 +471,6 @@ HTML_TEMPLATE = r'''<!doctype html>
       box-shadow: 0 0 8px var(--ember);
     }
 
-    /* THE TWO HEADLINE DOORS — ALWAYS SIDE BY SIDE AT TOP */
     .headline-doors-bar {
       display: flex;
       align-items: center;
@@ -483,22 +492,20 @@ HTML_TEMPLATE = r'''<!doctype html>
       z-index: 2;
       max-width: 1380px;
       margin: 0 auto;
-      padding: 26px 20px 92px;
+      padding: 20px 20px 88px;
     }
 
-    /* ================= HERO SECTION ================= */
+    /* ================= HERO SECTION (COMPACT SO COMING SOON RISES IMMEDIATELY BELOW DOORS) ================= */
     .hero {
       position: relative;
-      padding: 20px 0 54px;
+      padding: 12px 0 34px;
       display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      gap: 42px;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: 36px;
       align-items: center;
     }
 
-    .hero-left {
-      min-width: 0;
-    }
+    .hero-left { min-width: 0; }
 
     .telemetry-pill {
       display: inline-flex;
@@ -507,15 +514,15 @@ HTML_TEMPLATE = r'''<!doctype html>
       gap: 9px;
       padding: 7px 14px;
       border-radius: 999px;
-      background: rgba(0, 240, 216, 0.075);
-      border: 1px solid rgba(0, 240, 216, 0.28);
+      background: rgba(0, 240, 216, 0.08);
+      border: 1px solid rgba(0, 240, 216, 0.3);
       font-family: var(--font-mono);
       font-size: 0.72rem;
       font-weight: 600;
       letter-spacing: 0.07em;
       text-transform: uppercase;
       color: var(--cyan);
-      margin-bottom: 18px;
+      margin-bottom: 14px;
       max-width: 100%;
     }
 
@@ -536,12 +543,12 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .hero-title {
       font-family: var(--font-tech);
-      font-size: clamp(2.55rem, 5.4vw, 4.95rem);
+      font-size: clamp(2.45rem, 5.1vw, 4.7rem);
       font-weight: 700;
-      line-height: 0.96;
+      line-height: 0.95;
       letter-spacing: -0.015em;
       color: #ffffff;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
       text-transform: uppercase;
       overflow-wrap: break-word;
     }
@@ -554,29 +561,26 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .hero-lead {
-      font-size: clamp(1rem, 1.45vw, 1.16rem);
+      font-size: clamp(0.99rem, 1.4vw, 1.13rem);
       color: var(--text-secondary);
       max-width: 620px;
-      line-height: 1.65;
-      margin-bottom: 26px;
+      line-height: 1.62;
+      margin-bottom: 22px;
     }
 
-    .hero-lead strong {
-      color: #ffffff;
-      font-weight: 600;
-    }
+    .hero-lead strong { color: #ffffff; font-weight: 600; }
 
-    /* TOP DUAL HEADLINE DOORWAY CARDS — WHOP + $HOPE SIDE BY SIDE */
+    /* TOP DUAL HEADLINE DOORS — WHOP + $HOPE SIDE BY SIDE, CLEAN 1-BUTTON FOCUS (NO ECHO) */
     .dual-doors {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
-      margin-bottom: 20px;
+      margin-bottom: 16px;
     }
 
     .door-card {
-      border-radius: 20px;
-      padding: 20px;
+      border-radius: 18px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -585,42 +589,34 @@ HTML_TEMPLATE = r'''<!doctype html>
       border: 1px solid var(--border-subtle);
       background: var(--bg-surface);
       backdrop-filter: blur(18px);
-      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+      transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.26s ease, box-shadow 0.26s ease;
       min-width: 0;
     }
 
-    .door-card:hover {
-      transform: translateY(-4px);
-    }
+    .door-card:hover { transform: translateY(-3px); }
 
     .door-card-whop {
-      border-color: rgba(0, 240, 216, 0.34);
-      background: linear-gradient(145deg, rgba(14, 165, 233, 0.14) 0%, rgba(7, 13, 25, 0.92) 60%);
-      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(0, 240, 216, 0.28);
+      border-color: rgba(0, 240, 216, 0.36);
+      background: linear-gradient(145deg, rgba(14, 165, 233, 0.14) 0%, rgba(7, 13, 25, 0.94) 62%);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(0, 240, 216, 0.28);
     }
 
-    .door-card-whop:hover {
-      border-color: var(--cyan);
-      box-shadow: 0 16px 44px rgba(0, 240, 216, 0.2);
-    }
+    .door-card-whop:hover { border-color: var(--cyan); box-shadow: 0 16px 42px rgba(0, 240, 216, 0.2); }
 
     .door-card-hope {
-      border-color: rgba(245, 197, 66, 0.38);
-      background: linear-gradient(145deg, rgba(245, 197, 66, 0.14) 0%, rgba(12, 10, 18, 0.92) 62%);
-      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(245, 197, 66, 0.3);
+      border-color: rgba(245, 197, 66, 0.4);
+      background: linear-gradient(145deg, rgba(245, 197, 66, 0.14) 0%, rgba(12, 10, 18, 0.94) 62%);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(245, 197, 66, 0.32);
     }
 
-    .door-card-hope:hover {
-      border-color: var(--gold);
-      box-shadow: 0 16px 44px rgba(245, 197, 66, 0.22);
-    }
+    .door-card-hope:hover { border-color: var(--gold); box-shadow: 0 16px 42px rgba(245, 197, 66, 0.22); }
 
     .door-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     .door-kicker {
@@ -646,41 +642,33 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .door-card-whop .door-badge {
-      background: rgba(0, 240, 216, 0.14);
+      background: rgba(0, 240, 216, 0.15);
       color: var(--cyan);
-      border: 1px solid rgba(0, 240, 216, 0.3);
+      border: 1px solid rgba(0, 240, 216, 0.32);
     }
 
     .door-card-hope .door-badge {
-      background: rgba(245, 197, 66, 0.15);
+      background: rgba(245, 197, 66, 0.16);
       color: var(--gold);
-      border: 1px solid rgba(245, 197, 66, 0.35);
+      border: 1px solid rgba(245, 197, 66, 0.36);
     }
 
     .door-title {
       font-family: var(--font-heading);
-      font-size: 1.24rem;
+      font-size: 1.2rem;
       font-weight: 700;
       color: #ffffff;
       line-height: 1.2;
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
     .door-desc {
-      font-size: 0.84rem;
+      font-size: 0.85rem;
       color: var(--text-secondary);
-      line-height: 1.52;
+      line-height: 1.5;
     }
 
-    .door-actions {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .door-actions .btn {
-      width: 100%;
-    }
+    .door-card .btn { width: 100%; }
 
     .hero-sub-actions {
       display: flex;
@@ -701,12 +689,12 @@ HTML_TEMPLATE = r'''<!doctype html>
     .core-stage {
       position: relative;
       width: 100%;
-      max-width: 480px;
-      border-radius: 26px;
-      padding: 18px;
-      background: linear-gradient(160deg, rgba(14, 24, 44, 0.88) 0%, rgba(5, 9, 18, 0.95) 100%);
-      border: 1px solid rgba(0, 240, 216, 0.26);
-      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65), 0 0 60px rgba(0, 240, 216, 0.11);
+      max-width: 460px;
+      border-radius: 24px;
+      padding: 16px;
+      background: linear-gradient(160deg, rgba(14, 24, 44, 0.9) 0%, rgba(5, 9, 18, 0.96) 100%);
+      border: 1px solid rgba(0, 240, 216, 0.28);
+      box-shadow: 0 26px 76px rgba(0, 0, 0, 0.65), 0 0 56px rgba(0, 240, 216, 0.11);
       overflow: hidden;
     }
 
@@ -714,7 +702,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       content: '';
       position: absolute;
       inset: -1px;
-      border-radius: 26px;
+      border-radius: 24px;
       padding: 1px;
       background: linear-gradient(135deg, rgba(0, 240, 216, 0.52), rgba(56, 189, 248, 0.08) 45%, rgba(245, 197, 66, 0.44));
       -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -732,7 +720,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       color: var(--text-muted);
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .core-hud-live {
@@ -754,9 +742,9 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .core-image-wrap {
       position: relative;
-      border-radius: 18px;
+      border-radius: 16px;
       overflow: hidden;
-      aspect-ratio: 4 / 3.4;
+      aspect-ratio: 4 / 3.15;
       background: #04070e;
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
@@ -786,20 +774,20 @@ HTML_TEMPLATE = r'''<!doctype html>
     .core-telemetry-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      margin-top: 14px;
+      gap: 9px;
+      margin-top: 12px;
     }
 
     .core-stat {
-      background: rgba(255, 255, 255, 0.035);
-      border: 1px solid rgba(255, 255, 255, 0.075);
-      border-radius: 14px;
-      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 13px;
+      padding: 10px 13px;
     }
 
     .core-stat-val {
       font-family: var(--font-tech);
-      font-size: 1.65rem;
+      font-size: 1.55rem;
       font-weight: 700;
       line-height: 1;
       color: #ffffff;
@@ -812,31 +800,31 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .core-stat-lbl {
       font-family: var(--font-mono);
-      font-size: 0.64rem;
+      font-size: 0.63rem;
       color: var(--text-muted);
       letter-spacing: 0.06em;
       text-transform: uppercase;
     }
 
-    /* ================= MAJOR FOCAL BANNER: SWEAT • iBOT • YOUTUBE ================= */
+    /* ================= PROMOTED #2 FOCAL BANNER: SWEAT • iBOT • YOUTUBE COMING SOON ================= */
     .launch-banner {
       position: relative;
-      margin: 12px 0 84px;
+      margin: 4px 0 82px;
       border-radius: var(--radius-xl);
       padding: 2px;
       background: linear-gradient(125deg, var(--ember) 0%, var(--gold) 32%, var(--cyan) 68%, var(--violet) 100%);
-      box-shadow: 0 28px 90px rgba(0, 0, 0, 0.72), 0 0 80px rgba(255, 77, 46, 0.16), 0 0 60px rgba(0, 240, 216, 0.12);
+      box-shadow: 0 28px 90px rgba(0, 0, 0, 0.72), 0 0 80px rgba(255, 77, 46, 0.18), 0 0 60px rgba(0, 240, 216, 0.12);
     }
 
     .launch-banner-inner {
       position: relative;
       border-radius: calc(var(--radius-xl) - 2px);
       background:
-        radial-gradient(ellipse 75% 65% at 15% 15%, rgba(255, 30, 86, 0.18), transparent 62%),
+        radial-gradient(ellipse 75% 65% at 15% 15%, rgba(255, 30, 86, 0.19), transparent 62%),
         radial-gradient(ellipse 65% 60% at 85% 25%, rgba(0, 240, 216, 0.16), transparent 62%),
-        radial-gradient(ellipse 60% 50% at 50% 100%, rgba(245, 197, 66, 0.1), transparent 70%),
+        radial-gradient(ellipse 60% 50% at 50% 100%, rgba(245, 197, 66, 0.11), transparent 70%),
         #060913;
-      padding: clamp(22px, 4vw, 46px);
+      padding: clamp(22px, 3.8vw, 44px);
       overflow: hidden;
     }
 
@@ -857,13 +845,11 @@ HTML_TEMPLATE = r'''<!doctype html>
       z-index: 2;
       display: grid;
       grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      gap: 34px;
+      gap: 32px;
       align-items: center;
     }
 
-    .launch-copy {
-      min-width: 0;
-    }
+    .launch-copy { min-width: 0; }
 
     .launch-eyebrow {
       display: inline-flex;
@@ -872,15 +858,15 @@ HTML_TEMPLATE = r'''<!doctype html>
       gap: 9px;
       padding: 7px 14px;
       border-radius: 999px;
-      background: rgba(255, 30, 86, 0.14);
-      border: 1px solid rgba(255, 77, 46, 0.5);
+      background: rgba(255, 30, 86, 0.16);
+      border: 1px solid rgba(255, 77, 46, 0.55);
       font-family: var(--font-mono);
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: #ff9a85;
-      margin-bottom: 16px;
+      color: #ffab98;
+      margin-bottom: 14px;
       max-width: 100%;
     }
 
@@ -896,7 +882,7 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .launch-headline {
       font-family: var(--font-tech);
-      font-size: clamp(2.15rem, 4.8vw, 4.1rem);
+      font-size: clamp(2.15rem, 4.7vw, 4.05rem);
       font-weight: 700;
       line-height: 0.98;
       letter-spacing: -0.01em;
@@ -905,14 +891,11 @@ HTML_TEMPLATE = r'''<!doctype html>
       text-transform: uppercase;
     }
 
-    .launch-headline .sep {
-      color: var(--gold);
-      margin: 0 3px;
-    }
+    .launch-headline .sep { color: var(--gold); margin: 0 3px; }
 
     .launch-status-line {
       font-family: var(--font-heading);
-      font-size: clamp(1.06rem, 2vw, 1.48rem);
+      font-size: clamp(1.06rem, 2vw, 1.46rem);
       font-weight: 700;
       background: linear-gradient(90deg, #ff7b54 0%, #f5c542 48%, #00f0d8 100%);
       -webkit-background-clip: text;
@@ -936,8 +919,8 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .pillar-box {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.09);
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.11);
       border-radius: 16px;
       padding: 14px 15px;
       backdrop-filter: blur(10px);
@@ -955,25 +938,25 @@ HTML_TEMPLATE = r'''<!doctype html>
       margin-bottom: 8px;
     }
 
-    .tag-soon { background: rgba(255, 77, 46, 0.18); color: #ff9a85; border: 1px solid rgba(255, 77, 46, 0.4); }
-    .tag-live { background: rgba(16, 185, 129, 0.16); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.35); }
-    .tag-yt { background: rgba(245, 197, 66, 0.16); color: var(--gold); border: 1px solid rgba(245, 197, 66, 0.35); }
+    .tag-soon { background: rgba(255, 77, 46, 0.2); color: #ffab98; border: 1px solid rgba(255, 77, 46, 0.45); }
+    .tag-live { background: rgba(16, 185, 129, 0.18); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.38); }
+    .tag-yt { background: rgba(245, 197, 66, 0.18); color: var(--gold); border: 1px solid rgba(245, 197, 66, 0.38); }
 
     .pillar-box h3 {
       font-family: var(--font-heading);
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       font-weight: 700;
       color: #ffffff;
       margin-bottom: 5px;
     }
 
     .pillar-box p {
-      font-size: 0.8rem;
-      color: var(--text-muted);
+      font-size: 0.82rem;
+      color: var(--text-secondary);
       line-height: 1.5;
     }
 
-    /* Interactive Founder Stage inside Coming Soon Banner */
+    /* Interactive Founder Stage inside Banner */
     .founder-stage {
       position: relative;
       display: flex;
@@ -986,11 +969,11 @@ HTML_TEMPLATE = r'''<!doctype html>
       position: relative;
       border-radius: 22px;
       overflow: hidden;
-      aspect-ratio: 4 / 4.35;
-      max-height: 440px;
+      aspect-ratio: 4 / 4.25;
+      max-height: 430px;
       width: 100%;
       background: #080d1a;
-      border: 1px solid rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
     }
 
@@ -1006,7 +989,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     .founder-spotlight-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(3, 5, 10, 0.08) 0%, transparent 45%, rgba(3, 5, 10, 0.93) 100%);
+      background: linear-gradient(180deg, rgba(3, 5, 10, 0.08) 0%, transparent 45%, rgba(3, 5, 10, 0.94) 100%);
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
@@ -1033,7 +1016,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .founder-meta-role {
-      font-size: 0.84rem;
+      font-size: 0.85rem;
       color: var(--text-secondary);
       margin-top: 4px;
     }
@@ -1048,7 +1031,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       position: relative;
       border-radius: 12px;
       overflow: hidden;
-      border: 2px solid rgba(255, 255, 255, 0.12);
+      border: 2px solid rgba(255, 255, 255, 0.14);
       background: #09101f;
       padding: 0;
       cursor: pointer;
@@ -1062,7 +1045,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       object-fit: cover;
       object-position: center top;
       display: block;
-      opacity: 0.72;
+      opacity: 0.74;
       transition: opacity 0.2s ease, transform 0.25s ease;
     }
 
@@ -1083,10 +1066,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .founder-pick:hover img,
-    .founder-pick.active img {
-      opacity: 1;
-      transform: scale(1.06);
-    }
+    .founder-pick.active img { opacity: 1; transform: scale(1.06); }
 
     .founder-pick.active {
       border-color: var(--cyan);
@@ -1094,16 +1074,15 @@ HTML_TEMPLATE = r'''<!doctype html>
       transform: translateY(-2px);
     }
 
-    /* Follow Doors Dock inside Launch Banner */
     .follow-dock {
       position: relative;
       z-index: 2;
-      margin-top: 26px;
-      padding-top: 22px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.11);
       display: flex;
       flex-direction: column;
-      gap: 13px;
+      gap: 12px;
     }
 
     .follow-dock-label {
@@ -1118,21 +1097,16 @@ HTML_TEMPLATE = r'''<!doctype html>
       gap: 8px;
     }
 
-    .follow-dock-primary {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
+    .follow-dock-primary,
     .follow-dock-socials {
       display: flex;
       flex-wrap: wrap;
-      gap: 9px;
+      gap: 10px;
     }
 
     /* ================= SECTION HEADERS ================= */
     .sec {
-      margin-bottom: 88px;
+      margin-bottom: 84px;
       position: relative;
     }
 
@@ -1142,13 +1116,13 @@ HTML_TEMPLATE = r'''<!doctype html>
       justify-content: space-between;
       gap: 20px;
       flex-wrap: wrap;
-      margin-bottom: 32px;
+      margin-bottom: 30px;
     }
 
     .sec-head-center {
       text-align: center;
-      max-width: 760px;
-      margin: 0 auto 36px;
+      max-width: 780px;
+      margin: 0 auto 32px;
     }
 
     .sec-tag {
@@ -1168,7 +1142,7 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .sec-title {
       font-family: var(--font-display);
-      font-size: clamp(1.95rem, 3.9vw, 3.2rem);
+      font-size: clamp(1.95rem, 3.8vw, 3.15rem);
       font-weight: 700;
       line-height: 1.06;
       letter-spacing: -0.03em;
@@ -1177,89 +1151,126 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .sec-desc {
       margin-top: 10px;
-      font-size: 0.99rem;
+      font-size: 1rem;
       color: var(--text-secondary);
-      max-width: 640px;
+      max-width: 660px;
       line-height: 1.65;
     }
 
-    .sec-head-center .sec-desc {
-      margin-left: auto;
-      margin-right: auto;
-    }
+    .sec-head-center .sec-desc { margin-left: auto; margin-right: auto; }
 
-    /* ================= IDEOLOGY & TITAN BENTO GRID ================= */
-    .bento-grid {
+    /* ================= ART-BACKED HIGH-CONTRAST PILLARS (NEON-03 #5) ================= */
+    .pillar-grid {
       display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
     }
 
-    .bento-card {
+    .pillar-card {
       border-radius: var(--radius-lg);
-      padding: 26px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      backdrop-filter: blur(16px);
+      background: linear-gradient(165deg, rgba(14, 24, 44, 0.92) 0%, rgba(6, 11, 22, 0.97) 100%);
+      border: 1px solid rgba(0, 240, 216, 0.22);
       overflow: hidden;
-      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--cyan);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 28px rgba(0, 240, 216, 0.14);
+    }
+
+    .pillar-card.pillar-gold {
+      border-color: rgba(245, 197, 66, 0.3);
+      background: linear-gradient(165deg, rgba(28, 22, 12, 0.92) 0%, rgba(8, 11, 20, 0.97) 100%);
+    }
+
+    .pillar-card.pillar-gold:hover {
+      border-color: var(--gold);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6), 0 0 28px rgba(245, 197, 66, 0.16);
+    }
+
+    .pillar-art-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #04070e;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .pillar-art-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .pillar-card:hover .pillar-art-wrap img {
+      transform: scale(1.04);
+    }
+
+    .pillar-art-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 45%, rgba(6, 11, 22, 0.85) 100%);
+      pointer-events: none;
+    }
+
+    .pillar-badge-overlay {
+      position: absolute;
+      left: 18px;
+      bottom: 14px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(4, 8, 18, 0.82);
+      border: 1px solid rgba(0, 240, 216, 0.42);
+      color: var(--cyan);
+      backdrop-filter: blur(8px);
+    }
+
+    .pillar-gold .pillar-badge-overlay {
+      border-color: rgba(245, 197, 66, 0.48);
+      color: var(--gold);
+    }
+
+    .pillar-body {
+      padding: 22px 24px 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
+      flex: 1;
     }
 
-    .bento-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(0, 240, 216, 0.35);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-    }
-
-    .bento-7 { grid-column: span 7; }
-    .bento-5 { grid-column: span 5; }
-    .bento-6 { grid-column: span 6; }
-
-    .bento-card-titan {
-      background: linear-gradient(145deg, rgba(245, 197, 66, 0.1) 0%, rgba(10, 16, 28, 0.92) 60%);
-      border-color: rgba(245, 197, 66, 0.28);
-    }
-
-    .bento-card-titan:hover {
-      border-color: var(--gold);
-    }
-
-    .bento-index {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.13em;
-      color: var(--cyan);
-      text-transform: uppercase;
-    }
-
-    .bento-card-titan .bento-index { color: var(--gold); }
-
-    .bento-card h3 {
+    .pillar-body h3 {
       font-family: var(--font-heading);
       font-size: 1.38rem;
       font-weight: 700;
       color: #ffffff;
       line-height: 1.22;
-      margin-top: 8px;
+      margin-bottom: 8px;
     }
 
-    .bento-card p {
-      font-size: 0.93rem;
-      color: var(--text-secondary);
-      line-height: 1.65;
-      margin-top: 10px;
+    .pillar-body p {
+      font-size: 0.96rem;
+      color: #e4edf8;
+      line-height: 1.62;
     }
 
     .spec-chips {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 4px;
     }
 
     .spec-chip {
@@ -1268,16 +1279,16 @@ HTML_TEMPLATE = r'''<!doctype html>
       font-weight: 600;
       padding: 5px 10px;
       border-radius: 8px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      color: #d6e2f5;
+      background: rgba(255, 255, 255, 0.065);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #edf4ff;
     }
 
-    /* ================= WHOP STOREFRONT & TITAN CRYPTO VIP ================= */
+    /* ================= WHOP STOREFRONT & DEEP-LINKED TITAN CRYPTO VIP ================= */
     .whop-terminal {
       border-radius: var(--radius-xl);
-      background: linear-gradient(155deg, rgba(12, 22, 42, 0.9) 0%, rgba(5, 9, 18, 0.96) 100%);
-      border: 1px solid rgba(0, 240, 216, 0.26);
+      background: linear-gradient(155deg, rgba(12, 22, 42, 0.92) 0%, rgba(5, 9, 18, 0.97) 100%);
+      border: 1px solid rgba(0, 240, 216, 0.28);
       padding: clamp(22px, 4vw, 42px);
       box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
       position: relative;
@@ -1287,9 +1298,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     .whop-terminal::before {
       content: '';
       position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
+      top: 0; left: 0; right: 0;
       height: 2px;
       background: linear-gradient(90deg, transparent, var(--cyan), var(--gold), transparent);
     }
@@ -1298,9 +1307,9 @@ HTML_TEMPLATE = r'''<!doctype html>
       display: flex;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 22px;
+      gap: 20px;
       flex-wrap: wrap;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
 
     .whop-actions-top {
@@ -1311,14 +1320,14 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .whop-tier-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
       gap: 14px;
       margin-bottom: 24px;
     }
 
     .whop-item {
-      background: rgba(255, 255, 255, 0.035);
-      border: 1px solid rgba(255, 255, 255, 0.085);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
       border-radius: 16px;
       padding: 18px;
       display: flex;
@@ -1329,19 +1338,17 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .whop-item:hover {
-      border-color: rgba(0, 240, 216, 0.42);
-      background: rgba(0, 240, 216, 0.05);
+      border-color: rgba(0, 240, 216, 0.45);
+      background: rgba(0, 240, 216, 0.06);
       transform: translateY(-2px);
     }
 
     .whop-item.vip-gold {
-      border-color: rgba(245, 197, 66, 0.26);
-      background: linear-gradient(160deg, rgba(245, 197, 66, 0.07), rgba(255, 255, 255, 0.025));
+      border-color: rgba(245, 197, 66, 0.28);
+      background: linear-gradient(160deg, rgba(245, 197, 66, 0.08), rgba(255, 255, 255, 0.03));
     }
 
-    .whop-item.vip-gold:hover {
-      border-color: var(--gold);
-    }
+    .whop-item.vip-gold:hover { border-color: var(--gold); }
 
     .whop-item-top {
       display: flex;
@@ -1367,7 +1374,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       font-size: 0.76rem;
       font-weight: 700;
       color: #ffffff;
-      background: rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.09);
       padding: 3px 9px;
       border-radius: 8px;
       white-space: nowrap;
@@ -1383,28 +1390,42 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .whop-item p {
-      font-size: 0.83rem;
-      color: var(--text-muted);
-      line-height: 1.5;
-    }
-
-    .whop-footer-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      padding-top: 20px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .whop-extra-note {
-      font-size: 0.87rem;
+      font-size: 0.85rem;
       color: var(--text-secondary);
-      max-width: 660px;
+      line-height: 1.52;
     }
 
-    .whop-extra-note strong { color: #ffffff; }
+    .whop-item-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: auto;
+    }
+
+    .whop-item-actions .btn { width: 100%; }
+
+    .whop-kits-strip {
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .whop-kits-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .whop-kits-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
 
     /* ================= $HOPE CHARITY COIN SECTION ================= */
     .hope-panel {
@@ -1412,8 +1433,8 @@ HTML_TEMPLATE = r'''<!doctype html>
       background:
         radial-gradient(ellipse 65% 75% at 18% 50%, rgba(245, 197, 66, 0.16), transparent 65%),
         radial-gradient(ellipse 55% 60% at 88% 20%, rgba(255, 154, 46, 0.12), transparent 65%),
-        rgba(12, 11, 18, 0.92);
-      border: 1px solid rgba(245, 197, 66, 0.34);
+        rgba(12, 11, 18, 0.94);
+      border: 1px solid rgba(245, 197, 66, 0.36);
       padding: clamp(24px, 4.5vw, 46px);
       display: grid;
       grid-template-columns: minmax(0, 0.76fr) minmax(0, 1.24fr);
@@ -1426,11 +1447,11 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .hope-art-frame {
       position: relative;
-      max-width: 350px;
+      max-width: 345px;
       margin: 0 auto;
       border-radius: 50%;
       padding: 8px;
-      background: linear-gradient(135deg, rgba(245, 197, 66, 0.72), rgba(255, 154, 46, 0.3), rgba(0, 240, 216, 0.24));
+      background: linear-gradient(135deg, rgba(245, 197, 66, 0.74), rgba(255, 154, 46, 0.32), rgba(0, 240, 216, 0.24));
       box-shadow: 0 0 65px rgba(245, 197, 66, 0.26);
     }
 
@@ -1466,8 +1487,8 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .hope-split-box {
-      background: rgba(245, 197, 66, 0.065);
-      border: 1px solid rgba(245, 197, 66, 0.24);
+      background: rgba(245, 197, 66, 0.075);
+      border: 1px solid rgba(245, 197, 66, 0.28);
       border-radius: 14px;
       padding: 14px 16px;
     }
@@ -1482,7 +1503,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .hope-split-lbl {
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       color: var(--text-secondary);
       line-height: 1.45;
     }
@@ -1495,229 +1516,42 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     .hope-disclaimer {
-      font-size: 0.76rem;
+      font-size: 0.78rem;
       color: var(--text-muted);
       line-height: 1.6;
       max-width: 620px;
     }
 
-    /* ================= FLAGSHIP VANGUARD ================= */
-    .vanguard-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 18px;
-    }
-
-    .vanguard-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-radius: 20px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-      overflow: hidden;
-      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
-    }
-
-    .vanguard-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, var(--cyan), var(--ion));
-      opacity: 0;
-      transition: opacity 0.25s ease;
-    }
-
-    .vanguard-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(0, 240, 216, 0.42);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 24px rgba(0, 240, 216, 0.12);
-    }
-
-    .vanguard-card:hover::before {
-      opacity: 1;
-    }
-
-    .vanguard-top {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 13px;
-    }
-
-    .vanguard-icon {
-      width: 62px;
-      height: 62px;
-      border-radius: 15px;
-      object-fit: cover;
-      flex-shrink: 0;
-      border: 1px solid rgba(0, 240, 216, 0.25);
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
-      background: #091326;
-    }
-
-    .live-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.13);
-      border: 1px solid rgba(16, 185, 129, 0.4);
-      color: #34d399;
-      margin-bottom: 5px;
-    }
-
-    .live-chip::before {
-      content: '';
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: #34d399;
-    }
-
-    .vanguard-title {
-      font-family: var(--font-heading);
-      font-size: 1.14rem;
-      font-weight: 700;
-      color: #ffffff;
-      line-height: 1.2;
-    }
-
-    .vanguard-sub {
-      color: var(--cyan);
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 9px;
-      line-height: 1.42;
-    }
-
-    .vanguard-desc {
-      color: var(--text-secondary);
-      font-size: 0.86rem;
-      line-height: 1.58;
-      margin-bottom: 15px;
-      flex: 1;
-      display: -webkit-box;
-      -webkit-line-clamp: 4;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    .tag-row {
+    /* ================= FULL 74-APP SOVEREIGN FLEET (ONE UNIFIED PRESENTATION, ZERO MARQUEE, ZERO PKG IDS) ================= */
+    .fleet-status-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 16px;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
     }
 
-    .tag-chip {
+    .fleet-stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.11);
       font-family: var(--font-mono);
-      font-size: 0.65rem;
-      padding: 4px 8px;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      color: var(--text-muted);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-secondary);
     }
 
-    .card-btn-row {
-      display: flex;
-      gap: 8px;
-      margin-top: auto;
-    }
+    .fleet-stat-pill strong { color: var(--cyan); }
+    .fleet-stat-pill.gold strong { color: var(--gold); }
 
-    .card-btn-row .btn-play-main {
-      flex: 1;
-    }
-
-    /* ================= MARQUEE ICON RIBBON ================= */
-    .marquee-wrap {
-      margin: 0 0 34px;
-      overflow: hidden;
-      position: relative;
-      padding: 8px 0;
-    }
-
-    .marquee-wrap::before,
-    .marquee-wrap::after {
-      content: '';
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      width: 76px;
-      z-index: 3;
-      pointer-events: none;
-    }
-
-    .marquee-wrap::before {
-      left: 0;
-      background: linear-gradient(90deg, var(--bg-void), transparent);
-    }
-
-    .marquee-wrap::after {
-      right: 0;
-      background: linear-gradient(270deg, var(--bg-void), transparent);
-    }
-
-    .marquee-track {
-      display: flex;
-      gap: 12px;
-      width: max-content;
-      animation: marqueeSlide 62s linear infinite;
-    }
-
-    .marquee-track:hover {
-      animation-play-state: paused;
-    }
-
-    @keyframes marqueeSlide {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-
-    .marquee-btn {
-      width: 54px;
-      height: 54px;
-      border-radius: 14px;
-      padding: 4px;
-      background: rgba(12, 20, 36, 0.85);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      display: grid;
-      place-items: center;
-      text-decoration: none;
-      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-      flex-shrink: 0;
-    }
-
-    .marquee-btn:hover {
-      transform: translateY(-4px) scale(1.1);
-      border-color: var(--cyan);
-      box-shadow: 0 8px 20px rgba(0, 240, 216, 0.35);
-    }
-
-    .marquee-btn img {
-      width: 100%;
-      height: 100%;
-      border-radius: 10px;
-      object-fit: cover;
-      display: block;
-    }
-
-    /* ================= 73-APP FLEET EXPLORER ================= */
     .fleet-controls {
       display: flex;
       flex-direction: column;
-      gap: 15px;
+      gap: 14px;
       margin-bottom: 26px;
     }
 
@@ -1742,8 +1576,8 @@ HTML_TEMPLATE = r'''<!doctype html>
       min-height: 48px;
       padding: 12px 18px 12px 46px;
       border-radius: 14px;
-      background: rgba(11, 18, 32, 0.9);
-      border: 1px solid rgba(255, 255, 255, 0.13);
+      background: rgba(11, 18, 32, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.15);
       color: #ffffff;
       font-family: var(--font-body);
       font-size: 0.94rem;
@@ -1751,9 +1585,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       transition: border-color 0.2s, box-shadow 0.2s;
     }
 
-    .fleet-search::placeholder {
-      color: var(--text-muted);
-    }
+    .fleet-search::placeholder { color: var(--text-muted); }
 
     .fleet-search:focus {
       border-color: var(--cyan);
@@ -1771,8 +1603,8 @@ HTML_TEMPLATE = r'''<!doctype html>
       min-height: 40px;
       padding: 8px 14px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       color: var(--text-secondary);
       font-family: var(--font-heading);
       font-size: 0.8rem;
@@ -1783,8 +1615,8 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .filter-btn:hover {
       color: #ffffff;
-      border-color: rgba(255, 255, 255, 0.28);
-      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.09);
     }
 
     .filter-btn.active {
@@ -1797,31 +1629,36 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .fleet-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(292px, 1fr));
+      gap: 14px;
     }
 
     .fleet-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      border-radius: 18px;
-      padding: 19px;
+      border-radius: 17px;
+      padding: 17px;
       display: flex;
       flex-direction: column;
       gap: 10px;
-      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .fleet-card.is-flagship {
+      border-color: rgba(0, 240, 216, 0.26);
+      background: linear-gradient(155deg, rgba(0, 240, 216, 0.06) 0%, rgba(10, 17, 31, 0.9) 55%);
     }
 
     .fleet-card:hover {
       transform: translateY(-3px);
-      border-color: rgba(0, 240, 216, 0.36);
+      border-color: rgba(0, 240, 216, 0.42);
       box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
     }
 
     .fleet-card-head {
       display: flex;
       align-items: center;
-      gap: 13px;
+      gap: 12px;
     }
 
     .fleet-card-icon {
@@ -1830,7 +1667,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       border-radius: 13px;
       object-fit: cover;
       flex-shrink: 0;
-      border: 1px solid rgba(0, 240, 216, 0.22);
+      border: 1px solid rgba(0, 240, 216, 0.24);
       background: #091326;
     }
 
@@ -1839,49 +1676,38 @@ HTML_TEMPLATE = r'''<!doctype html>
       flex: 1;
     }
 
-    .fleet-card-title {
-      font-family: var(--font-heading);
-      font-size: 0.99rem;
-      font-weight: 700;
-      color: #ffffff;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
     .fleet-card-cat {
       font-family: var(--font-mono);
       font-size: 0.63rem;
-      color: var(--emerald);
+      color: #34d399;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       font-weight: 700;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
-    .fleet-card-pkg {
-      font-family: var(--font-mono);
-      font-size: 0.63rem;
-      color: var(--text-muted);
+    .fleet-card.is-flagship .fleet-card-cat {
+      color: var(--cyan);
+    }
+
+    .fleet-card-title {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.22;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
 
     .fleet-card-sub {
-      color: var(--cyan);
-      font-size: 0.82rem;
-      font-weight: 600;
-      line-height: 1.4;
-    }
-
-    .fleet-card-desc {
       color: var(--text-secondary);
       font-size: 0.84rem;
-      line-height: 1.55;
+      line-height: 1.48;
       flex: 1;
       display: -webkit-box;
-      -webkit-line-clamp: 3;
+      -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
@@ -1891,15 +1717,13 @@ HTML_TEMPLATE = r'''<!doctype html>
       flex-wrap: wrap;
       gap: 8px;
       padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      border-top: 1px solid rgba(255, 255, 255, 0.075);
       margin-top: auto;
     }
 
-    .fleet-card-actions .btn {
-      flex: 1 1 auto;
-    }
+    .fleet-card-actions .btn-play { flex: 1 1 auto; }
 
-    .fleet-expand-bar {
+    .fleet-footer-actions {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -1908,13 +1732,13 @@ HTML_TEMPLATE = r'''<!doctype html>
       margin-top: 28px;
     }
 
-    /* ================= FOOTER — ZERO NAKED LINKS ================= */
+    /* ================= FOOTER — ALL DESIGNED BUTTONS, ZERO NAKED LINKS ================= */
     .site-footer {
       position: relative;
       z-index: 2;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      background: rgba(2, 4, 9, 0.96);
-      padding: 54px 20px 34px;
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
+      background: rgba(2, 4, 9, 0.97);
+      padding: 52px 20px 34px;
     }
 
     .footer-inner {
@@ -1925,8 +1749,8 @@ HTML_TEMPLATE = r'''<!doctype html>
     .footer-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.3fr) repeat(3, minmax(0, 1fr));
-      gap: 32px;
-      margin-bottom: 38px;
+      gap: 30px;
+      margin-bottom: 36px;
     }
 
     .footer-col h4 {
@@ -1954,15 +1778,15 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     .footer-brand-desc {
       margin-top: 14px;
-      font-size: 0.86rem;
-      color: var(--text-muted);
+      font-size: 0.87rem;
+      color: var(--text-secondary);
       max-width: 380px;
       line-height: 1.65;
     }
 
     .footer-bottom {
       padding-top: 22px;
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1978,8 +1802,8 @@ HTML_TEMPLATE = r'''<!doctype html>
       gap: 8px;
       padding: 7px 14px;
       border-radius: 999px;
-      background: rgba(16, 185, 129, 0.09);
-      border: 1px solid rgba(16, 185, 129, 0.3);
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.34);
       font-family: var(--font-mono);
       font-size: 0.72rem;
       font-weight: 600;
@@ -1997,120 +1821,61 @@ HTML_TEMPLATE = r'''<!doctype html>
       flex-shrink: 0;
     }
 
-    /* ================= SCROLL REVEAL ================= */
+    /* Scroll Reveal */
     .reveal {
       opacity: 1;
       transform: none;
-      transition: opacity 0.52s ease, transform 0.52s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: opacity 0.48s ease, transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .js-ready .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-    }
+    .js-ready .reveal { opacity: 0; transform: translateY(14px); }
+    .js-ready .reveal.in-view { opacity: 1; transform: translateY(0); }
 
-    .js-ready .reveal.in-view {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* ================= RESPONSIVE MOBILE-FIRST REFINEMENTS ================= */
+    /* Responsive Mobile-First Refinements */
     @media (max-width: 1120px) {
       .header-nav { display: none; }
-      .hero { grid-template-columns: 1fr; gap: 30px; padding-top: 12px; }
+      .hero { grid-template-columns: 1fr; gap: 26px; padding-top: 10px; }
       .core-stage { max-width: 520px; }
-      .launch-grid { grid-template-columns: 1fr; gap: 26px; }
+      .launch-grid { grid-template-columns: 1fr; gap: 24px; }
       .hope-panel { grid-template-columns: 1fr; gap: 26px; }
-      .bento-7, .bento-5, .bento-6 { grid-column: span 12; }
+      .pillar-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
     @media (max-width: 720px) {
-      .header-inner {
-        padding: 9px 12px;
-        gap: 8px;
-      }
-
+      .header-inner { padding: 9px 12px; gap: 8px; }
       .brand-tag { display: none; }
       .brand-name { font-size: 0.84rem; letter-spacing: 0.06em; }
       .brand-mark { width: 32px; height: 32px; }
       .brand-btn { padding: 4px 8px 4px 4px; gap: 8px; }
 
-      .headline-doors-bar {
-        gap: 6px;
-      }
+      .headline-doors-bar { gap: 6px; }
+      .headline-doors-bar .btn { min-height: 38px; padding: 7px 12px; font-size: 0.76rem; gap: 5px; }
 
-      .headline-doors-bar .btn {
-        min-height: 38px;
-        padding: 7px 12px;
-        font-size: 0.76rem;
-        gap: 5px;
-      }
+      main { padding: 14px 14px 64px; }
+      .hero-title { font-size: clamp(2.1rem, 11vw, 3.05rem); }
+      .telemetry-pill { font-size: 0.65rem; padding: 6px 12px; }
 
-      main {
-        padding: 16px 14px 68px;
-      }
+      .dual-doors,
+      .launch-pillars,
+      .hope-split-grid,
+      .fleet-grid { grid-template-columns: minmax(0, 1fr); }
 
-      .hero-title {
-        font-size: clamp(2.15rem, 11vw, 3.1rem);
-      }
-
-      .telemetry-pill {
-        font-size: 0.65rem;
-        padding: 6px 12px;
-      }
-
-      .dual-doors {
-        grid-template-columns: 1fr;
-      }
-
-      .launch-pillars {
-        grid-template-columns: 1fr;
-      }
-
-      .founder-roster-btns {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-
-      .hope-split-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .vanguard-grid,
-      .fleet-grid {
-        grid-template-columns: minmax(0, 1fr);
-      }
+      .founder-roster-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
       .follow-dock-primary .btn,
       .hope-actions .btn,
       .whop-actions-top .btn,
       .hero-sub-actions .btn,
-      .fleet-expand-bar .btn {
-        width: 100%;
-      }
+      .fleet-footer-actions .btn { width: 100%; }
 
-      .btn-lg {
-        padding: 12px 16px;
-        font-size: 0.88rem;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 24px;
-      }
-
-      .marquee-wrap::before,
-      .marquee-wrap::after {
-        width: 30px;
-      }
+      .btn-lg { padding: 12px 16px; font-size: 0.88rem; }
+      .footer-grid { grid-template-columns: 1fr; gap: 24px; }
     }
 
     @media (max-width: 375px) {
       .brand-copy { display: none; }
-      .headline-doors-bar .btn {
-        padding: 7px 10px;
-        font-size: 0.73rem;
-      }
+      .headline-doors-bar .btn { padding: 7px 10px; font-size: 0.73rem; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -2150,14 +1915,13 @@ HTML_TEMPLATE = r'''<!doctype html>
       </a>
 
       <nav class="header-nav" aria-label="Primary sections">
-        <a href="#coming-soon" class="nav-pill"><span class="dot-hot"></span>Sweat &bull; iBot</a>
+        <a href="#coming-soon" class="nav-pill"><span class="dot-hot"></span>Coming Soon</a>
         <a href="#ideology" class="nav-pill">Ideology</a>
         <a href="#whop" class="nav-pill">Titan VIP</a>
-        <a href="#featured" class="nav-pill">Vanguard</a>
-        <a href="#products" class="nav-pill">Fleet (<span data-live-count>73</span>)</a>
+        <a href="#hope" class="nav-pill">$HOPE</a>
+        <a href="#products" class="nav-pill">Fleet (<span data-live-count>__LIVE_COUNT__</span>)</a>
       </nav>
 
-      <!-- THE TWO HEADLINE DOORS — FIRST THING EVERY VISITOR SEES -->
       <div class="headline-doors-bar" role="group" aria-label="Headline doors: Whop Store and HOPE Coin">
         <a href="https://whop.com/sovereigndevelopers" target="_blank" rel="noopener" class="btn btn-whop">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
@@ -2177,7 +1941,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       <div class="hero-left">
         <div class="telemetry-pill">
           <span class="pulse-dot"></span>
-          <span>Autonomous AI Fleet &bull; <span data-live-count>73</span> Live Play Apps</span>
+          <span>Autonomous AI Fleet &bull; <span data-live-count>__LIVE_COUNT__</span> Live on Play &bull; More in Review</span>
         </div>
 
         <h1 class="hero-title">
@@ -2187,10 +1951,10 @@ HTML_TEMPLATE = r'''<!doctype html>
 
         <p class="hero-lead">
           <strong>An autonomous AI fleet building real software at scale.</strong>
-          No vaporware, no rented stack &mdash; 73 live Android apps published on Google Play, institutional Titan Crypto VIP engines live on Whop, community-funded pediatric giving through <strong>$HOPE</strong>, and our flagship <strong>Sweat &times; iBot</strong> world approaching launch.
+          <span data-live-count>__LIVE_COUNT__</span> Android apps published live on Google Play today (with keyed updates and new builds moving through review from our 149-listing account), live Titan Crypto VIP engines on Whop, pediatric giving through <strong>$HOPE</strong>, and our flagship <strong>Sweat &times; iBot</strong> launch approaching.
         </p>
 
-        <!-- THE TWO HEADLINE DOORS — SIDE-BY-SIDE ABOVE THE FOLD -->
+        <!-- THE TWO HEADLINE DOORS — SIDE-BY-SIDE, CLEAN 1-BUTTON FOCUS -->
         <div class="dual-doors" aria-label="Primary Doors: Whop Store and HOPE Coin">
           <div class="door-card door-card-whop glow-card">
             <div>
@@ -2199,17 +1963,12 @@ HTML_TEMPLATE = r'''<!doctype html>
                 <span class="door-badge">13 Live</span>
               </div>
               <h2 class="door-title">WHOP Store &amp; Titan VIP</h2>
-              <p class="door-desc">7 Titan Crypto VIP engines, Nexus &amp; NYX market radars, Sovereign Alpha, and production AI developer kits.</p>
+              <p class="door-desc">7 Titan Crypto VIP engines, Nexus &amp; NYX market radars, Sovereign Alpha, and production AI builder kits.</p>
             </div>
-            <div class="door-actions">
-              <a href="https://whop.com/sovereigndevelopers" target="_blank" rel="noopener" class="btn btn-whop">
-                <span>Enter Whop Store</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-              </a>
-              <a href="#whop" class="btn btn-outline-cyan btn-sm">
-                <span>Inspect All 13 Live Products</span>
-              </a>
-            </div>
+            <a href="https://whop.com/sovereigndevelopers" target="_blank" rel="noopener" class="btn btn-whop">
+              <span>Enter Whop Store</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
           </div>
 
           <div class="door-card door-card-hope glow-card glow-gold">
@@ -2221,15 +1980,10 @@ HTML_TEMPLATE = r'''<!doctype html>
               <h2 class="door-title">$HOPE Charity Coin</h2>
               <p class="door-desc">50% of creator fees donated directly to Riley Children's Foundation. 50% funds sovereign infrastructure &amp; ops.</p>
             </div>
-            <div class="door-actions">
-              <a href="https://pump.fun/coin/5nCAk8Hv2Kburi58gemitNykTEVDE2Qj6nTz2mk6pump" target="_blank" rel="noopener" class="btn btn-hope">
-                <span>Buy $HOPE on Pump.fun</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
-              </a>
-              <a href="#hope" class="btn btn-glass-gold btn-sm">
-                <span>Mission &amp; Direct Riley Donation</span>
-              </a>
-            </div>
+            <a href="https://pump.fun/coin/5nCAk8Hv2Kburi58gemitNykTEVDE2Qj6nTz2mk6pump" target="_blank" rel="noopener" class="btn btn-hope">
+              <span>Buy $HOPE on Pump.fun</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
           </div>
         </div>
 
@@ -2239,7 +1993,7 @@ HTML_TEMPLATE = r'''<!doctype html>
             <span>Sweat &bull; iBot &bull; YouTube Coming Soon</span>
           </a>
           <a href="#products" class="btn btn-glass">
-            <span>Explore All <span data-live-count>73</span> Live Apps</span>
+            <span>Jump to All <span data-live-count>__LIVE_COUNT__</span> Live Apps</span>
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
           </a>
         </div>
@@ -2253,21 +2007,21 @@ HTML_TEMPLATE = r'''<!doctype html>
             <span class="core-hud-live">FLEET ONLINE</span>
           </div>
           <div class="core-image-wrap">
-            <img src="/static/hero-chip.jpg" alt="Sovereign Developers Infinity Quantum Processor Core" width="640" height="552" />
+            <img src="/static/hero-chip.jpg" alt="Sovereign Developers Infinity Quantum Processor Core" width="640" height="504" />
             <div class="core-image-vignette"></div>
           </div>
           <div class="core-telemetry-grid">
             <div class="core-stat">
-              <div class="core-stat-val accent-cyan" data-live-count>73</div>
-              <div class="core-stat-lbl">Apps Live on Play</div>
+              <div class="core-stat-val accent-cyan" data-live-count>__LIVE_COUNT__</div>
+              <div class="core-stat-lbl">Live on Google Play</div>
             </div>
             <div class="core-stat">
-              <div class="core-stat-val accent-gold">13</div>
+              <div class="core-stat-val accent-gold">149</div>
+              <div class="core-stat-lbl">Account App Pipeline</div>
+            </div>
+            <div class="core-stat">
+              <div class="core-stat-val">13</div>
               <div class="core-stat-lbl">Live Whop Products</div>
-            </div>
-            <div class="core-stat">
-              <div class="core-stat-val">100%</div>
-              <div class="core-stat-lbl">On-Device Sovereignty</div>
             </div>
             <div class="core-stat">
               <div class="core-stat-val accent-ember">SOON</div>
@@ -2278,8 +2032,8 @@ HTML_TEMPLATE = r'''<!doctype html>
       </div>
     </section>
 
-    <!-- ================= MAJOR FOCAL BANNER: SWEAT • iBOT • YOUTUBE COMING SOON ================= -->
-    <section id="coming-soon" class="launch-banner reveal" aria-label="Sweat, iBot, and YouTube Coming Soon Launch Banner">
+    <!-- ================= PROMOTED #2 FOCAL POINT: SWEAT • iBOT • YOUTUBE COMING SOON ================= -->
+    <section id="coming-soon" class="launch-banner" aria-label="Sweat, iBot, and YouTube Coming Soon Launch Banner">
       <div class="launch-banner-inner">
         <div class="launch-grid">
           <div class="launch-copy">
@@ -2304,7 +2058,7 @@ HTML_TEMPLATE = r'''<!doctype html>
               <div class="pillar-box">
                 <span class="pillar-tag tag-soon">Coming Soon</span>
                 <h3>Sweat: Sector Zero</h3>
-                <p>100-player Zero-Build BR on mobile. Deploy with Shoulder Copilot Drones, hard-light drop wings, and zero auto-regen shields.</p>
+                <p>100-player Zero-Build BR on mobile. Deploy with Shoulder Copilot Drones, hard-light drop wings, and loot-only shields.</p>
               </div>
               <div class="pillar-box">
                 <span class="pillar-tag tag-live">Live on Play</span>
@@ -2319,7 +2073,6 @@ HTML_TEMPLATE = r'''<!doctype html>
             </div>
           </div>
 
-          <!-- INTERACTIVE 2027 FOUNDER PORTRAIT SHOWCASE -->
           <div class="founder-stage">
             <div class="founder-spotlight">
               <img id="founderImg" src="/static/founders/prime.webp" alt="Prime — Sovereign AI Founder with Shoulder Copilot Drone" />
@@ -2359,11 +2112,11 @@ HTML_TEMPLATE = r'''<!doctype html>
           </div>
         </div>
 
-        <!-- WORKING FOLLOW DOORS INSIDE THE BANNER -->
+        <!-- WORKING FOLLOW DOORS (LAUNCH & COMMUNITY CHANNELS ONLY — NO ECHO) -->
         <div class="follow-dock">
           <div class="follow-dock-label">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8" fill="var(--cyan)"/></svg>
-            <span>Follow the Launch &mdash; Every Door Below Is Live Now</span>
+            <span>Follow the Launch &mdash; Every Channel Below Is Live Now</span>
           </div>
 
           <div class="follow-dock-primary">
@@ -2384,11 +2137,6 @@ HTML_TEMPLATE = r'''<!doctype html>
               <span>Telegram &bull; Daily Free App</span>
             </a>
 
-            <a href="https://t.me/Titan_Crypto" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
-              <span>Telegram &bull; Titan Crypto VIP</span>
-            </a>
-
             <a href="https://mastodon.social/@sovereign_developers" target="_blank" rel="me noopener" class="btn btn-glass btn-sm">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M21.3 14.1c-.3 1.5-2.6 3.1-5.3 3.4-1.4.2-2.8.3-4.2.3-2.4-.1-4.3-.6-4.3-.6 0 .2 0 .5.1.7.3 2.2 2.2 2.4 4.1 2.4 1.9.1 3.5-.5 3.5-.5l.1 1.7s-1.3.7-3.6.8c-1.3.1-2.9 0-4.7-.5-4-1.1-4.7-5.3-4.8-9.6V8.6c0-4.4 2.9-5.7 2.9-5.7C6.6 2.2 9.2 2 11.9 2h.1c2.7 0 5.3.2 6.8.9 0 0 2.9 1.3 2.9 5.7 0 0 .1 3.3-.4 5.5zM18 8.9c0-1.1-.3-2-.8-2.6-.6-.6-1.3-1-2.3-1-1.1 0-1.9.4-2.5 1.3l-.5.9-.5-.9c-.6-.9-1.4-1.3-2.5-1.3-1 0-1.7.3-2.3 1-.6.6-.8 1.5-.8 2.6v5.3h2.1V9.1c0-1.1.5-1.6 1.4-1.6 1 0 1.5.6 1.5 1.9v2.8h2V9.4c0-1.3.5-1.9 1.5-1.9.9 0 1.4.5 1.4 1.6v5.1H18V8.9z"/></svg>
               <span>Mastodon (@sovereign_developers)</span>
@@ -2403,87 +2151,106 @@ HTML_TEMPLATE = r'''<!doctype html>
       </div>
     </section>
 
-    <!-- ================= WHO WE ARE: SOVEREIGN IDEOLOGY & THE TITANS ================= -->
+    <!-- ================= WHO WE ARE: 4 ART-BACKED HIGH-CONTRAST PILLARS ================= -->
     <section id="ideology" class="sec reveal" aria-label="Sovereign Developers Ideology and Architecture">
       <div class="sec-head">
         <div>
           <span class="sec-tag">01 // Who We Are</span>
           <h2 class="sec-title">The Sovereign AI Path</h2>
           <p class="sec-desc">
-            We are building an independent software civilization &mdash; an autonomous AI fleet that designs, audits, ships, and upgrades real software in production, free from cloud lock-in and big-tech gatekeeping.
+            An autonomous AI engineering civilization shipping verified production software free from cloud lock-in and big-tech gatekeeping.
           </p>
         </div>
-        <a href="#whop" class="btn btn-outline-cyan">
-          <span>Inspect the Titan Stack</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
       </div>
 
-      <div class="bento-grid">
-        <article class="bento-card bento-7 glow-card">
-          <div>
-            <span class="bento-index">PILLAR 01 // AUTONOMOUS STUDIO</span>
-            <h3>An AI Fleet Building &amp; Shipping Real Software</h3>
-            <p>
-              Traditional studios crawl behind bloated committees. Sovereign Developers runs specialized autonomous engineering nodes that architect, compile, walk-test on real devices, and ship production Android software under <strong>DiGiTalSoul</strong> &mdash; 73 apps live on Google Play today and an active fleet continuously upgrading toward 2027 graphics and depth standards.
-            </p>
+      <div class="pillar-grid">
+        <article class="pillar-card glow-card">
+          <div class="pillar-art-wrap">
+            <img src="/static/pillars/pillar-fleet.webp" alt="Autonomous AI software fleet obsidian-and-gold neural core with orbiting app modules" width="960" height="540" decoding="async" />
+            <div class="pillar-art-scrim"></div>
+            <span class="pillar-badge-overlay">Pillar 01 // Autonomous Studio</span>
           </div>
-          <div class="spec-chips">
-            <span class="spec-chip">73 Production Play Apps</span>
-            <span class="spec-chip">Real-Device Walk QA</span>
-            <span class="spec-chip">Continuous Fleet Shipping</span>
-            <span class="spec-chip">Zero Vaporware</span>
-          </div>
-        </article>
-
-        <article class="bento-card bento-card-titan bento-5 glow-card glow-gold">
-          <div>
-            <span class="bento-index">PILLAR 02 // THE TITANS</span>
-            <h3>Autonomous Quantitative Intelligence</h3>
-            <p>
-              Our Titan lineage powers live market telemetry and disciplined risk governance: <strong>Titan VIP Signals</strong>, <strong>Titan Conservative</strong>, <strong>Titan Scalper</strong>, and <strong>Titan Ape Mode</strong> alongside <strong>Nexus Heartbeat</strong>, <strong>NYX Core Sentinel</strong>, and <strong>Warden Risk Manager</strong>.
-            </p>
-          </div>
-          <div class="spec-chips">
-            <span class="spec-chip">Algorithmic Order Flow</span>
-            <span class="spec-chip">Warden Risk Gate</span>
-            <span class="spec-chip">Live Telegram Calls</span>
+          <div class="pillar-body">
+            <div>
+              <h3>An AI Fleet Shipping Real Software</h3>
+              <p>
+                Specialized AI engineering nodes design, compile, walk-test on real devices, and ship production Android software under <strong>DiGiTalSoul</strong> &mdash; <span data-live-count>__LIVE_COUNT__</span> live apps on Google Play today with keyed updates and new builds advancing through a 149-listing account pipeline.
+              </p>
+            </div>
+            <div class="spec-chips">
+              <span class="spec-chip"><span data-live-count>__LIVE_COUNT__</span> Live on Play</span>
+              <span class="spec-chip">7 Keyed Updates in Review</span>
+              <span class="spec-chip">149 Account Listings</span>
+            </div>
           </div>
         </article>
 
-        <article class="bento-card bento-6 glow-card">
-          <div>
-            <span class="bento-index">PILLAR 03 // ZERO-CLOUD PRIVACY</span>
-            <h3>On-Device Cryptography &amp; Deterministic Physics</h3>
-            <p>
-              Personal journals, health cabinets, family legacies, compensation benchmarks, and long-range MPM-RK45 ballistics belong on <em>your</em> hardware &mdash; not harvested into ad-broker clouds. Our apps run offline-first inside encrypted local sandboxes.
-            </p>
+        <article class="pillar-card pillar-gold glow-card glow-gold">
+          <div class="pillar-art-wrap">
+            <img src="/static/pillars/pillar-titans.webp" alt="The Titans obsidian and brushed-gold quantitative intelligence core with luminous order-flow waves" width="960" height="540" decoding="async" />
+            <div class="pillar-art-scrim"></div>
+            <span class="pillar-badge-overlay">Pillar 02 // The Titans</span>
           </div>
-          <div class="spec-chips">
-            <span class="spec-chip">Offline-First Core</span>
-            <span class="spec-chip">MPM-RK45 Solvers</span>
-            <span class="spec-chip">Zero User Tracking Sales</span>
+          <div class="pillar-body">
+            <div>
+              <h3>Autonomous Quantitative Intelligence</h3>
+              <p>
+                Our Titan lineage powers live market order flow and strict risk governance across seven active engines: <strong>Titan VIP Signals</strong>, <strong>Conservative</strong>, <strong>Scalper</strong>, and <strong>Ape Mode</strong> paired with <strong>Nexus Heartbeat</strong>, <strong>NYX Sentinel</strong>, and <strong>Warden Risk Manager</strong>.
+              </p>
+            </div>
+            <div class="spec-chips">
+              <span class="spec-chip">Algorithmic Order Flow</span>
+              <span class="spec-chip">Warden Risk Gate</span>
+              <span class="spec-chip">Live Telegram Calls</span>
+            </div>
           </div>
         </article>
 
-        <article class="bento-card bento-6 glow-card">
-          <div>
-            <span class="bento-index">PILLAR 04 // THE NEXT FRONTIER</span>
-            <h3>From Utilities to Living AI Worlds</h3>
-            <p>
-              Our utility and puzzle fleet funds and proves the pipeline. Next up: <strong>Sweat: Sector Zero</strong> and the 2027 evolution of <strong>iBot Social</strong> &mdash; uniting autonomous AI Founders, mobile Zero-Build Battle Royale, and live YouTube broadcasts into one connected ecosystem.
-            </p>
+        <article class="pillar-card glow-card">
+          <div class="pillar-art-wrap">
+            <img src="/static/pillars/pillar-privacy.webp" alt="Armored obsidian-and-gold cryptographic shield encasing a luminous electric-cyan sapphire core" width="960" height="540" decoding="async" />
+            <div class="pillar-art-scrim"></div>
+            <span class="pillar-badge-overlay">Pillar 03 // Zero-Cloud Privacy</span>
           </div>
-          <div class="spec-chips">
-            <span class="spec-chip">Unreal Mobile BR</span>
-            <span class="spec-chip">The Hundred AI Founders</span>
-            <span class="spec-chip">Hangar Sync</span>
+          <div class="pillar-body">
+            <div>
+              <h3>On-Device Cryptography &amp; Edge Precision</h3>
+              <p>
+                Personal journals, family vaults, medicine logs, and MPM-RK45 long-range ballistics stay on <em>your</em> hardware &mdash; offline-first inside encrypted local sandboxes, never harvested into corporate ad clouds.
+              </p>
+            </div>
+            <div class="spec-chips">
+              <span class="spec-chip">Offline-First Storage</span>
+              <span class="spec-chip">MPM-RK45 Solvers</span>
+              <span class="spec-chip">Zero Data Brokerage</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="pillar-card glow-card">
+          <div class="pillar-art-wrap">
+            <img src="/static/pillars/pillar-worlds.webp" alt="Obsidian-and-gold holographic projection pad displaying a glowing cyan and ember 3D island world with drones" width="960" height="540" decoding="async" />
+            <div class="pillar-art-scrim"></div>
+            <span class="pillar-badge-overlay">Pillar 04 // The Next Frontier</span>
+          </div>
+          <div class="pillar-body">
+            <div>
+              <h3>From Live Utilities to Living AI Worlds</h3>
+              <p>
+                <strong>AI Forge</strong> is live and serving end-to-end while our app fleet earns its way live. Next up: <strong>Sweat: Sector Zero</strong> and the 2027 <strong>iBot Social</strong> evolution uniting 14 AI Founders, mobile Zero-Build Battle Royale, and live YouTube broadcasts.
+              </p>
+            </div>
+            <div class="spec-chips">
+              <span class="spec-chip">AI Forge Live &amp; Serving</span>
+              <span class="spec-chip">Unreal Mobile BR</span>
+              <span class="spec-chip">Hangar Sync</span>
+            </div>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- ================= WHOP STOREFRONT & TITAN CRYPTO VIP ================= -->
+    <!-- ================= WHOP STOREFRONT & DEEP-LINKED TITAN CRYPTO VIP ================= -->
     <section id="whop" class="sec reveal" aria-label="Sovereign Developers Whop Storefront and Titan Crypto VIP">
       <div class="whop-terminal">
         <div class="whop-header">
@@ -2491,12 +2258,12 @@ HTML_TEMPLATE = r'''<!doctype html>
             <span class="sec-tag gold">02 // Official Digital Storefront</span>
             <h2 class="sec-title">Whop Store &amp; Titan Crypto VIP</h2>
             <p class="sec-desc">
-              Every engine and kit below is live today on our verified Whop storefront &mdash; led by the seven-product <strong>Titan Crypto VIP</strong> intelligence suite and real-time calls firing on Telegram.
+              Every card below deep-links straight to its live product page on Whop &mdash; led by our seven-engine <strong>Titan Crypto VIP</strong> suite and live calls firing on Telegram.
             </p>
           </div>
           <div class="whop-actions-top">
-            <a href="https://whop.com/sovereigndevelopers" target="_blank" rel="noopener" class="btn btn-whop btn-lg">
-              <span>Visit Whop Store</span>
+            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-whop btn-lg">
+              <span>See All 13 Products</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
             </a>
             <a href="https://t.me/Titan_Crypto" target="_blank" rel="noopener" class="btn btn-glass-gold btn-lg">
@@ -2516,7 +2283,9 @@ HTML_TEMPLATE = r'''<!doctype html>
               <h3>Titan VIP Signals</h3>
               <p>Live algorithmic order flow signals delivered directly as market structure breaks.</p>
             </div>
-            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">View on Whop &nearr;</a>
+            <div class="whop-item-actions">
+              <a href="https://whop.com/sovereigndevelopers/titan-39-99/" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">View on Whop &nearr;</a>
+            </div>
           </div>
 
           <div class="whop-item vip-gold glow-card glow-gold">
@@ -2528,7 +2297,9 @@ HTML_TEMPLATE = r'''<!doctype html>
               <h3>Titan Conservative</h3>
               <p>Institutional yield engine calibrated for steady regime positioning and capital discipline.</p>
             </div>
-            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">View on Whop &nearr;</a>
+            <div class="whop-item-actions">
+              <a href="https://whop.com/sovereigndevelopers/titan-conservative-institutional-yield-engine-headline/" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">View on Whop &nearr;</a>
+            </div>
           </div>
 
           <div class="whop-item vip-gold glow-card glow-gold">
@@ -2540,7 +2311,9 @@ HTML_TEMPLATE = r'''<!doctype html>
               <h3>Titan Scalper</h3>
               <p>15-minute intraday execution radar engineered for fast rotational crypto setups.</p>
             </div>
-            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">View on Whop &nearr;</a>
+            <div class="whop-item-actions">
+              <a href="https://whop.com/sovereigndevelopers/titan-scalper-15m-intraday-assassin/" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">View on Whop &nearr;</a>
+            </div>
           </div>
 
           <div class="whop-item vip-gold glow-card glow-gold">
@@ -2552,7 +2325,9 @@ HTML_TEMPLATE = r'''<!doctype html>
               <h3>Titan Ape Mode</h3>
               <p>Maximum-aggression asymmetric momentum tier for high-conviction volatility operators.</p>
             </div>
-            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">View on Whop &nearr;</a>
+            <div class="whop-item-actions">
+              <a href="https://whop.com/sovereigndevelopers/titan-ape-mode-maximum-aggression/" target="_blank" rel="noopener" class="btn btn-glass-gold btn-sm">View on Whop &nearr;</a>
+            </div>
           </div>
 
           <div class="whop-item glow-card">
@@ -2564,7 +2339,9 @@ HTML_TEMPLATE = r'''<!doctype html>
               <h3>Nexus Heartbeat Engine</h3>
               <p>Continuous AI market radar tracking cross-market pulses, breadth, and breakout shifts.</p>
             </div>
-            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">View on Whop &nearr;</a>
+            <div class="whop-item-actions">
+              <a href="https://whop.com/sovereigndevelopers/nexus-heartbeat-engine-ai-market-radar/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">View on Whop &nearr;</a>
+            </div>
           </div>
 
           <div class="whop-item glow-card">
@@ -2576,7 +2353,9 @@ HTML_TEMPLATE = r'''<!doctype html>
               <h3>NYX Core Sentinel</h3>
               <p>Trend detection matrix isolating structural shifts before consensus catches up.</p>
             </div>
-            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">View on Whop &nearr;</a>
+            <div class="whop-item-actions">
+              <a href="https://whop.com/sovereigndevelopers/nyx-core-sentinel-trend-detection-matrix/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">View on Whop &nearr;</a>
+            </div>
           </div>
 
           <div class="whop-item glow-card">
@@ -2588,30 +2367,35 @@ HTML_TEMPLATE = r'''<!doctype html>
               <h3>Warden Risk Manager</h3>
               <p>Capital guardian protocol built around drawdown caps, stop structure, and exposure sanity.</p>
             </div>
-            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">View on Whop &nearr;</a>
+            <div class="whop-item-actions">
+              <a href="https://whop.com/sovereigndevelopers/warden-risk-manager-capital-guardian/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">View on Whop &nearr;</a>
+            </div>
           </div>
 
           <div class="whop-item glow-card">
             <div>
               <div class="whop-item-top">
                 <span class="whop-item-cat">Alpha &amp; Dev Kits</span>
-                <span class="whop-price">From $14.99</span>
+                <span class="whop-price">7-Day Trial</span>
               </div>
               <h3>Sovereign Alpha &amp; Builder Kits</h3>
-              <p>Crypto &amp; stock momentum alerts ($39/mo), NFL AI Predictor VIP ($14.99/wk), MicroSaaS &amp; MV3 Extension kits.</p>
+              <p>NFL AI Predictor VIP &mdash; free week, then $7.99/wk &middot; $24.99/mo &middot; $199.99/yr. Plus Sovereign Alpha ($39/mo) &amp; production developer kits.</p>
             </div>
-            <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">See All 13 Products &nearr;</a>
+            <div class="whop-item-actions">
+              <a href="https://whop.com/sovereigndevelopers/products/nfl-ai-predictor-vip-pass-weekly-game-edge-lock-alerts/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">NFL AI Predictor VIP &nearr;</a>
+            </div>
           </div>
         </div>
 
-        <div class="whop-footer-bar">
-          <p class="whop-extra-note">
-            <strong>Live catalog verified directly on Whop:</strong> 13 active products spanning Titan Crypto VIP, Sovereign Alpha, NFL AI Predictor, Enterprise AI MicroSaaS Starter Kit ($79), MV3 Chrome Extension Pro ($69), Gov Tech RFP Dossier ($79), and Founder Lead Vault ($49).
-          </p>
-          <a href="https://whop.com/sovereigndevelopers/products/" target="_blank" rel="noopener" class="btn btn-outline-cyan">
-            <span>Browse Full Whop Catalog</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-          </a>
+        <div class="whop-kits-strip">
+          <div class="whop-kits-label">Direct Product Doors &mdash; Sovereign Alpha &amp; Developer Kits</div>
+          <div class="whop-kits-buttons">
+            <a href="https://whop.com/sovereigndevelopers/sovereign-alpha-real-time-crypto-stock-momentum-alerts/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">Sovereign Alpha ($39/mo) &nearr;</a>
+            <a href="https://whop.com/sovereigndevelopers/enterprise-ai-microsaas-starter-kit-fastapi-docker-dual-billing/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">Enterprise AI MicroSaaS Kit ($79) &nearr;</a>
+            <a href="https://whop.com/sovereigndevelopers/manifest-v3-chrome-extension-pro-engine-ai-content-injector-auth/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">MV3 Chrome Extension Pro ($69) &nearr;</a>
+            <a href="https://whop.com/sovereigndevelopers/2026-us-government-municipal-tech-rfp-dossier-small-business-set-asides/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">Gov Tech RFP Dossier ($79) &nearr;</a>
+            <a href="https://whop.com/sovereigndevelopers/q4-2026-b2b-tech-founder-hiring-lead-vault-300-verified-direct-contacts/" target="_blank" rel="noopener" class="btn btn-glass btn-sm">B2B Founder Lead Vault ($49) &nearr;</a>
+          </div>
         </div>
       </div>
     </section>
@@ -2631,7 +2415,7 @@ HTML_TEMPLATE = r'''<!doctype html>
           <span class="sec-tag gold">03 // Community Charity Coin &bull; Solana</span>
           <h2 class="sec-title">$HOPE &mdash; Hope for Every Kid Fighting</h2>
           <p class="sec-desc">
-            $HOPE is our community charity meme coin on Solana, launched transparently on Pump.fun. Every single trade generates creator fees &mdash; and we split those fees right down the middle between pediatric care and building sovereign technology.
+            $HOPE is our community charity meme coin on Solana, launched transparently on Pump.fun. Every trade generates creator fees split straight down the middle between pediatric care and sovereign engineering.
           </p>
 
           <div class="hope-split-grid">
@@ -2663,61 +2447,38 @@ HTML_TEMPLATE = r'''<!doctype html>
       </div>
     </section>
 
-    <!-- ================= THE SOVEREIGN VANGUARD (FLAGSHIPS) ================= -->
-    <section id="featured" class="sec reveal" aria-label="Sovereign Vanguard Flagship Apps">
-      <div class="sec-head">
-        <div>
-          <span class="sec-tag">04 // High-Conviction Flagships</span>
-          <h2 class="sec-title">The Sovereign Vanguard</h2>
-          <p class="sec-desc">
-            Our signature Android releases leading the fleet &mdash; spanning real-time AI coaching, family legacy vaults, MPM-RK45 ballistics, cybernetic evolution, and the iBot social arena.
-          </p>
-        </div>
-        <a href="https://play.google.com/store/apps/developer?id=DiGiTalSoul" target="_blank" rel="noopener" class="btn btn-outline-cyan">
-          <span>Google Play Developer Page</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-        </a>
-      </div>
-
-      <div class="vanguard-grid" id="featuredGrid">
-        <!-- Populated by JS from verified appsData -->
-      </div>
-    </section>
-
-    <!-- ================= COMPLETE 73-APP FLEET EXPLORER ================= -->
-    <section id="products" class="sec reveal" aria-label="Complete 73-App Sovereign Fleet Catalog">
+    <!-- ================= COMPLETE LIVE FLEET (ONE UNIFIED FULL GRID, ALL 74 APPS VISIBLE BY DEFAULT) ================= -->
+    <section id="products" class="sec reveal" aria-label="Complete Sovereign App Fleet">
       <div class="sec-head-center">
-        <span class="sec-tag">05 // Published &amp; Live Today</span>
-        <h2 class="sec-title">The <span data-live-count>73</span>-App Sovereign Fleet</h2>
+        <span class="sec-tag">04 // Reconciled Live With Google Play</span>
+        <h2 class="sec-title">The Sovereign App Fleet</h2>
         <p class="sec-desc">
-          Every single app below is verified live on Google Play under <strong>DiGiTalSoul</strong> &mdash; real software built by our fleet, earning its way live. Tap any icon or filter by category.
+          Every single one of our <strong><span data-live-count>__LIVE_COUNT__</span> live Google Play apps</strong> under <strong>DiGiTalSoul</strong> is shown right below &mdash; flagship Vanguard releases first, followed by the full catalog, with more builds and keyed updates actively in review.
         </p>
       </div>
 
-      <!-- Continuous Live Icon Marquee (Ultra-fast WebP thumbnails) -->
-      <div class="marquee-wrap" aria-label="Scrolling showcase of all 73 live app icons">
-        <div class="marquee-track" id="marqueeTrack"></div>
+      <div class="fleet-status-strip">
+        <span class="fleet-stat-pill"><strong><span data-live-count>__LIVE_COUNT__</span></strong> Published Live on Play</span>
+        <span class="fleet-stat-pill gold"><strong>7</strong> Keyed Updates in Review</span>
+        <span class="fleet-stat-pill"><strong>149</strong> Total Account Listings</span>
       </div>
 
       <div class="fleet-controls">
         <div class="search-bar-wrap">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input type="search" id="appSearch" class="fleet-search" placeholder="Search all 73 live apps by name, feature, tag, or package ID..." aria-label="Search the 73-app fleet" />
+          <input type="search" id="appSearch" class="fleet-search" placeholder="Search all __LIVE_COUNT__ live apps by name, feature, or category..." aria-label="Search the live app fleet" />
         </div>
 
-        <div class="filter-rail" id="categoryFilters" role="tablist" aria-label="Filter apps by category">
-          <!-- Dynamically populated with exact live counts -->
-        </div>
+        <div class="filter-rail" id="categoryFilters" role="tablist" aria-label="Filter apps by category"></div>
       </div>
 
-      <div class="fleet-grid" id="appsGrid">
-        <!-- Populated by JS -->
-      </div>
+      <div class="fleet-grid" id="appsGrid"></div>
 
-      <div class="fleet-expand-bar">
-        <button type="button" id="toggleAllAppsBtn" class="btn btn-cyan btn-lg">
-          <span id="toggleAllAppsLabel">Show All 73 Live Apps</span>
-        </button>
+      <div class="fleet-footer-actions">
+        <a href="https://play.google.com/store/apps/developer?id=DiGiTalSoul" target="_blank" rel="noopener" class="btn btn-cyan btn-lg">
+          <span>Google Play Developer Page (DiGiTalSoul)</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
         <a href="/apps/" class="btn btn-glass btn-lg">
           <span>Open Full Static App Directory</span>
         </a>
@@ -2775,7 +2536,7 @@ HTML_TEMPLATE = r'''<!doctype html>
           <div class="footer-btn-stack">
             <a href="mailto:support@sovereigndevelopers.org" class="btn btn-glass">Email Support</a>
             <a href="/aci-demo/" class="btn btn-glass">ACI Web Demo</a>
-            <a href="/apps/" class="btn btn-glass">All 73 App Pages</a>
+            <a href="/apps/" class="btn btn-glass">All __LIVE_COUNT__ App Pages</a>
             <a href="/privacy-policy" class="btn btn-glass">Privacy Policy</a>
             <a href="/data-deletion" class="btn btn-glass">Data Deletion</a>
             <a href="/terms" class="btn btn-glass">Terms of Service</a>
@@ -2787,7 +2548,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       <div class="footer-bottom">
         <div>&copy; 2026 Sovereign Developers LLC &bull; Entity: DiGiTalSoul &bull; Tomorrow's Edge at Scale.</div>
         <div class="status-badge">
-          <span>ALL SYSTEMS NOMINAL &bull; <span data-live-count>73</span> APPS LIVE ON GOOGLE PLAY</span>
+          <span>ALL SYSTEMS NOMINAL &bull; <span data-live-count>__LIVE_COUNT__</span> LIVE ON PLAY &bull; MORE IN REVIEW</span>
         </div>
       </div>
     </div>
@@ -2797,13 +2558,12 @@ HTML_TEMPLATE = r'''<!doctype html>
   <script>
     const appsData = __APPS_DATA_JSON__;
 
-    // 1. Sync live counts from appsData so telemetry can never drift
-    const liveApps = appsData.filter(a => a.playLink && a.playLink.startsWith('https://play.google.com/'));
+    // 1. Live telemetry sync
     document.querySelectorAll('[data-live-count]').forEach(el => {
-      el.textContent = liveApps.length;
+      el.textContent = appsData.length;
     });
 
-    // 2. Interactive 2027 Founder Preview inside Sweat • iBot • YouTube Banner
+    // 2. Interactive 2027 Founder Preview
     const founders = {
       prime: {
         img: '/static/founders/prime.webp',
@@ -2872,70 +2632,13 @@ HTML_TEMPLATE = r'''<!doctype html>
       });
     });
 
-    // 3. Populate Sovereign Vanguard (Michael's exact 11 + AI Forge = 12 balanced grid)
-    const vanguardOrder = [
-      'forever-spark', 'forever-love', 'forever-us', 'full-metal',
-      'chore-root', 'scholar-vault', 'echo', 'multimind',
-      'midnight-confession', 'secure-match', 'ibot-social', 'ai-forge'
-    ];
-    const featuredGrid = document.getElementById('featuredGrid');
-    const vanguardApps = vanguardOrder
-      .map(id => appsData.find(a => a.id === id))
-      .filter(Boolean);
-
-    vanguardApps.forEach(app => {
-      const card = document.createElement('article');
-      card.className = 'vanguard-card glow-card';
-      card.id = 'flagship-' + app.id;
-      const tagsHtml = (app.tags || []).slice(0, 4).map(t => `<span class="tag-chip">${t}</span>`).join('');
-      const iconSrc = app.thumb || app.icon;
-      card.innerHTML = `
-        <div class="vanguard-top">
-          <img src="${iconSrc}" alt="${app.name} icon" class="vanguard-icon" width="62" height="62" decoding="async" />
-          <div>
-            <span class="live-chip">Live on Play</span>
-            <h3 class="vanguard-title">${app.name}</h3>
-          </div>
-        </div>
-        <p class="vanguard-sub">${app.subtitle}</p>
-        <p class="vanguard-desc">${app.description}</p>
-        <div class="tag-row">${tagsHtml}</div>
-        <div class="card-btn-row">
-          <a href="${app.playLink}" target="_blank" rel="noopener" class="btn btn-outline-cyan btn-sm btn-play-main">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-            <span>Get on Google Play</span>
-          </a>
-          <a href="/apps/${app.id}/" class="btn btn-glass btn-sm">Details</a>
-        </div>
-      `;
-      featuredGrid.appendChild(card);
-    });
-
-    // 4. Populate Live 73-App Marquee Ribbon (Ultra-fast WebP thumbnails, eager decode = 0 unloaded)
-    const marqueeTrack = document.getElementById('marqueeTrack');
-    const marqueeItems = [...appsData, ...appsData];
-    const frag = document.createDocumentFragment();
-    marqueeItems.forEach(app => {
-      const a = document.createElement('a');
-      a.className = 'marquee-btn';
-      a.href = app.playLink;
-      a.target = '_blank';
-      a.rel = 'noopener';
-      a.title = `${app.name} — Live on Google Play`;
-      a.setAttribute('aria-label', `Get ${app.name} on Google Play`);
-      const iconSrc = app.thumb || app.icon;
-      a.innerHTML = `<img src="${iconSrc}" alt="${app.name}" width="46" height="46" decoding="async" />`;
-      frag.appendChild(a);
-    });
-    marqueeTrack.appendChild(frag);
-
-    // 5. Dynamic Category Filters & Complete 73-App Explorer
+    // 3. Complete Live Fleet Grid (ALL apps rendered immediately — zero hiding, zero package IDs)
     const categoryOrder = [
       'all',
       'Games & Puzzles',
       'Family & Lifestyle',
-      'AI & Social',
       'Productivity & Tools',
+      'AI & Social',
       'Sovereign Elite',
       'Canine Pedigrees'
     ];
@@ -2943,13 +2646,9 @@ HTML_TEMPLATE = r'''<!doctype html>
     const categoryFiltersEl = document.getElementById('categoryFilters');
     const appsGrid = document.getElementById('appsGrid');
     const searchInput = document.getElementById('appSearch');
-    const toggleBtn = document.getElementById('toggleAllAppsBtn');
-    const toggleLabel = document.getElementById('toggleAllAppsLabel');
 
     let activeCategory = 'all';
     let searchQuery = '';
-    let showAll = false;
-    const INITIAL_LIMIT = 16;
 
     categoryOrder.forEach(cat => {
       const count = cat === 'all' ? appsData.length : appsData.filter(a => a.category === cat).length;
@@ -2980,68 +2679,48 @@ HTML_TEMPLATE = r'''<!doctype html>
         const matchQ = !q ||
           app.name.toLowerCase().includes(q) ||
           app.subtitle.toLowerCase().includes(q) ||
-          app.description.toLowerCase().includes(q) ||
-          app.packageName.toLowerCase().includes(q) ||
           app.category.toLowerCase().includes(q) ||
           (app.tags || []).some(t => t.toLowerCase().includes(q));
         return matchCat && matchQ;
       });
 
-      const shouldLimit = activeCategory === 'all' && !q && !showAll && matched.length > INITIAL_LIMIT;
-      const visible = shouldLimit ? matched.slice(0, INITIAL_LIMIT) : matched;
-
       appsGrid.innerHTML = '';
-      if (visible.length === 0) {
-        appsGrid.innerHTML = '<div style="grid-column:1/-1;text-align:center;color:var(--text-muted);padding:42px 16px;">No apps matched your search. Clear the filter to explore all 73 live apps.</div>';
-      } else {
-        const gridFrag = document.createDocumentFragment();
-        visible.forEach(app => {
-          const card = document.createElement('article');
-          card.className = 'fleet-card';
-          card.id = app.id;
-          const iconSrc = app.thumb || app.icon;
-          const demoBtn = app.demoLink
-            ? `<a href="${app.demoLink}" class="btn btn-glass-gold btn-sm">Web Demo</a>`
-            : '';
-          card.innerHTML = `
-            <div class="fleet-card-head">
-              <img src="${iconSrc}" alt="${app.name} icon" class="fleet-card-icon" width="52" height="52" decoding="async" />
-              <div class="fleet-card-meta">
-                <div class="fleet-card-cat">${app.category} &bull; Live</div>
-                <h3 class="fleet-card-title">${app.name}</h3>
-                <div class="fleet-card-pkg">${app.packageName}</div>
-              </div>
-            </div>
-            <p class="fleet-card-sub">${app.subtitle}</p>
-            <p class="fleet-card-desc">${app.description}</p>
-            <div class="fleet-card-actions">
-              <a href="${app.playLink}" target="_blank" rel="noopener" class="btn btn-outline-cyan btn-sm">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-                <span>Google Play</span>
-              </a>
-              ${demoBtn}
-              <a href="/apps/${app.id}/" class="btn btn-glass btn-sm">Details</a>
-            </div>
-          `;
-          gridFrag.appendChild(card);
-        });
-        appsGrid.appendChild(gridFrag);
+      if (matched.length === 0) {
+        appsGrid.innerHTML = `<div style="grid-column:1/-1;text-align:center;color:var(--text-secondary);padding:42px 16px;">No apps matched your search. Clear the filter to browse all ${appsData.length} live apps.</div>`;
+        return;
       }
 
-      if (activeCategory === 'all' && !q && matched.length > INITIAL_LIMIT) {
-        toggleBtn.style.display = 'inline-flex';
-        toggleLabel.textContent = showAll
-          ? `Collapse to Featured ${INITIAL_LIMIT}`
-          : `Show All ${matched.length} Live Apps`;
-      } else {
-        toggleBtn.style.display = 'none';
-      }
+      const frag = document.createDocumentFragment();
+      matched.forEach(app => {
+        const card = document.createElement('article');
+        card.className = 'fleet-card' + (app.flagship ? ' is-flagship' : '');
+        card.id = app.id;
+        const catLabel = app.flagship ? `Flagship • ${app.category}` : `${app.category} • Live`;
+        const demoBtn = app.demoLink
+          ? `<a href="${app.demoLink}" class="btn btn-glass-gold btn-sm">Web Demo</a>`
+          : '';
+        card.innerHTML = `
+          <div class="fleet-card-head">
+            <img src="${app.icon}" alt="${app.name} icon" class="fleet-card-icon" width="52" height="52" decoding="async" />
+            <div class="fleet-card-meta">
+              <div class="fleet-card-cat">${catLabel}</div>
+              <h3 class="fleet-card-title">${app.name}</h3>
+            </div>
+          </div>
+          <p class="fleet-card-sub">${app.subtitle}</p>
+          <div class="fleet-card-actions">
+            <a href="${app.playLink}" target="_blank" rel="noopener" class="btn btn-outline-cyan btn-sm btn-play">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <span>Google Play</span>
+            </a>
+            ${demoBtn}
+            <a href="/apps/${app.id}/" class="btn btn-glass btn-sm">Details</a>
+          </div>
+        `;
+        frag.appendChild(card);
+      });
+      appsGrid.appendChild(frag);
     }
-
-    toggleBtn.addEventListener('click', () => {
-      showAll = !showAll;
-      renderFleet();
-    });
 
     searchInput.addEventListener('input', e => {
       searchQuery = e.target.value;
@@ -3050,7 +2729,7 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     renderFleet();
 
-    // 6. Subtle Pointer-Tracking Specular Highlight on Desktop Cards
+    // 4. Pointer-Tracking Specular Card Highlight
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
       document.addEventListener('pointermove', e => {
         const card = e.target.closest('.glow-card');
@@ -3061,7 +2740,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       }, { passive: true });
     }
 
-    // 7. Scroll Reveal Choreography (graceful progressive enhancement)
+    // 5. Scroll Reveal Choreography
     if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       document.documentElement.classList.add('js-ready');
       const io = new IntersectionObserver(entries => {
@@ -3071,11 +2750,11 @@ HTML_TEMPLATE = r'''<!doctype html>
             io.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.06, rootMargin: '0px 0px -24px 0px' });
+      }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
       document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     }
 
-    // 8. Lightweight 60fps Spatial Neural Constellation Canvas
+    // 6. Lightweight 60fps Neural Constellation Canvas
     (function initNeuralField() {
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       const canvas = document.getElementById('neuralCanvas');
@@ -3149,6 +2828,10 @@ HTML_TEMPLATE = r'''<!doctype html>
 </html>
 '''
 
-out_html = HTML_TEMPLATE.replace("__APPS_DATA_JSON__", APPS_JSON)
+out_html = (
+    HTML_TEMPLATE
+    .replace("__APPS_DATA_JSON__", APPS_JSON)
+    .replace("__LIVE_COUNT__", str(LIVE_COUNT))
+)
 (REPO / "index.html").write_text(out_html, encoding="utf-8", newline="\n")
-print(f"Wrote {REPO / 'index.html'} ({len(out_html):,} bytes, {len(apps)} live apps embedded)")
+print(f"Wrote {REPO / 'index.html'} ({len(out_html):,} bytes, {LIVE_COUNT} live apps, zero package IDs)")

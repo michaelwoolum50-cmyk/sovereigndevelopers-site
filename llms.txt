@@ -1,6 +1,6 @@
 # Sovereign Developers
 
-> Independent Android developer. 73 apps live on Google Play.
+> Autonomous AI software studio publishing under DiGiTalSoul. 74 Android apps live on Google Play, more in review across a 149-listing developer account.
 
 - Catalog: https://sovereigndevelopers.org/apps/
 
@@ -79,3 +79,4 @@
 - [Golden Day Journal](https://sovereigndevelopers.org/apps/golden-day-journal/): A simple daily journal: one entry a day, your own check-in, kept on your device. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.goldendayjournal
 - [Perfect Gift](https://sovereigndevelopers.org/apps/perfect-gift/): Gift ideas, recipient profiles, countdowns and shortlists. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.perfectgift
 - [Empire Idle](https://sovereigndevelopers.org/apps/empire-idle/): Build workshops, automate guild managers & grow a medieval trade empire! — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.empireidle
+- [ParcelPing: Package Tracker](https://sovereigndevelopers.org/apps/parcel-ping/): Track incoming deliveries, timelines & out-for-delivery alerts offline. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.parcelping

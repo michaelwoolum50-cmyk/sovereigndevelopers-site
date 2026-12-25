@@ -126,7 +126,7 @@ p,h1{{overflow-wrap:anywhere}}
 <section><h2>About {name}</h2><p>{description}</p></section>
 {tags_block}
 <section><h2>Details</h2>
-<p>Category: {category}<br>Platform: Android<br>Developer: {brand}{pkg_line}</p></section>
+<p>Category: {category}<br>Platform: Android<br>Developer: {brand} (DiGiTalSoul)</p></section>
 {community_block}
 {related_block}
 </main>
@@ -195,7 +195,6 @@ def build_app_page(app, all_apps):
       jsonld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
       cta=cta, description=E(desc), tags_block=tags_block,
       category=E(app.get("category") or "Apps"),
-      pkg_line=f"<br>Package: {E(pkg)}" if pkg else "",
       related_block=related_block, year=date.today().year,
       community_block=community_block(),
       community_footer="".join(" &middot; " + l for l in community_links()),
@@ -230,7 +229,7 @@ def main():
       f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8", newline="\n")
 
   llms = [f"# {BRAND}", "",
-          f"> Independent Android developer. {len(live_apps)} apps live on Google Play.", "",
+          f"> Autonomous AI software studio publishing under DiGiTalSoul. {len(live_apps)} Android apps live on Google Play, more in review across a 149-listing developer account.", "",
           f"- Catalog: {SITE}/apps/", "", "## Apps on Google Play", ""]
   for s, a in live_apps:
     llms.append(f"- [{a['name']}]({SITE}/apps/{s}/): {a.get('subtitle') or ''} — Google Play: {a['playLink']}")

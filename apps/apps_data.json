@@ -1441,5 +1441,25 @@
   ],
   "featured": false,
   "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.empireidle.webp"
+ },
+ {
+  "id": "parcel-ping",
+  "name": "ParcelPing: Package Tracker",
+  "packageName": "com.sovereign.parcelping",
+  "category": "Productivity & Tools",
+  "badge": "LIVE ON GOOGLE PLAY",
+  "badgeColor": "#00f0d8",
+  "subtitle": "Track incoming deliveries, timelines & out-for-delivery alerts offline.",
+  "description": "Organize incoming deliveries, carrier links, and receipt notes in one clean, privacy-first offline list — with timeline tracking and out-for-delivery and delivered alerts, zero forced accounts.",
+  "icon": "/apps/icons/com.sovereign.parcelping.png",
+  "thumb": "/apps/icons/thumbs/com.sovereign.parcelping.webp",
+  "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.parcelping",
+  "tags": [
+   "Package Tracker",
+   "Delivery Alerts",
+   "Offline First",
+   "Zero Accounts"
+  ],
+  "featured": false
  }
 ]
