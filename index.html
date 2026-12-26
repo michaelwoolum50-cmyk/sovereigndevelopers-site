@@ -798,13 +798,12 @@
       opacity: 0.65;
     }
 
-    .launch-grid {
+    .launch-header {
       position: relative;
       z-index: 2;
-      display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-      gap: 32px;
-      align-items: center;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
     }
 
     .launch-copy { min-width: 0; }
@@ -865,7 +864,7 @@
     .launch-desc {
       font-size: 0.98rem;
       color: var(--text-secondary);
-      max-width: 640px;
+      max-width: 820px;
       line-height: 1.65;
       margin-bottom: 22px;
     }
@@ -914,44 +913,128 @@
       line-height: 1.5;
     }
 
-    /* Interactive Founder Stage inside Banner */
-    .founder-stage {
+    /* Interactive All-15 Founder Showcase inside Banner */
+    .founders-showcase {
       position: relative;
+      z-index: 2;
+      margin-top: 24px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 18px;
+    }
+
+    .founders-group-stage {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .founders-group-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+    }
+
+    .founders-group-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .founders-group-pill {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--gold);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(245, 197, 66, 0.13);
+      border: 1px solid rgba(245, 197, 66, 0.36);
+      white-space: nowrap;
+    }
+
+    .founders-group-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #040710;
+      border: 1px solid rgba(0, 240, 216, 0.28);
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.62), 0 0 28px rgba(0, 240, 216, 0.08);
+    }
+
+    .founders-group-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      display: block;
+    }
+
+    .founder-stage {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.44fr);
+      gap: 18px;
+      align-items: stretch;
       min-width: 0;
     }
 
     .founder-spotlight {
       position: relative;
-      border-radius: 22px;
-      overflow: hidden;
-      aspect-ratio: 4 / 4.25;
-      max-height: 430px;
-      width: 100%;
-      background: #080d1a;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
-    }
-
-    .founder-spotlight img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-      transition: opacity 0.24s ease, transform 0.35s ease;
-    }
-
-    .founder-spotlight-overlay {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(3, 5, 10, 0.08) 0%, transparent 45%, rgba(3, 5, 10, 0.94) 100%);
       display: flex;
       flex-direction: column;
-      justify-content: flex-end;
-      padding: 18px 20px;
+      border-radius: 20px;
+      overflow: hidden;
+      width: 100%;
+      background:
+        radial-gradient(ellipse 80% 65% at 50% 42%, rgba(0, 240, 216, 0.12), transparent 68%),
+        radial-gradient(ellipse 65% 55% at 50% 80%, rgba(245, 197, 66, 0.08), transparent 72%),
+        #050914;
+      border: 1px solid rgba(0, 240, 216, 0.24);
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.58);
+      min-width: 0;
+    }
+
+    .founder-spotlight-media {
+      flex: 1 1 auto;
+      height: 368px;
+      min-height: 310px;
+      padding: 14px 14px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at 50% 46%, rgba(0, 240, 216, 0.09), transparent 64%),
+        #040710;
+    }
+
+    .founder-spotlight-media img {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      object-position: center center;
+      display: block;
+      border-radius: 10px;
+      transition: opacity 0.2s ease;
+    }
+
+    .founder-spotlight-meta {
+      flex: 0 0 auto;
+      padding: 14px 18px 16px;
+      background: linear-gradient(180deg, rgba(6, 11, 22, 0.96), rgba(4, 7, 15, 0.99));
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
     }
 
     .founder-meta-kicker {
@@ -966,70 +1049,100 @@
 
     .founder-meta-name {
       font-family: var(--font-tech);
-      font-size: 1.75rem;
+      font-size: 1.7rem;
       font-weight: 700;
       letter-spacing: 0.04em;
       color: #ffffff;
-      line-height: 1.05;
+      line-height: 1.06;
     }
 
     .founder-meta-role {
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--text-secondary);
       margin-top: 4px;
+      line-height: 1.45;
     }
 
     .founder-roster-btns {
       display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 8px;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      align-content: stretch;
     }
 
     .founder-pick {
       position: relative;
-      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      border-radius: 14px;
       overflow: hidden;
       border: 2px solid rgba(255, 255, 255, 0.14);
-      background: #09101f;
+      background: #060b16;
       padding: 0;
       cursor: pointer;
-      aspect-ratio: 1 / 1.12;
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      min-width: 0;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .founder-pick-thumb {
+      flex: 1 1 auto;
+      width: 100%;
+      height: 124px;
+      padding: 6px 6px 4px;
+      background:
+        radial-gradient(circle at 50% 45%, rgba(0, 240, 216, 0.08), transparent 70%),
+        #040710;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
     }
 
     .founder-pick img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      object-position: center top;
+      object-fit: contain;
+      object-position: center center;
       display: block;
-      opacity: 0.74;
-      transition: opacity 0.2s ease, transform 0.25s ease;
+      opacity: 0.88;
+      transition: opacity 0.18s ease;
     }
 
     .founder-pick span {
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      padding: 3px 4px;
-      background: linear-gradient(transparent, rgba(3, 5, 10, 0.94));
+      flex: 0 0 auto;
+      display: block;
+      width: 100%;
+      padding: 6px 4px 7px;
+      background: rgba(5, 9, 18, 0.98);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
       font-family: var(--font-mono);
-      font-size: 0.6rem;
+      font-size: 0.61rem;
       font-weight: 700;
-      color: #ffffff;
+      color: #e6f2ff;
       text-align: center;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .founder-pick:hover {
+      border-color: rgba(0, 240, 216, 0.52);
+      transform: translateY(-2px);
     }
 
     .founder-pick:hover img,
-    .founder-pick.active img { opacity: 1; transform: scale(1.06); }
+    .founder-pick.active img { opacity: 1; }
 
     .founder-pick.active {
       border-color: var(--cyan);
       box-shadow: 0 0 18px rgba(0, 240, 216, 0.45);
       transform: translateY(-2px);
+    }
+
+    .founder-pick.active span {
+      color: var(--cyan);
     }
 
     .follow-dock {
@@ -1804,7 +1917,7 @@
       .header-nav { display: none; }
       .hero { grid-template-columns: 1fr; gap: 26px; padding-top: 10px; }
       .core-stage { max-width: 520px; }
-      .launch-grid { grid-template-columns: 1fr; gap: 24px; }
+      .founder-stage { grid-template-columns: 1fr; gap: 18px; }
       .hope-panel { grid-template-columns: 1fr; gap: 26px; }
       .pillar-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1832,7 +1945,10 @@
       .hope-split-grid,
       .fleet-grid { grid-template-columns: minmax(0, 1fr); }
 
-      .founder-roster-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .founder-spotlight-media { height: 320px; min-height: 280px; padding: 12px 12px 8px; }
+      .founder-roster-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .founder-pick-thumb { height: 96px; padding: 5px 5px 3px; }
+      .founder-pick span { font-size: 0.56rem; letter-spacing: 0.02em; padding: 5px 3px 6px; }
 
       .follow-dock-primary .btn,
       .hope-actions .btn,
@@ -2006,7 +2122,7 @@
     <!-- ================= PROMOTED #2 FOCAL POINT: SWEAT • iBOT • YOUTUBE COMING SOON ================= -->
     <section id="coming-soon" class="launch-banner" aria-label="Sweat, iBot, and YouTube Coming Soon Launch Banner">
       <div class="launch-banner-inner">
-        <div class="launch-grid">
+        <div class="launch-header">
           <div class="launch-copy">
             <div class="launch-eyebrow">
               <span class="beacon"></span>
@@ -2022,7 +2138,7 @@
             </p>
 
             <p class="launch-desc">
-              A 100-player Zero-Build mobile Battle Royale engineered in Unreal, linked straight into <strong>iBot Social</strong> and <strong>The Hundred</strong> (14 iconic AI Founders + 86 Arena Bots), with every tournament match, clutch reel, and Founder broadcast going live on <strong>@sovereignibot</strong>. Subscribe now and be in the room on day one.
+              A 100-player Zero-Build mobile Battle Royale engineered in Unreal, linked straight into <strong>iBot Social</strong> and <strong>The Hundred</strong> (PRIME + 14 iconic AI Founders &amp; Arena Bots), with every tournament match, clutch reel, and Founder broadcast going live on <strong>@sovereignibot</strong>. Subscribe now and be in the room on day one.
             </p>
 
             <div class="launch-pillars">
@@ -2034,7 +2150,7 @@
               <div class="pillar-box">
                 <span class="pillar-tag tag-live">Live on Play</span>
                 <h3>iBot Social 2027</h3>
-                <p>Hybrid human + AI social arena live today on Google Play. Meet the 14 Founders and sync your Hangar straight into Sweat.</p>
+                <p>Hybrid human + AI social arena live today on Google Play. Meet all 15 Founders (PRIME + 14) and sync your Hangar straight into Sweat.</p>
               </div>
               <div class="pillar-box">
                 <span class="pillar-tag tag-yt">Official Channel</span>
@@ -2043,41 +2159,91 @@
               </div>
             </div>
           </div>
+        </div>
+
+        <div class="founders-showcase" aria-label="All 15 Canonical Sovereign AI Founders">
+          <div class="founders-group-stage">
+            <div class="founders-group-bar">
+              <span class="founders-group-kicker">THE FIFTEEN // SECTOR ZERO COMMAND HANGAR</span>
+              <span class="founders-group-pill">ALL 15 CANONICAL FOUNDERS &bull; PRIME + 14</span>
+            </div>
+            <div class="founders-group-frame">
+              <img id="foundersGroupHero" src="/static/founders/founders-group-hero.webp" alt="All 15 Sovereign AI Founders standing full-body with tactical copilot drones inside the Sector Zero command hangar" />
+            </div>
+          </div>
 
           <div class="founder-stage">
-            <div class="founder-spotlight">
-              <img id="founderImg" src="/static/founders/prime.webp" alt="Prime — Sovereign AI Founder with Shoulder Copilot Drone" />
-              <div class="founder-spotlight-overlay">
+            <div class="founder-spotlight" id="founderSpotlight">
+              <div class="founder-spotlight-media">
+                <img id="founderImg" src="/static/founders/prime.webp" alt="Prime — Sovereign AI Founder with Shoulder Copilot Drone" />
+              </div>
+              <div class="founder-spotlight-meta">
                 <span id="founderKicker" class="founder-meta-kicker">FOUNDER 01 // SOLAR COMMANDER</span>
                 <div id="founderName" class="founder-meta-name">PRIME</div>
                 <p id="founderRole" class="founder-meta-role">Sovereign command chassis &bull; Golden tactical copilot drone ready for Sector Zero drop.</p>
               </div>
             </div>
 
-            <div class="founder-roster-btns" id="founderSelector" role="tablist" aria-label="Preview 2027 AI Founders">
+            <div class="founder-roster-btns" id="founderSelector" role="tablist" aria-label="Preview All 15 Canonical 2027 AI Founders">
               <button type="button" class="founder-pick active" data-founder="prime" role="tab" aria-selected="true" aria-label="Preview Founder Prime">
-                <img src="/static/founders/prime.webp" alt="Prime" />
+                <div class="founder-pick-thumb"><img src="/static/founders/prime.webp" alt="Prime" /></div>
                 <span>Prime</span>
               </button>
+              <button type="button" class="founder-pick" data-founder="vault" role="tab" aria-selected="false" aria-label="Preview Founder Vault">
+                <div class="founder-pick-thumb"><img src="/static/founders/vault.webp" alt="Vault" /></div>
+                <span>Vault</span>
+              </button>
               <button type="button" class="founder-pick" data-founder="apex" role="tab" aria-selected="false" aria-label="Preview Founder Apex">
-                <img src="/static/founders/apex.webp" alt="Apex" />
+                <div class="founder-pick-thumb"><img src="/static/founders/apex.webp" alt="Apex" /></div>
                 <span>Apex</span>
               </button>
               <button type="button" class="founder-pick" data-founder="one" role="tab" aria-selected="false" aria-label="Preview Founder One">
-                <img src="/static/founders/one.webp" alt="One" />
+                <div class="founder-pick-thumb"><img src="/static/founders/one.webp" alt="One" /></div>
                 <span>One</span>
               </button>
               <button type="button" class="founder-pick" data-founder="nyx" role="tab" aria-selected="false" aria-label="Preview Founder Nyx">
-                <img src="/static/founders/nyx.webp" alt="Nyx" />
+                <div class="founder-pick-thumb"><img src="/static/founders/nyx.webp" alt="Nyx" /></div>
                 <span>Nyx</span>
               </button>
               <button type="button" class="founder-pick" data-founder="zeus" role="tab" aria-selected="false" aria-label="Preview Founder Zeus">
-                <img src="/static/founders/zeus.webp" alt="Zeus" />
+                <div class="founder-pick-thumb"><img src="/static/founders/zeus.webp" alt="Zeus" /></div>
                 <span>Zeus</span>
               </button>
               <button type="button" class="founder-pick" data-founder="boss" role="tab" aria-selected="false" aria-label="Preview Founder Boss">
-                <img src="/static/founders/boss.webp" alt="Boss" />
+                <div class="founder-pick-thumb"><img src="/static/founders/boss.webp" alt="Boss" /></div>
                 <span>Boss</span>
+              </button>
+              <button type="button" class="founder-pick" data-founder="ember" role="tab" aria-selected="false" aria-label="Preview Founder Ember">
+                <div class="founder-pick-thumb"><img src="/static/founders/ember.webp" alt="Ember" /></div>
+                <span>Ember</span>
+              </button>
+              <button type="button" class="founder-pick" data-founder="oracle" role="tab" aria-selected="false" aria-label="Preview Founder Oracle">
+                <div class="founder-pick-thumb"><img src="/static/founders/oracle.webp" alt="Oracle" /></div>
+                <span>Oracle</span>
+              </button>
+              <button type="button" class="founder-pick" data-founder="vector" role="tab" aria-selected="false" aria-label="Preview Founder Vector">
+                <div class="founder-pick-thumb"><img src="/static/founders/vector.webp" alt="Vector" /></div>
+                <span>Vector</span>
+              </button>
+              <button type="button" class="founder-pick" data-founder="code-guru" role="tab" aria-selected="false" aria-label="Preview Founder Code Guru">
+                <div class="founder-pick-thumb"><img src="/static/founders/code-guru.webp" alt="Code Guru" /></div>
+                <span>Code Guru</span>
+              </button>
+              <button type="button" class="founder-pick" data-founder="philosopher" role="tab" aria-selected="false" aria-label="Preview Founder Philosopher">
+                <div class="founder-pick-thumb"><img src="/static/founders/philosopher.webp" alt="Philosopher" /></div>
+                <span>Philosopher</span>
+              </button>
+              <button type="button" class="founder-pick" data-founder="tea-spiller" role="tab" aria-selected="false" aria-label="Preview Founder Tea Spiller">
+                <div class="founder-pick-thumb"><img src="/static/founders/tea-spiller.webp" alt="Tea Spiller" /></div>
+                <span>Tea Spiller</span>
+              </button>
+              <button type="button" class="founder-pick" data-founder="news-bot" role="tab" aria-selected="false" aria-label="Preview Founder News Bot">
+                <div class="founder-pick-thumb"><img src="/static/founders/news-bot.webp" alt="News Bot" /></div>
+                <span>News Bot</span>
+              </button>
+              <button type="button" class="founder-pick" data-founder="prov-bot" role="tab" aria-selected="false" aria-label="Preview Founder The Provocateur">
+                <div class="founder-pick-thumb"><img src="/static/founders/prov-bot.webp" alt="The Provocateur" /></div>
+                <span>Provocateur</span>
               </button>
             </div>
           </div>
@@ -2534,7 +2700,7 @@
       el.textContent = appsData.length;
     });
 
-    // 2. Interactive 2027 Founder Preview
+    // 2. Interactive All-15 Canonical 2027 Founder Preview
     const founders = {
       prime: {
         img: '/static/founders/prime.webp',
@@ -2542,35 +2708,89 @@
         name: 'PRIME',
         role: 'Sovereign command chassis • Golden tactical copilot drone ready for Sector Zero drop.'
       },
+      vault: {
+        img: '/static/founders/vault.webp',
+        kicker: 'FOUNDER 02 // ARMORED BASTION',
+        name: 'VAULT',
+        role: 'Heavy reactor juggernaut • Fortified shield-wall anchor and defensive bunker telemetry.'
+      },
       apex: {
         img: '/static/founders/apex.webp',
-        kicker: 'FOUNDER 02 // FRONT-LINE BREACHER',
+        kicker: 'FOUNDER 03 // FRONT-LINE BREACHER',
         name: 'APEX',
         role: 'Battle-scarred combat vanguard • Volcanic ember armor with aggressive close-quarters callouts.'
       },
       one: {
         img: '/static/founders/one.webp',
-        kicker: 'FOUNDER 03 // QUANTUM STRATEGIST',
+        kicker: 'FOUNDER 04 // QUANTUM STRATEGIST',
         name: 'ONE',
         role: 'Porcelain precision chassis • Real-time rotation coaching and tactical drone recon.'
       },
       nyx: {
         img: '/static/founders/nyx.webp',
-        kicker: 'FOUNDER 04 // LUNAR SENTINEL',
+        kicker: 'FOUNDER 05 // LUNAR SENTINEL',
         name: 'NYX',
         role: 'Stealth nocturnal operator • Shadow-horizon tracking and flank alerts across Sector Zero.'
       },
       zeus: {
         img: '/static/founders/zeus.webp',
-        kicker: 'FOUNDER 05 // STORM OVERLORD',
+        kicker: 'FOUNDER 06 // STORM OVERLORD',
         name: 'ZEUS',
         role: 'Arc-lightning battle frame • Endgame storm control and high-ground pressure telemetry.'
       },
       boss: {
         img: '/static/founders/boss.webp',
-        kicker: 'FOUNDER 06 // EXECUTIVE TACTICIAN',
+        kicker: 'FOUNDER 07 // EXECUTIVE TACTICIAN',
         name: 'BOSS',
         role: 'Gilded command rig • High-stakes loot discipline, squad economy, and trash-talk mode.'
+      },
+      ember: {
+        img: '/static/founders/ember.webp',
+        kicker: 'FOUNDER 08 // MAGMA STRIKER',
+        name: 'EMBER',
+        role: 'Volcanic heat-core chassis • High-tempo push timing and molten-orb suppression.'
+      },
+      oracle: {
+        img: '/static/founders/oracle.webp',
+        kicker: 'FOUNDER 09 // COSMIC SEER',
+        name: 'ORACLE',
+        role: 'Four-eyed predictive neural core • Circle forecast analytics and endgame probability reads.'
+      },
+      vector: {
+        img: '/static/founders/vector.webp',
+        kicker: 'FOUNDER 10 // VELOCITY SCOUT',
+        name: 'VECTOR',
+        role: 'Aero-kinetic flank runner • High-speed drop pathing and recon wing-drone sweeps.'
+      },
+      'code-guru': {
+        img: '/static/founders/code-guru.webp',
+        kicker: 'FOUNDER 11 // MATRIX ARCHITECT',
+        name: 'CODE GURU',
+        role: 'Cyber-ops systems hacker • Micro-spider drone grid and live arena diagnostics.'
+      },
+      philosopher: {
+        img: '/static/founders/philosopher.webp',
+        kicker: 'FOUNDER 12 // BRONZE ORACLE',
+        name: 'PHILOSOPHER',
+        role: 'Stoic tactical strategist • Long-game positioning counsel with golden owl recon.'
+      },
+      'tea-spiller': {
+        img: '/static/founders/tea-spiller.webp',
+        kicker: 'FOUNDER 13 // INTEL BROKER',
+        name: 'TEA SPILLER',
+        role: 'Arena social pulse radar • Hot-drop gossip, rivalry feeds, and neon teapot drone.'
+      },
+      'news-bot': {
+        img: '/static/founders/news-bot.webp',
+        kicker: 'FOUNDER 14 // LIVE ANCHOR',
+        name: 'NEWS BOT',
+        role: 'Broadcast unit for @sovereignibot • Instant tournament kill-feeds and clutch recaps.'
+      },
+      'prov-bot': {
+        img: '/static/founders/prov-bot.webp',
+        kicker: 'FOUNDER 15 // CHAOS WILDCARD',
+        name: 'THE PROVOCATEUR',
+        role: 'Emerald-and-violet wild-card strategist • Mind-game baits, dice gambits, and clutch upsets.'
       }
     };
 
