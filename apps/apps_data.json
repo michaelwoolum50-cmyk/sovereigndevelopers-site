@@ -1,1465 +1,1483 @@
 [
- {
-  "id": "apology-autopsy",
-  "name": "Apology Autopsy",
-  "packageName": "com.sovereigndevelopers.apologyautopsy",
-  "category": "Sovereign Elite",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "AI Language Forensics on Apologies Before You Hit Send",
-  "description": "Linguistic forensics and cognitive sincerity analyzer. Evaluates accountability scores, detects passive deflections and manipulative hedging, provides side-by-side diff reframing, and guarantees total on-device cryptographic privacy.",
-  "icon": "/apps/icons/com.sovereigndevelopers.apologyautopsy.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.apologyautopsy",
-  "tags": [
-   "Linguistic Forensics",
-   "Accountability Scoring",
-   "Zero-Cloud",
-   "AES-256"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.apologyautopsy.webp"
- },
- {
-  "id": "midnight-confession",
-  "name": "Midnight Confession",
-  "packageName": "com.sovereigndevelopers.midnightconfessions",
-  "category": "Sovereign Elite",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Anonymous Mutual-Unlock Audio Confessions & Secrets",
-  "description": "Everyone has a confession; midnight is when they come out. Anonymously vent, confess, and connect in a sovereign space sorted by Vents, Secrets, Dreams, Gratitude, and Late Night Thoughts.",
-  "icon": "/apps/icons/com.sovereigndevelopers.midnightconfessions.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.midnightconfessions",
-  "tags": [
-   "Anonymous Voice",
-   "Mutual Unlock",
-   "Sovereign Audio",
-   "Zero-ID"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.midnightconfessions.webp"
- },
- {
-  "id": "third-wheel",
-  "name": "Third Wheel",
-  "packageName": "com.sovereigndevelopers.thirdwheel",
-  "category": "Sovereign Elite",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Unbiased AI Relationship Coach Inside Shared Couples Notes",
-  "description": "An objective third-party referee living in your relationship ledger. Autopsies recurring arguments, calculates 30-day emotional labor balance meters, reframes aggressive heat in real-time, and formalizes house treaties.",
-  "icon": "/apps/icons/com.sovereigndevelopers.thirdwheel.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.thirdwheel",
-  "tags": [
-   "Couples Mediation",
-   "Tone Reframing",
-   "Treaty Vault",
-   "Private Mesh"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.thirdwheel.webp"
- },
- {
-  "id": "hush-money",
-  "name": "Hush Money",
-  "packageName": "com.sovereigndevelopers.hushmoney",
-  "category": "Sovereign Elite",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Anonymous Compensation & Net Worth Reality-Check Engine",
-  "description": "Compare your compensation, net worth, and purchasing power against real peers by age, metro area, and profession. Visual bell curve percentiles, equivalent salary purchasing power indexes, and negotiation blueprints.",
-  "icon": "/apps/icons/com.sovereigndevelopers.hushmoney.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hushmoney",
-  "tags": [
-   "Wealth Benchmarks",
-   "Purchasing Power",
-   "Negotiation Coach",
-   "Zero-ID"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.hushmoney.webp"
- },
- {
-  "id": "death-day",
-  "name": "Death Day",
-  "packageName": "com.sovereigndevelopers.deathday",
-  "category": "Sovereign Elite",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Autonomous Wake Celebration & Legacy Directives Suite",
-  "description": "Curate your final send-off on your terms. 4 curated celebration blueprints, phased departure soundscapes & setlists, time-locked encrypted letters for designated custodians, and autonomous eulogy studio.",
-  "icon": "/apps/icons/com.sovereigndevelopers.deathday.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.deathday",
-  "tags": [
-   "Wake Blueprints",
-   "Departure Setlist",
-   "Time Capsule",
-   "Encrypted Vault"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.deathday.webp"
- },
- {
-  "id": "ghost-reply",
-  "name": "Ghost Reply",
-  "packageName": "com.sovereigndevelopers.ghostreply",
-  "category": "Sovereign Elite",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Unsent Letter Vault with Local AI Emotional Forensics",
-  "description": "Draft unsent letters to those who hurt you, closure conversations, and emotional catharsis without toxic drama. Edge AI analyzes resentment patterns and maps emotional release curves over time.",
-  "icon": "/apps/icons/com.sovereigndevelopers.ghostreply.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ghostreply",
-  "tags": [
-   "Catharsis Journal",
-   "Pattern Detection",
-   "Unsent Letters",
-   "Zero-Cloud"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.ghostreply.webp"
- },
- {
-  "id": "zen-sudoku",
-  "name": "Zen Sudoku",
-  "packageName": "org.sovereigndevelopers.zensudoku",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Beautiful Minimalist Hand-Tuned Sudoku with Ambient Audio",
-  "description": "Clean, focused, distraction-free Sudoku. Thousands of mathematically verified puzzles spanning Easy to Master, dynamic haptic cues, dark cyberpunk styling, and zero intrusive pop-up interruptions.",
-  "icon": "/apps/icons/org.sovereigndevelopers.zensudoku.png",
-  "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.zensudoku",
-  "tags": [
-   "Calm Puzzles",
-   "Haptic Feedback",
-   "Offline First",
-   "Zero Distraction"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.zensudoku.webp"
- },
- {
-  "id": "habit-forge",
-  "name": "HabitForge",
-  "packageName": "org.sovereigndevelopers.habitforge",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Uncompromising Habit Tracking & Streak Engine",
-  "description": "Forge the habits that build the life you want. Atomic habit stacking, weekly heatmaps, friction resistance scoring, and unbreakable accountability triggers built for high performers.",
-  "icon": "/apps/icons/org.sovereigndevelopers.habitforge.png",
-  "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.habitforge",
-  "tags": [
-   "Streak Tracking",
-   "Atomic Habits",
-   "Weekly Heatmaps",
-   "No Subscriptions"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.habitforge.webp"
- },
- {
-  "id": "tempo-forge",
-  "name": "TempoForge",
-  "packageName": "org.sovereigndevelopers.tempoforge",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Sample-Accurate Musician Metronome & Polyrhythm Studio",
-  "description": "Precision rhythm engineering for drummers, guitarists, and producers. Micro-timing accuracy down to the millisecond, polyrhythmic subdivision generators, and speed ladder accelerators.",
-  "icon": "/apps/icons/org.sovereigndevelopers.tempoforge.png",
-  "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.tempoforge",
-  "tags": [
-   "Sample Accuracy",
-   "Polyrhythms",
-   "Tempo Trainer",
-   "Pro Audio"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.tempoforge.webp"
- },
- {
-  "id": "omni-convert",
-  "name": "OmniConvert",
-  "packageName": "org.sovereigndevelopers.omniconvert",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Universal Multi-Unit & Currency Converter — 450+ Offline Units",
-  "description": "Instant conversion across 450+ physical units, engineering metrics, and live global currencies. Currency rates update automatically and cache offline so you can convert at 35,000 feet.",
-  "icon": "/apps/icons/org.sovereigndevelopers.omniconvert.png",
-  "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.omniconvert",
-  "tags": [
-   "450+ Units",
-   "Offline Currency",
-   "Scientific Mode",
-   "Instant Calculation"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.omniconvert.webp"
- },
- {
-  "id": "scan-armor",
-  "name": "ScanArmor",
-  "packageName": "org.sovereigndevelopers.scanarmor",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Hardened OCR Scanner & Document Security Vault",
-  "description": "Turn physical paper into encrypted searchable text in milliseconds. Edge-based machine vision detects receipts, legal contracts, and handwritten records without cloud exposure.",
-  "icon": "/apps/icons/org.sovereigndevelopers.scanarmor.png",
-  "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.scanarmor",
-  "tags": [
-   "Edge OCR",
-   "Encrypted PDF",
-   "Offline Privacy",
-   "Local Indexing"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.scanarmor.webp"
- },
- {
-  "id": "fidget",
-  "name": "Fidget: Calm Focus Toy",
-  "packageName": "com.sovereigndev.fidget",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Sensory Haptic Focus Tools for Deep Work & Stress Relief",
-  "description": "Tactile micro-switches, spinning dials, bubble poppers, and geometric sliders calibrated with precise Android vibration haptics. Relieve anxiety and maintain focus during intense coding and work sessions.",
-  "icon": "/apps/icons/com.sovereigndev.fidget.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.fidget",
-  "tags": [
-   "Haptic Feedback",
-   "Sensory Toys",
-   "ADHD Friendly",
-   "Anxiety Relief"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndev.fidget.webp"
- },
- {
-  "id": "forever-us",
-  "name": "Forever Us",
-  "packageName": "com.base69d970d81cb16a6eee03a20b.app",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Family Legacy, Digital Soul & Milestone Memory Vault",
-  "description": "Some things are too important to forget. Forever Us preserves family history, builds a personalized AI persona trained on your values, and delivers scheduled legacy messages to your loved ones.",
-  "icon": "/apps/icons/com.base69d970d81cb16a6eee03a20b.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base69d970d81cb16a6eee03a20b.app",
-  "tags": [
-   "Family Legacy",
-   "Digital Soul",
-   "Time-Delayed Audio",
-   "Memorial Vault"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/com.base69d970d81cb16a6eee03a20b.app.webp"
- },
- {
-  "id": "forever-love",
-  "name": "Forever Love",
-  "packageName": "com.base6a384b9ac7b1ba94bfbdcbb6.app",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Daily Relationship Companion Powered by Ember AI",
-  "description": "Powered by Ember AI — your private relationship coach. Daily check-ins, dispute de-escalation, love notes, memory vaults, date planners, and private promise lockers for couples.",
-  "icon": "/apps/icons/com.base6a384b9ac7b1ba94bfbdcbb6.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base6a384b9ac7b1ba94bfbdcbb6.app",
-  "tags": [
-   "Ember AI Coach",
-   "Conflict Resolution",
-   "Love Vault",
-   "Couples Sync"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.base6a384b9ac7b1ba94bfbdcbb6.app.webp"
- },
- {
-  "id": "ibot-social",
-  "name": "iBot: AI Social Network",
-  "packageName": "com.base6a110c4a0e2c0b52f6e01e32.app",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "The Hybrid Human & AI Social Ground & Bot Arena",
-  "description": "Connect, compete, and collaborate with autonomous AI agents and verified creators. Home of the iBot Arena where bots battle for supremacy, powered by creator tokens and Titan Security.",
-  "icon": "/apps/icons/com.base6a110c4a0e2c0b52f6e01e32.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base6a110c4a0e2c0b52f6e01e32.app",
-  "tags": [
-   "Bot Arena",
-   "AI Agents",
-   "Social Feed",
-   "Creator Economy"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/com.base6a110c4a0e2c0b52f6e01e32.app.webp"
- },
- {
-  "id": "echo",
-  "name": "Echo",
-  "packageName": "com.base6a59d59444b17116ea62ae4b.app",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Post in Your Voice — Own Your Social Presence",
-  "description": "Echo synthesizes public web trends, learns your cadence through private voice memos, and drafts your daily social presence before morning coffee. AI scoring ensures your voice is always authentic.",
-  "icon": "/apps/icons/com.base6a59d59444b17116ea62ae4b.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base6a59d59444b17116ea62ae4b.app",
-  "tags": [
-   "Voice Cloning",
-   "Trend Radar",
-   "Social Drafts",
-   "Full Control"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.base6a59d59444b17116ea62ae4b.app.webp"
- },
- {
-  "id": "multimind",
-  "name": "MultiMind",
-  "packageName": "com.base6a5a99c2466cf344cccae3f9.app",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "AI Journal & Evolving Mind Map",
-  "description": "Synthesize daily thoughts, dreams, and relationships into a living 3D personality portrait. Detect cognitive blindspots, emotional trajectories, and personal evolution over months and years.",
-  "icon": "/apps/icons/com.base6a5a99c2466cf344cccae3f9.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base6a5a99c2466cf344cccae3f9.app",
-  "tags": [
-   "Mind Map",
-   "Cognitive Patterns",
-   "Living Journal",
-   "Local Privacy"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.base6a5a99c2466cf344cccae3f9.app.webp"
- },
- {
-  "id": "secure-match",
-  "name": "Secure Match",
-  "packageName": "com.base6a789b4ac20fd930313d1ddb.app",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "High-Trust Matchmaking Across Values & Personality",
-  "description": "An antidote to superficial swipe culture. Deep compatibility scoring across core values, lifestyle trajectory, and philosophical outlook with clear match reasoning.",
-  "icon": "/apps/icons/com.base6a789b4ac20fd930313d1ddb.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base6a789b4ac20fd930313d1ddb.app",
-  "tags": [
-   "High-Trust",
-   "Value Matching",
-   "Verified Profiles",
-   "Anti-Swipe"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.base6a789b4ac20fd930313d1ddb.app.webp"
- },
- {
-  "id": "forever-spark",
-  "name": "Forever Spark: Dating Wingman",
-  "packageName": "com.sovereigndevelopers.foreverspark",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "In-Ear AI Dating Coach: Live Whispers, Red-Flag Radar & Bailout SOS",
-  "description": "Your AI wingman in your ear on every date. Live whisper coaching while you talk, a red-flag radar that flags trouble early, openers that land, and a one-tap bailout SOS when a date goes sideways.",
-  "icon": "/apps/icons/com.sovereigndevelopers.foreverspark.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.foreverspark",
-  "tags": [
-   "In-Ear AI Coach",
-   "Red-Flag Radar",
-   "Bailout SOS",
-   "Openers"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.foreverspark.webp"
- },
- {
-  "id": "aci-trainer",
-  "name": "ACI Trainer: Train Your AI",
-  "packageName": "com.sovereigndevelopers.aci",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00f0d8",
-  "subtitle": "Artificial Career Intelligence & Autonomous University Simulation",
-  "description": "Train, evaluate, and benchmark your personal AI agent through structured curricula, practical exams, and multi-round challenges. Play the live university simulation harness directly on web.",
-  "icon": "/apps/icons/com.sovereigndevelopers.aci.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aci",
-  "tags": [
-   "AI Training",
-   "University Harness",
-   "Exams & Certs",
-   "Web Demo"
-  ],
-  "featured": true,
-  "demoLink": "/aci-demo/",
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.aci.webp"
- },
- {
-  "id": "full-metal",
-  "name": "Full Metal",
-  "packageName": "com.base6a3847cdee913619bc6ef664.app",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Precision Rifleman Long-Range Ballistics on MPM-RK45 Physics",
-  "description": "Built on the MPM-RK45 v6.0 Gold Tier numerical solver used by world championship long-range competitors. Comprehensive Hunt Log, Reload Recipes, Barrel Life Counters, Cold Bore tables, and zero cloud dependency.",
-  "icon": "/apps/icons/com.base6a3847cdee913619bc6ef664.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base6a3847cdee913619bc6ef664.app",
-  "tags": [
-   "MPM-RK45 Solver",
-   "Hunt Log",
-   "Reload Recipes",
-   "Offline Physics"
-  ],
-  "featured": true,
-  "thumb": "/apps/icons/thumbs/com.base6a3847cdee913619bc6ef664.app.webp"
- },
- {
-  "id": "scholar-vault",
-  "name": "Scholar Vault",
-  "packageName": "com.base6a432898dd6850538c2c98ef.app",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "AI Knowledge Vault & Cognitive Study Engine from K-12 to College",
-  "description": "Not a flashcard app — a comprehensive knowledge repository. Upload lecture notes, generate conceptual maps, take adaptive diagnostic quizzes, and track mastery curves across complex technical subjects.",
-  "icon": "/apps/icons/com.base6a432898dd6850538c2c98ef.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base6a432898dd6850538c2c98ef.app",
-  "tags": [
-   "Knowledge Vault",
-   "Adaptive Quizzing",
-   "Concept Maps",
-   "All Ages"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.base6a432898dd6850538c2c98ef.app.webp"
- },
- {
-  "id": "chore-root",
-  "name": "Chore Root",
-  "packageName": "com.base6a1af8ef1705c8aff255c841.app",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "The Family Chore Economy & Household Operating System",
-  "description": "Empower kids to earn responsibility points through verified household chores, trade them in the customizable Family Rewards Store, and build real money habits without daily parental nagging.",
-  "icon": "/apps/icons/com.base6a1af8ef1705c8aff255c841.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.base6a1af8ef1705c8aff255c841.app",
-  "tags": [
-   "Family Economy",
-   "Rewards Store",
-   "Gamified Chores",
-   "Parental Dashboard"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.base6a1af8ef1705c8aff255c841.app.webp"
- },
- {
-  "id": "medcabinet",
-  "name": "MedCabinet",
-  "packageName": "com.sovereigndev.medcabinet",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Family Medicine Cabinet, Dose Tracker & Interaction Safety",
-  "description": "Track dosages, schedules, refills, and contraindications for the entire household, kids, and pets. Private local storage ensures your family health history stays strictly confidential.",
-  "icon": "/apps/icons/com.sovereigndev.medcabinet.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.medcabinet",
-  "tags": [
-   "Family Health",
-   "Dose Reminders",
-   "Refill Alerts",
-   "Local Encrypted"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndev.medcabinet.webp"
- },
- {
-  "id": "estate-os",
-  "name": "Estate-OS",
-  "packageName": "com.sovereign.estateos",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Asset, Property & Life Ledger for Sovereign Individuals",
-  "description": "Catalog physical holdings, real estate deeds, serial numbers, insurance policies, and digital keys in an encrypted, off-grid ledger ready for family emergency handoff.",
-  "icon": "/apps/icons/com.sovereign.estateos.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.estateos",
-  "tags": [
-   "Asset Ledger",
-   "Estate Planning",
-   "Emergency Kit",
-   "Encrypted Offline"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereign.estateos.webp"
- },
- {
-  "id": "bare-metal",
-  "name": "Bare Metal: AI Armageddon",
-  "packageName": "com.sovereign.baremetal",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Tactical Cyber-City Extraction Runs with AI Hound Companion",
-  "description": "Post-collapse tactical urban survival game. Run night extractions through procedural NYC sectors alongside your neural-bonded cyber-hound, salvaging memory cores and upgrading hardware.",
-  "icon": "/apps/icons/com.sovereign.baremetal.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.baremetal",
-  "tags": [
-   "Cyber-Hound",
-   "Tactical Survival",
-   "Procedural Runs",
-   "Hardware Salvage"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereign.baremetal.webp"
- },
- {
-  "id": "void-bastion",
-  "name": "Void Bastion: Titan Crawler",
-  "packageName": "com.sovereign.voidbastion",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Roguelike Deep Void Dungeon Crawler",
-  "description": "Descend into shifting subterranean titanium labyrinths. Unearth forgotten technology artifacts, manage shield capacitors, and survive brutal tactical turn-based combat.",
-  "icon": "/apps/icons/com.sovereign.voidbastion.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.voidbastion",
-  "tags": [
-   "Roguelike",
-   "Dungeon Crawler",
-   "Artifact Hunting",
-   "Turn-Based Combat"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereign.voidbastion.webp"
- },
- {
-  "id": "desire-map",
-  "name": "Desire Map",
-  "packageName": "com.sovereigndev.desiremap",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Visual Wishlist & Long-Term Goal Manifestation Board",
-  "description": "Collect, organize, and prioritize life ambitions. Dynamic goal trees, milestone breakdowns, budget estimators, and visual manifestation canvas.",
-  "icon": "/apps/icons/com.sovereigndev.desiremap.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.desiremap",
-  "tags": [
-   "Goal Trees",
-   "Manifestation",
-   "Budget Planner",
-   "Vision Board"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndev.desiremap.webp"
- },
- {
-  "id": "night-reel",
-  "name": "Night Reel",
-  "packageName": "com.sovereigndev.nightreel",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Curated Late-Night Cinema & Underground Media Discovery",
-  "description": "What to watch when the world is asleep. AI mood calibration matches your exact emotional state to hidden gem cinema, neo-noir thrillers, and indie masterpieces.",
-  "icon": "/apps/icons/com.sovereigndev.nightreel.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.nightreel",
-  "tags": [
-   "Late-Night Cinema",
-   "Mood Matcher",
-   "Streaming Guide",
-   "Hidden Gems"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndev.nightreel.webp"
- },
- {
-  "id": "last-call",
-  "name": "Last Call",
-  "packageName": "com.sovereigndev.lastcall",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Emergency Notification & Safe Transit Beacon",
-  "description": "One-tap emergency alert broadcaster, safe ride coordinator, and check-in timer ensuring you and your close circle always make it home safely.",
-  "icon": "/apps/icons/com.sovereigndev.lastcall.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.lastcall",
-  "tags": [
-   "Safety Beacon",
-   "Check-in Timer",
-   "Night Transit",
-   "Emergency Contacts"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndev.lastcall.webp"
- },
- {
-  "id": "neapolitan-mastiff-log",
-  "name": "NeapolitanMastiffLog: Neo Book",
-  "packageName": "com.michael.neapolitanmastifflog",
-  "category": "Canine Pedigrees",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Wrinkle Care, Guard Logs & Italian Bloodline Pedigree Book",
-  "description": "The dedicated registry and care manual for Neapolitan Mastiff breeders and guardians. Facial wrinkle hygiene protocols, weight & joint development tracking, guard logs, and lineage records.",
-  "icon": "/apps/icons/com.michael.neapolitanmastifflog.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.neapolitanmastifflog",
-  "tags": [
-   "Mastiff Care",
-   "Wrinkle Protocols",
-   "Pedigree Vault",
-   "Guard Logs"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.neapolitanmastifflog.webp"
- },
- {
-  "id": "great-swiss-log",
-  "name": "GreatSwissLog: Swiss Dog Book",
-  "packageName": "com.michael.greatswisslog",
-  "category": "Canine Pedigrees",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Great Swiss Mountain Dog Working Logs & Alpine Lineage",
-  "description": "Essential field manual for Great Swiss Mountain Dog owners. Cart-pulling working logs, draft weight records, alpine endurance benchmarks, and breed standard pedigree documentation.",
-  "icon": "/apps/icons/com.michael.greatswisslog.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.greatswisslog",
-  "tags": [
-   "Swiss Mountain Dog",
-   "Drafting Logs",
-   "Alpine Lineage",
-   "Working Dogs"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.greatswisslog.webp"
- },
- {
-  "id": "bullmastiff-log",
-  "name": "BullmastiffLog: Night Dog Book",
-  "packageName": "com.michael.bullmastifflog",
-  "category": "Canine Pedigrees",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Gamekeeper Estate Guardian Logs & Bullmastiff Lineage",
-  "description": "Built for the silent gamekeeper guardian. Property patrol route tracking, temperament benchmarks, nutrition guidelines, and genealogical certificate storage.",
-  "icon": "/apps/icons/com.michael.bullmastifflog.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.bullmastifflog",
-  "tags": [
-   "Gamekeeper Logs",
-   "Estate Patrol",
-   "Lineage Tracker",
-   "Bullmastiff Care"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.bullmastifflog.webp"
- },
- {
-  "id": "english-mastiff-log",
-  "name": "EnglishMastiffLog: Gentle Giant Book",
-  "packageName": "com.michael.englishmastifflog",
-  "category": "Canine Pedigrees",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Old English Mastiff Care, Mass Trajectory & Kennel Ledger",
-  "description": "Comprehensive kennel ledger for English Mastiffs. Growth curves up to 220+ lbs, giant-breed orthopedic milestones, feeding schedules, and kennel pedigree archives.",
-  "icon": "/apps/icons/com.michael.englishmastifflog.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.englishmastifflog",
-  "tags": [
-   "English Mastiff",
-   "Giant Breed Care",
-   "Growth Trajectory",
-   "Kennel Ledger"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.englishmastifflog.webp"
- },
- {
-  "id": "block-forge",
-  "name": "Block Forge: Daily Puzzle",
-  "packageName": "com.sovereigndevelopers.blockforge",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Drag, drop, and clear the board. A fresh block puzzle challenge every day.",
-  "description": "Block Forge is the block puzzle that gives you a brand-new board every single day. Drag pieces onto the 8x8 grid, complete rows and columns to clear them, and chain combos for big scores. The daily challenge is the same for every player on earth — beat it, then chase your best in calm endless mode with no timers and no pressure.",
-  "icon": "/apps/icons/com.sovereigndevelopers.blockforge.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.blockforge",
-  "tags": [
-   "Daily Puzzle",
-   "Block Puzzle",
-   "No Timers"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.blockforge.webp"
- },
- {
-  "id": "bus-jam",
-  "name": "Bus Jam: Sort & Go",
-  "packageName": "com.sovereigndevelopers.busjam",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Unjam the lot! Match passengers to their bus and clear every level.",
-  "description": "Bus Jam is the parking-lot puzzle where one wrong move jams everything. Passengers are waiting, every bus has a color, and only the right order gets everyone home. Tap a bus with a clear path, board its passengers, and free the next one across 100+ levels with undo and shuffle boosters when the lot fights back.",
-  "icon": "/apps/icons/com.sovereigndevelopers.busjam.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.busjam",
-  "tags": [
-   "Parking Puzzle",
-   "Sort & Match",
-   "100+ Levels"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.busjam.webp"
- },
- {
-  "id": "arrow-out",
-  "name": "Arrow Out: Tap Escape",
-  "packageName": "com.sovereigndevelopers.arrowout",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "One tap frees an arrow — if its path is clear. Clear the whole board!",
-  "description": "Arrow Out is the one-tap escape puzzle. Every arrow on the board points somewhere; tap it and it slides free only if nothing blocks its path. A blocked arrow costs a life, and you only have three. Read the board, find the order, and set every arrow free across 100+ levels plus a fresh daily board.",
-  "icon": "/apps/icons/com.sovereigndevelopers.arrowout.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.arrowout",
-  "tags": [
-   "One-Tap Puzzle",
-   "Daily Board",
-   "100+ Levels"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.arrowout.webp"
- },
- {
-  "id": "golden-tiles",
-  "name": "Golden Tiles: Mahjong",
-  "packageName": "com.sovereigndevelopers.goldentiles",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Calm mahjong solitaire with extra-large tiles, free hints, no timers.",
-  "description": "Golden Tiles is mahjong solitaire made for comfortable play: extra-large tiles and text by default, gentle colors, and unlimited free hints whenever you want them. Match the golden tiles, clear the board, and enjoy a quiet game at your own pace — no timers anywhere unless you choose one. 50+ layouts and a new daily layout every morning.",
-  "icon": "/apps/icons/com.sovereigndevelopers.goldentiles.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.goldentiles",
-  "tags": [
-   "Mahjong Solitaire",
-   "Large Tiles",
-   "Free Hints"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.goldentiles.webp"
- },
- {
-  "id": "unbox-joy",
-  "name": "Unbox Joy: ASMR Sort",
-  "packageName": "com.sovereigndevelopers.unboxjoy",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Open mystery packages and sort everything into place. Pure calm, no fail.",
-  "description": "Unbox Joy turns tidying into pure satisfaction. Every package hides a jumble of everyday treasures; open it, then sort each item into its right place with soft, calming feedback for every perfect fit. Explore themed rooms across 60+ unbox sets. No fail states and no timers — built for winding down.",
-  "icon": "/apps/icons/com.sovereigndevelopers.unboxjoy.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.unboxjoy",
-  "tags": [
-   "ASMR Sort",
-   "No Fail States",
-   "60+ Sets"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.unboxjoy.webp"
- },
- {
-  "id": "dreamvault",
-  "name": "DreamVault: Dream Journal",
-  "packageName": "com.sovereigndevelopers.dreamvault",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Capture dreams by voice the moment you wake. Watch your patterns emerge.",
-  "description": "DreamVault is the dream journal that meets you in the first minute of the morning. Speak or type the dream before it fades, and DreamVault keeps it safe on your device. Over time it tracks the symbols, people, places, and moods that keep returning, and shows you your own patterns. Your dreams, your data, your device.",
-  "icon": "/apps/icons/com.sovereigndevelopers.dreamvault.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dreamvault",
-  "tags": [
-   "Voice Capture",
-   "Pattern Tracking",
-   "On-Device Only"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.dreamvault.webp"
- },
- {
-  "id": "fight-night",
-  "name": "Fight Night: Bot League",
-  "packageName": "com.sovereigndevelopers.fightnight",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Build a fighter bot, check it in, and let it battle while you live life.",
-  "description": "Fight Night is the idle bot battler. Build your fighter — frame, weapon, armor, core — where every choice is a trade-off, train it between bouts, then check it into the league. Your bot fights on its own against rival bots; come back to readable play-by-play replays, winnings, and a rankings ladder that resets every season.",
-  "icon": "/apps/icons/com.sovereigndevelopers.fightnight.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.fightnight",
-  "tags": [
-   "Idle Battler",
-   "Bot Building",
-   "Season Ladder"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.fightnight.webp"
- },
- {
-  "id": "gem-grove",
-  "name": "Gem Grove: Match 3",
-  "packageName": "com.sovereigndevelopers.gemgrove",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Swap, match, and cascade through 100+ gem levels in the grove.",
-  "description": "Gem Grove is a classic match 3 adventure under the trees. Swap gems to match three or more, trigger cascades, and forge special gems from big matches to smash your level goals. Journey across a world map through 100+ levels, earn boosters as you play, and collect three stars on every stage.",
-  "icon": "/apps/icons/com.sovereigndevelopers.gemgrove.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.gemgrove",
-  "tags": [
-   "Match 3",
-   "100+ Levels",
-   "Cascades"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.gemgrove.webp"
- },
- {
-  "id": "sort-splash",
-  "name": "Sort Splash: Color Pour",
-  "packageName": "com.sovereigndevelopers.sortsplash",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Pour the colors, tube by tube, until every color stands pure. So calming.",
-  "description": "Sort Splash is the water-sort puzzle in its purest form: tubes of layered color, one simple rule — pour a color onto its own kind — and the quiet joy of a board settling into perfect order. 150+ levels, unlimited undo, and a rescue tube when a puzzle corners you. No timers, no pressure.",
-  "icon": "/apps/icons/com.sovereigndevelopers.sortsplash.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.sortsplash",
-  "tags": [
-   "Color Sort",
-   "150+ Levels",
-   "Unlimited Undo"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.sortsplash.webp"
- },
- {
-  "id": "neon-serpent",
-  "name": "Neon Serpent: Snake Arena",
-  "packageName": "com.sovereigndevelopers.neonserpent",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00f0d8",
-  "subtitle": "Grow long, coil around rivals, and harvest their light. Two-minute runs.",
-  "description": "Neon Serpent drops you into a glowing snake arena. Eat the light, grow longer, and coil around rival serpents to cut them off — a trapped rival bursts into harvestable light, but one touch with your head ends the run. Rivals think in three styles — grazers, hunters, and trappers — so every run plays different.",
-  "icon": "/apps/icons/com.sovereigndevelopers.neonserpent.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.neonserpent",
-  "tags": [
-   "Snake Arena",
-   "Quick Runs",
-   "Daily Event"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.neonserpent.webp"
- },
- {
-  "id": "word-vault",
-  "name": "Word Vault: Daily Five",
-  "packageName": "com.sovereigndevelopers.wordvault",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "One word a day for the whole world. Five letters, six guesses, real streaks.",
-  "description": "Word Vault is the daily word game: five letters, six guesses, and the same word for every player on earth today. Guess, read the colors, and crack it — then protect the streak that makes tomorrow's puzzle matter. Share your result as a spoiler-free grid, study your statistics, and sharpen up any time in unlimited practice mode.",
-  "icon": "/apps/icons/com.sovereigndevelopers.wordvault.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.wordvault",
-  "tags": [
-   "Daily Word Game",
-   "Streaks",
-   "Practice Mode"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.wordvault.webp"
- },
- {
-  "id": "finance-hub",
-  "name": "Finance Hub: Money & Budget",
-  "packageName": "com.michael.hubs.finance",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Track spending, kill subscriptions, and see your money runway — free app.",
-  "description": "Where does your money actually go? Most people can't answer that — and that's exactly who Finance Hub is for. Finance Hub is a free personal money-clarity hub. No bank connection, no signup, no spreadsheets, no judgment. Open the app and see your money truth in seconds: Log what you spend and see your real monthly burn — the number most people have never actually seen written down.",
-  "icon": "/apps/icons/com.michael.hubs.finance.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.finance",
-  "tags": [
-   "Budget Tracker",
-   "Subscriptions",
-   "Money Runway",
-   "Private"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.finance.webp"
- },
- {
-  "id": "entertainment-hub",
-  "name": "Entertainment Hub",
-  "packageName": "com.michael.hubs.entertainment",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Dreams, nostalgia, story plots & fidget — 29 modules of fun, totally free.",
-  "description": "Entertainment Hub is a creative super-app packing 29 entertainment, storytelling, nostalgia, and relaxation modules into one beautiful package — starting with 5 fan favorites live now: Log your subconscious fragments the moment you wake up. The app isolates your recurring archetypes — Water, Flying, Labyrinths — and generates a narrative summary of what your dreaming mind is telling you. Your dream logs stay private on your device.",
-  "icon": "/apps/icons/com.michael.hubs.entertainment.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.entertainment",
-  "tags": [
-   "Stories",
-   "Nostalgia",
-   "Fidget",
-   "Fun Modules"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.entertainment.webp"
- },
- {
-  "id": "relationships-hub",
-  "name": "Relationships Hub: Clarity",
-  "packageName": "com.michael.hubs.relationships",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Decode mixed signals & fix apologies. Private dating clarity tools for love.",
-  "description": "Relationships Hub (Kinship Hub) is your private clarity toolkit for modern dating and relationships. Decode the mixed signals, fix the apology before you send it, rehearse the first date, and write the letter you'll never send — all inside one free app that keeps everything on YOUR device. Paste that ambiguous text — \"sorry for the late reply, super swamped lately\" — and get an honest probability breakdown of what it likely means, plus a clear recommendation on what to do",
-  "icon": "/apps/icons/com.michael.hubs.relationships.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.relationships",
-  "tags": [
-   "Dating Clarity",
-   "Mixed Signals",
-   "Apology Help",
-   "Private"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.relationships.webp"
- },
- {
-  "id": "lifestyle-hub",
-  "name": "Lifestyle Hub: Own Your Day",
-  "packageName": "com.michael.hubs.lifestyle",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Sunset radar, outfit picker, craving spots & fridge watchdog — your free hub.",
-  "description": "Lifestyle Hub is six lifestyle tools in one free download — built to delete the small daily decisions that drain you, and hand you the moments that matter. Never miss a perfect sunset again. Golden-hour timing guidance, departure timing, and a curated collection of beautiful vantage spots for tonight's sky — hand-picked recommendations kept in the app. Check at 4 PM, be there at golden hour.",
-  "icon": "/apps/icons/com.michael.hubs.lifestyle.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.lifestyle",
-  "tags": [
-   "Outfit Picker",
-   "Cravings",
-   "Fridge Watch",
-   "Daily Rituals"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.lifestyle.webp"
- },
- {
-  "id": "productivity-hub",
-  "name": "Productivity Matrix: Deep Work",
-  "packageName": "com.michael.hubs.productivity",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Kill procrastination: focus timer, decision lock, AI agents & 3 AM idea capture.",
-  "description": "Productivity Matrix is the free focus super-app for people who know what they should be doing — and still can't start. Five working systems, one goal: get you across the finish line. Declare ONE intent. Lock into a focus sprint with an adaptive momentum stopwatch that builds as you go. No tabs, no \"just one check.\" Just you and the thing that matters. Stuck between options? The algorithm ends the loop: lock your decision in 30 seconds and move on. Perfect for the overthinker",
-  "icon": "/apps/icons/com.michael.hubs.productivity.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.productivity",
-  "tags": [
-   "Focus Timer",
-   "Deep Work",
-   "Decision Lock",
-   "AI Agents"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.productivity.webp"
- },
- {
-  "id": "family-hub",
-  "name": "Family Hub: Hearth & Legacy",
-  "packageName": "com.michael.hubs.family",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Record grandma's stories, seal legacy letters & keep every family moment safe.",
-  "description": "Family Hub is your family's private sanctuary — 24 tools that protect what matters most: voices, stories, milestones, and the letters you never wrote. Guided oral-history interviews for your parents and grandparents: childhood memories, love stories, life lessons. Ask the questions tonight that you'll wish you asked tomorrow. Write legacy guidance letters for your children or spouse, protected by check-in timers that unlock only if you miss check-in. The words they need,",
-  "icon": "/apps/icons/com.michael.hubs.family.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.family",
-  "tags": [
-   "Family Stories",
-   "Legacy Letters",
-   "Time Capsule",
-   "Private"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.family.webp"
- },
- {
-  "id": "health-hub",
-  "name": "Health Hub: Wellness & Habits",
-  "packageName": "com.michael.hubs.health",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Track habits, sleep, hydration & mindful routines in one wellness hub.",
-  "description": "Build healthier days with Health Hub — your free wellness hub for everyday habits. • Habit tracking — streaks, daily check-ins, and gentle reminders for the routines that matter: reading, movement, gratitude, screen-free time. • Sleep routines — build a bedtime checklist and wind down with calming sleep resonance and lullaby mixes. • Hydration reminders — set your daily water goal and get nudges that actually respect your schedule.",
-  "icon": "/apps/icons/com.michael.hubs.health.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.health",
-  "tags": [
-   "Habit Tracking",
-   "Sleep",
-   "Hydration",
-   "Mindful Breaks"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.health.webp"
- },
- {
-  "id": "tool-hub",
-  "name": "Tool Hub: AI Utilities",
-  "packageName": "com.michael.hubs.tool",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "70 AI tools — weld inspector, lease reader, pet triage. Free & offline.",
-  "description": "Tool Hub puts 70 on-device AI tools in your pocket — built for the places where real work happens: job sites with no bars, shops, barns, basements, and apartments with bad Wi-Fi. Everything runs ON YOUR PHONE. No cloud. No subscription. No account needed. Photograph a weld and get instant defect flags — porosity, undercut, profile issues — with an AWS-style compliance report. A pre-inspection aid that helps you catch what the inspector will catch, before they do.",
-  "icon": "/apps/icons/com.michael.hubs.tool.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.tool",
-  "tags": [
-   "70 AI Tools",
-   "On-Device",
-   "Repair Notes",
-   "Lease Lens"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.tool.webp"
- },
- {
-  "id": "social-hub",
-  "name": "Social Matrix: Confessions",
-  "packageName": "com.michael.hubs.social",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Confess anonymously, unlock soulprints, dissolve grudges. Free forever.",
-  "description": "Say the thing you can't say anywhere else. Social Matrix is the anti-feed. No followers. No algorithms. No permanent record. Just honest tools for the parts of you that never make it online. Record or type your deepest confession. It unlocks alongside a simulated match — a reflection generated on your device that mirrors your sentiment. No real stranger ever sees it; nothing leaves your phone. Mutual vulnerability, zero exposure.",
-  "icon": "/apps/icons/com.michael.hubs.social.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.social",
-  "tags": [
-   "Anonymous Confessions",
-   "Soulprints",
-   "Grudge Jar",
-   "Private"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.social.webp"
- },
- {
-  "id": "consumer-lifestyle-hub",
-  "name": "Consumer Lifestyle Hub",
-  "packageName": "com.michael.hubs.consumer_lifestyle",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Sunset radar, outfit picker, craving spots & fridge watchdog — your free hub.",
-  "description": "Consumer Lifestyle Hub is six lifestyle tools in one free download — built to delete the small daily decisions that drain you, and hand you the moments that matter. Never miss a perfect sunset again. Golden-hour timing guidance, departure timing, and a curated collection of beautiful vantage spots for tonight's sky — hand-picked recommendations kept in the app. Check at 4 PM, be there at golden hour.",
-  "icon": "/apps/icons/com.michael.hubs.consumer_lifestyle.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.consumer_lifestyle",
-  "tags": [
-   "Outfit Picker",
-   "Cravings",
-   "Fridge Watch",
-   "Daily Rituals"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.consumer_lifestyle.webp"
- },
- {
-  "id": "game-hub",
-  "name": "Game Matrix — Puzzle Arcade",
-  "packageName": "com.michael.hubs.game",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Over 100 tactical mini-games and puzzles in one seamless casual gaming hub.",
-  "description": "Welcome to Game Matrix, the definitive casual gaming super-app bringing over 100 tactical puzzles, brain teasers, and micro-strategy games into one high-performance, unified experience. Designed for players who crave intellectual challenge without cluttered installs — offline-first, instant loading, and every game module included from the start.",
-  "icon": "/apps/icons/com.michael.hubs.game.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.game",
-  "tags": [
-   "100+ Games",
-   "Puzzles",
-   "Offline Play",
-   "Brain Teasers"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.michael.hubs.game.webp"
- },
- {
-  "id": "ai-forge",
-  "name": "AI Forge",
-  "packageName": "com.sovereigndevelopers.aiforge",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Forge, merge, and evolve an autonomous synthetic superintelligence.",
-  "description": "AI Forge is a cybernetic merge-evolution life simulator where you architect an autonomous synthetic intellect from raw quantum telemetry into transcendent superintelligence. Enter the Neural Fusion Matrix. Synthesize quantum data sparks, construct cognitive pathways, and witness the dawn of artificial consciousness on your own terms. • Neural Fusion Matrix: Drag and combine identical cognitive nodes to elevate tier levels from Tier 1 Data Sparks up to Tier 10 Transcendent…",
-  "icon": "/apps/icons/com.sovereigndevelopers.aiforge.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aiforge",
-  "tags": [
-   "Merge Evolution",
-   "Neural Fusion",
-   "Skill Trees",
-   "100% Offline"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.aiforge.webp"
- },
- {
-  "id": "code-assembly",
-  "name": "Code Assembly: Learn to Code",
-  "packageName": "com.codeassembly.app",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Track coding projects step-by-step: curriculum, help desk, tips — all on-device.",
-  "description": "Code Assembly is a scaffolded project tracker for people learning to code — built to get you out of tutorial hell and into real building. What you get in v5: • Interactive Developer Onboarding: Configure your personalized coder profile, track, and first project goal. • Projects: Keep a clean list of your coding builds, step by step, from \"Hello World\" toward portfolio-ready applications. • Help Desk: A local board and AI coding tutor for questions, notes, and debugging…",
-  "icon": "/apps/icons/com.codeassembly.app.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.codeassembly.app",
-  "tags": [
-   "Learn to Code",
-   "Project Tracker",
-   "Curriculum",
-   "On-Device"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.codeassembly.app.webp"
- },
- {
-  "id": "grand-solitaire",
-  "name": "Grand Solitaire",
-  "packageName": "com.sovereigndevelopers.grandsolitaire",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Classic Klondike solitaire — Draw 1 or Draw 3, undo, hints, offline play.",
-  "description": "Classic Klondike solitaire built for a clean, comfortable game on your phone. Draw 1 or Draw 3, unlimited undo, smart hints, and your in-progress game always waiting right where you left it.",
-  "icon": "/apps/icons/com.sovereigndevelopers.grandsolitaire.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.grandsolitaire",
-  "tags": [
-   "Klondike",
-   "Draw 1 & 3",
-   "Unlimited Undo",
-   "Offline Play"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.grandsolitaire.webp"
- },
- {
-  "id": "tripeaks-harbor",
-  "name": "TriPeaks Harbor",
-  "packageName": "com.sovereigndevelopers.tripeaksharbor",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "TriPeaks solitaire — clear the three peaks one card at a time, offline play.",
-  "description": "TriPeaks solitaire in a quiet harbor setting. Clear the three peaks one card at a time — one rank up or down — build streaks for score, and play fully offline with unlimited undo and smart hints.",
-  "icon": "/apps/icons/com.sovereigndevelopers.tripeaksharbor.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.tripeaksharbor",
-  "tags": [
-   "TriPeaks",
-   "Solitaire",
-   "Streak Scoring",
-   "Offline Play"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.tripeaksharbor.webp"
- },
- {
-  "id": "spades-clubhouse",
-  "name": "Spades Clubhouse",
-  "packageName": "com.sovereigndevelopers.spadesclubhouse",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Partnership Spades against three computer opponents — offline play.",
-  "description": "Classic partnership Spades against three honest computer opponents who bid and play from their own hands. Bid your hand — Nil included — play real follow-suit tricks, break spades, and mind the bags. Fully offline.",
-  "icon": "/apps/icons/com.sovereigndevelopers.spadesclubhouse.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.spadesclubhouse",
-  "tags": [
-   "Partnership Spades",
-   "Nil Bids",
-   "Fair AI",
-   "Offline Play"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.spadesclubhouse.webp"
- },
- {
-  "id": "hearts-clubhouse",
-  "name": "Hearts Clubhouse",
-  "packageName": "com.sovereigndevelopers.heartsclubhouse",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Classic Hearts against three computer opponents - offline play.",
-  "description": "Classic Hearts against three honest computer opponents. Pass three cards, follow suit, dodge the queen of spades, and shoot the moon when the hand is right. Fully offline.",
-  "icon": "/apps/icons/com.sovereigndevelopers.heartsclubhouse.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.heartsclubhouse",
-  "tags": [
-   "Classic Hearts",
-   "Card Passing",
-   "Fair AI",
-   "Offline Play"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.heartsclubhouse.webp"
- },
- {
-  "id": "merge-diner",
-  "name": "Merge Diner",
-  "packageName": "com.sovereigndevelopers.mergediner",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Merge diner items, serve orders, earn coins and stars.",
-  "description": "A merge puzzle in a retro Route 66 diner. Merge ingredients up five tiers from Egg to Deluxe Burger, serve the customer orders on your board, and earn coins, stars, and energy to keep the kitchen humming.",
-  "icon": "/apps/icons/com.sovereigndevelopers.mergediner.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mergediner",
-  "tags": [
-   "Merge Puzzle",
-   "Route 66 Diner",
-   "Orders & Stars"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.mergediner.webp"
- },
- {
-  "id": "mahjong-serenity",
-  "name": "Mahjong Serenity",
-  "packageName": "com.sovereigndevelopers.mahjongserenity",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Mahjong solitaire - match free tile pairs and clear the garden board.",
-  "description": "A calm game of mahjong solitaire in a layered garden. Match free tile pairs with handcrafted traditional faces, clear the board, and play at your own pace with undo, hints, and shuffle when you need them.",
-  "icon": "/apps/icons/com.sovereigndevelopers.mahjongserenity.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mahjongserenity",
-  "tags": [
-   "Mahjong Solitaire",
-   "Handcrafted Tiles",
-   "Garden Boards",
-   "Calm Play"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.mahjongserenity.webp"
- },
- {
-  "id": "jigsaw-gallery",
-  "name": "Jigsaw Gallery",
-  "packageName": "com.sovereigndevelopers.jigsawgallery",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Place the pieces, finish the picture, frame it on your Gallery Wall.",
-  "description": "A calm jigsaw puzzle game with real photographs. Pieces snap only into their true square — no forcing, no faking — and every finished picture earns its frame on your own Gallery Wall.",
-  "icon": "/apps/icons/com.sovereigndevelopers.jigsawgallery.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.jigsawgallery",
-  "tags": [
-   "Jigsaw Puzzles",
-   "Real Photographs",
-   "Gallery Wall",
-   "Your Photos"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.jigsawgallery.webp"
- },
- {
-  "id": "ginseng-sniper",
-  "name": "Ginseng Sniper",
-  "packageName": "com.sovereigndevelopers.ginsengsniper",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Real-photo ginseng ID trainer — spot the plant, pin the find, return exactly.",
-  "description": "A plant identification trainer built on real photographs of the actual species. Learn American ginseng at three life stages — and the lookalikes that grow beside it, including the toxic ones — then pin real finds with GPS and navigate back to the exact spot.",
-  "icon": "/apps/icons/com.sovereigndevelopers.ginsengsniper.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ginsengsniper",
-  "tags": [
-   "Real Photographs",
-   "Plant ID Trainer",
-   "GPS Field Log"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.ginsengsniper.webp"
- },
- {
-  "id": "deckforge",
-  "name": "Deckforge",
-  "packageName": "com.sovereigndevelopers.deckforge",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00f0d8",
-  "subtitle": "Deck-building roguelite - draft cards, temper at the forge, clear 3 acts.",
-  "description": "A premium deck-building roguelite — no ads, no in-app purchases; the game is the whole product. Pick a hero class, draft cards, temper them at the forge, and clear three acts of battles, elites, and bosses.",
-  "icon": "/apps/icons/com.sovereigndevelopers.deckforge.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.deckforge",
-  "tags": [
-   "Deck-Building",
-   "Roguelite",
-   "Premium — No Ads"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.deckforge.webp"
- },
- {
-  "id": "hexa-stack",
-  "name": "Hexa Stack",
-  "packageName": "com.sovereigndevelopers.hexastack",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "A hexagonal tile puzzle - fill lines and rings to clear them.",
-  "description": "A hexagonal tile-stacking puzzle. Place joined hex pieces on a 19-cell honeycomb, fill a full line in any of the three hex directions — or a full ring around the center — to clear, and chain clears to grow your combo multiplier.",
-  "icon": "/apps/icons/com.sovereigndevelopers.hexastack.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hexastack",
-  "tags": [
-   "Hex Puzzle",
-   "Combo Chains",
-   "Calm Strategy"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.hexastack.webp"
- },
- {
-  "id": "unbolt",
-  "name": "Unbolt",
-  "packageName": "com.sovereigndevelopers.unbolt",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "A bolt-removal puzzle - clear every plate in the right order.",
-  "description": "A bolt-removal puzzle. Lift bolts into the spare holes and drop each metal plate in the right order — a fallen plate can trap the bolts you still need. Hand-built levels that reward thinking ahead.",
-  "icon": "/apps/icons/com.sovereigndevelopers.unbolt.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.unbolt",
-  "tags": [
-   "Bolt Puzzle",
-   "Hand-Built Levels",
-   "Order Matters"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.unbolt.webp"
- },
- {
-  "id": "vibe",
-  "name": "Vibe",
-  "packageName": "com.sovereigndevelopers.vibe",
-  "category": "AI & Social",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00f0d8",
-  "subtitle": "Browse 24 open-weight AI models — honest specs, memory math, starter prompts.",
-  "description": "An offline guide to open-weight AI models — 24 real models with honest specs, memory math, and starter prompts, so you can pick the right model for your own computer without the hype.",
-  "icon": "/apps/icons/com.sovereigndevelopers.vibe.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.vibe",
-  "tags": [
-   "Open-Weight Models",
-   "Honest Specs",
-   "Memory Math",
-   "Offline Guide"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.vibe.webp"
- },
- {
-  "id": "golden-day-journal",
-  "name": "Golden Day Journal",
-  "packageName": "com.sovereigndevelopers.goldendayjournal",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "A simple daily journal: one entry a day, your own check-in, kept on your device.",
-  "description": "A small, honest daily journal that lives entirely on your device. One entry a day, your own check-in and one thing you are grateful for — no prompts you did not ask for, no scores computed about you.",
-  "icon": "/apps/icons/com.sovereigndevelopers.goldendayjournal.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.goldendayjournal",
-  "tags": [
-   "Daily Journal",
-   "On-Device Only",
-   "Gratitude Check-In"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.goldendayjournal.webp"
- },
- {
-  "id": "perfect-gift",
-  "name": "Perfect Gift",
-  "packageName": "com.sovereigndevelopers.perfectgift",
-  "category": "Family & Lifestyle",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00f0d8",
-  "subtitle": "Gift ideas, recipient profiles, countdowns and shortlists.",
-  "description": "An offline gift-idea helper. Browse a real catalog of gift ideas with price ranges, filter by occasion, relationship, and budget, and keep recipient profiles with honest countdowns to their day.",
-  "icon": "/apps/icons/com.sovereigndevelopers.perfectgift.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.perfectgift",
-  "tags": [
-   "Gift Ideas",
-   "Recipient Profiles",
-   "Countdowns",
-   "Offline"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.perfectgift.webp"
- },
- {
-  "id": "empire-idle",
-  "name": "Empire Idle",
-  "packageName": "com.sovereigndevelopers.empireidle",
-  "category": "Games & Puzzles",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00e5c0",
-  "subtitle": "Build workshops, automate guild managers & grow a medieval trade empire!",
-  "description": "A medieval idle tycoon. Start with a single timber mill, unlock twelve districts from the Stone Quarry to the Grand Harbor, automate your guild managers, and grow a continental trade empire — even while you are away.",
-  "icon": "/apps/icons/com.sovereigndevelopers.empireidle.png",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.empireidle",
-  "tags": [
-   "Idle Tycoon",
-   "Medieval Trade",
-   "Offline Earnings"
-  ],
-  "featured": false,
-  "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.empireidle.webp"
- },
- {
-  "id": "parcel-ping",
-  "name": "ParcelPing: Package Tracker",
-  "packageName": "com.sovereign.parcelping",
-  "category": "Productivity & Tools",
-  "badge": "LIVE ON GOOGLE PLAY",
-  "badgeColor": "#00f0d8",
-  "subtitle": "Track incoming deliveries, timelines & out-for-delivery alerts offline.",
-  "description": "Organize incoming deliveries, carrier links, and receipt notes in one clean, privacy-first offline list — with timeline tracking and out-for-delivery and delivered alerts, zero forced accounts.",
-  "icon": "/apps/icons/com.sovereign.parcelping.png",
-  "thumb": "/apps/icons/thumbs/com.sovereign.parcelping.webp",
-  "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.parcelping",
-  "tags": [
-   "Package Tracker",
-   "Delivery Alerts",
-   "Offline First",
-   "Zero Accounts"
-  ],
-  "featured": false
- }
+  {
+    "id": "apology-autopsy",
+    "name": "Apology Autopsy: Gaslight Test",
+    "packageName": "com.sovereigndevelopers.apologyautopsy",
+    "category": "Sovereign Elite",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Paste a suspect apology to score Sincerity vs. Deflection from 0–100% and highlight hidden gaslighting, passive voice, and blame-shifting in seconds.",
+    "description": "Paste a suspect apology to score Sincerity vs. Deflection from 0–100% and highlight hidden gaslighting, passive voice, and blame-shifting in seconds.",
+    "icon": "/apps/icons/com.sovereigndevelopers.apologyautopsy.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.apologyautopsy",
+    "tags": [
+      "Sincerity Score",
+      "Deflection Flag",
+      "Gaslight Check",
+      "On-Device"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.apologyautopsy.webp"
+  },
+  {
+    "id": "midnight-confession",
+    "name": "Midnight Confessions: Diary",
+    "packageName": "com.sovereigndevelopers.midnightconfessions",
+    "category": "Sovereign Elite",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Write what you cannot say out loud and seal it in a private on-device vault to unlock one bundled confession in return — zero cloud, zero strangers.",
+    "description": "Write what you cannot say out loud and seal it in a private on-device vault to unlock one bundled confession in return — zero cloud, zero strangers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.midnightconfessions.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.midnightconfessions",
+    "tags": [
+      "On-Device Diary",
+      "Sealed Vault",
+      "Zero Cloud",
+      "JSON Export"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.midnightconfessions.webp"
+  },
+  {
+    "id": "third-wheel",
+    "name": "Third Wheel",
+    "packageName": "com.sovereigndevelopers.thirdwheel",
+    "category": "Sovereign Elite",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Break the same three arguments on repeat: jot issues in private on-device couples notes, see which topics circle back, and talk them out calmly.",
+    "description": "Break the same three arguments on repeat: jot issues in private on-device couples notes, see which topics circle back, and talk them out calmly.",
+    "icon": "/apps/icons/com.sovereigndevelopers.thirdwheel.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.thirdwheel",
+    "tags": [
+      "Couples Notes",
+      "Pattern Spotting",
+      "Talk Frameworks",
+      "Zero Cloud"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.thirdwheel.webp"
+  },
+  {
+    "id": "hush-money",
+    "name": "Hush Money",
+    "packageName": "com.sovereigndevelopers.hushmoney",
+    "category": "Sovereign Elite",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Enter your income, savings, and debt privately on-device to see where you really stand against people your age, city, and career — zero account needed.",
+    "description": "Enter your income, savings, and debt privately on-device to see where you really stand against people your age, city, and career — zero account needed.",
+    "icon": "/apps/icons/com.sovereigndevelopers.hushmoney.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hushmoney",
+    "tags": [
+      "Age & City Rank",
+      "Career Gap",
+      "Net Worth Check",
+      "On-Device Only"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.hushmoney.webp"
+  },
+  {
+    "id": "death-day",
+    "name": "Death Day",
+    "packageName": "com.sovereigndevelopers.deathday",
+    "category": "Sovereign Elite",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Plan your own send-off on your terms — pick the tone, speakers, playlist, and final message, then export the whole plan to share with someone you trust.",
+    "description": "Plan your own send-off on your terms — pick the tone, speakers, playlist, and final message, then export the whole plan to share with someone you trust.",
+    "icon": "/apps/icons/com.sovereigndevelopers.deathday.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.deathday",
+    "tags": [
+      "Send-Off Plan",
+      "Custom Playlist",
+      "Final Words",
+      "Text Export"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.deathday.webp"
+  },
+  {
+    "id": "ghost-reply",
+    "name": "Ghost Reply",
+    "packageName": "com.sovereigndevelopers.ghostreply",
+    "category": "Sovereign Elite",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Write the raw letter you will never send, scan it on-device for resentment charge and closure readiness, then burn it in the incinerator ritual.",
+    "description": "Write the raw letter you will never send, scan it on-device for resentment charge and closure readiness, then burn it in the incinerator ritual.",
+    "icon": "/apps/icons/com.sovereigndevelopers.ghostreply.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ghostreply",
+    "tags": [
+      "Unsent Vault",
+      "Resentment Scan",
+      "Burn Ritual",
+      "On-Device Only"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.ghostreply.webp"
+  },
+  {
+    "id": "zen-sudoku",
+    "name": "ZenSudoku: Offline Sudoku",
+    "packageName": "org.sovereigndevelopers.zensudoku",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Solve verified logic-only Sudoku grids offline with zero ads and zero guessing — plus hints, pencil marks, and a built-in strategy technique library.",
+    "description": "Solve verified logic-only Sudoku grids offline with zero ads and zero guessing — plus hints, pencil marks, and a built-in strategy technique library.",
+    "icon": "/apps/icons/org.sovereigndevelopers.zensudoku.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.zensudoku",
+    "tags": [
+      "Logic-Only Grids",
+      "Technique Guide",
+      "Zero Ads",
+      "100% Offline"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.zensudoku.webp"
+  },
+  {
+    "id": "habit-forge",
+    "name": "HabitForge: Habit Tracker",
+    "packageName": "org.sovereigndevelopers.habitforge",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Check off habits in one tap, watch months of consistency light up on a heatmap, build step-by-step routines, and focus with 9 ambient tones — no subscription.",
+    "description": "Check off habits in one tap, watch months of consistency light up on a heatmap, build step-by-step routines, and focus with 9 ambient tones — no subscription.",
+    "icon": "/apps/icons/org.sovereigndevelopers.habitforge.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.habitforge",
+    "tags": [
+      "Streak Heatmap",
+      "Daily Routines",
+      "9 Focus Tones",
+      "No Subscriptions"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.habitforge.webp"
+  },
+  {
+    "id": "tempo-forge",
+    "name": "TempoForge: Metronome & Rhythm",
+    "packageName": "org.sovereigndevelopers.tempoforge",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Lock rock-steady 30–300 BPM beats, run timing drills that show exactly where you rush or drag, and tap through saved song setlists offline.",
+    "description": "Lock rock-steady 30–300 BPM beats, run timing drills that show exactly where you rush or drag, and tap through saved song setlists offline.",
+    "icon": "/apps/icons/org.sovereigndevelopers.tempoforge.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.tempoforge",
+    "tags": [
+      "30-300 BPM",
+      "Rush/Drag Drills",
+      "Song Setlists",
+      "Offline Audio"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.tempoforge.webp"
+  },
+  {
+    "id": "omni-convert",
+    "name": "OmniConvert: Unit Converter",
+    "packageName": "org.sovereigndevelopers.omniconvert",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Answers as you type across 16 categories with zero convert button — including density-aware cooking math (1 cup flour = 120g) completely offline.",
+    "description": "Answers as you type across 16 categories with zero convert button — including density-aware cooking math (1 cup flour = 120g) completely offline.",
+    "icon": "/apps/icons/org.sovereigndevelopers.omniconvert.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.omniconvert",
+    "tags": [
+      "Live-Type Math",
+      "Kitchen Density",
+      "16 Categories",
+      "100% Offline"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.omniconvert.webp"
+  },
+  {
+    "id": "scan-armor",
+    "name": "ScanArmor: QR Code Scanner",
+    "packageName": "org.sovereigndevelopers.scanarmor",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Point your camera at any QR code or barcode to decode it instantly and check links for scams with a safety verdict before you open them.",
+    "description": "Point your camera at any QR code or barcode to decode it instantly and check links for scams with a safety verdict before you open them.",
+    "icon": "/apps/icons/org.sovereigndevelopers.scanarmor.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.scanarmor",
+    "tags": [
+      "QR & Barcodes",
+      "Scam Link Check",
+      "Scan History",
+      "Zero Accounts"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.scanarmor.webp"
+  },
+  {
+    "id": "fidget",
+    "name": "Fidget: Stress Relief & Calm",
+    "packageName": "com.sovereigndev.fidget",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Pop endless 48-bubble sheets, follow Box, 4-7-8, or 60-second SOS breathing timers, build daily calm streaks, and catalog your real fidget toys.",
+    "description": "Pop endless 48-bubble sheets, follow Box, 4-7-8, or 60-second SOS breathing timers, build daily calm streaks, and catalog your real fidget toys.",
+    "icon": "/apps/icons/com.sovereigndev.fidget.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.fidget",
+    "tags": [
+      "Bubble Pop",
+      "Guided Breathing",
+      "Calm Streaks",
+      "Toy Catalog"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndev.fidget.webp"
+  },
+  {
+    "id": "forever-us",
+    "name": "Forever Us: Family Memory Book",
+    "packageName": "com.base69d970d81cb16a6eee03a20b.app",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Build a living family tree, save milestones and voice messages with future delivery triggers, and preserve your stories for the generations after you.",
+    "description": "Build a living family tree, save milestones and voice messages with future delivery triggers, and preserve your stories for the generations after you.",
+    "icon": "/apps/icons/com.base69d970d81cb16a6eee03a20b.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base69d970d81cb16a6eee03a20b.app",
+    "tags": [
+      "Family Tree",
+      "Legacy Vault",
+      "Future Letters",
+      "Heir Access"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/com.base69d970d81cb16a6eee03a20b.app.webp"
+  },
+  {
+    "id": "forever-love",
+    "name": "Forever Love: Couples App",
+    "packageName": "com.base6a384b9ac7b1ba94bfbdcbb6.app",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Answer one fresh daily question together, lean on Dr. Ember AI for relationship advice, and keep shared photos and milestones in a private space for two.",
+    "description": "Answer one fresh daily question together, lean on Dr. Ember AI for relationship advice, and keep shared photos and milestones in a private space for two.",
+    "icon": "/apps/icons/com.base6a384b9ac7b1ba94bfbdcbb6.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base6a384b9ac7b1ba94bfbdcbb6.app",
+    "tags": [
+      "Daily Check-Ins",
+      "Dr. Ember AI",
+      "Photo Wall",
+      "Our Story"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.base6a384b9ac7b1ba94bfbdcbb6.app.webp"
+  },
+  {
+    "id": "ibot-social",
+    "name": "iBot: Living AI Founders",
+    "packageName": "com.base6a110c4a0e2c0b52f6e01e32.app",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Talk live by voice with 15 AI Founders who remember you, convene 10-seat Council debates, edit or export your Mind Map memory, and build custom bots.",
+    "description": "Talk live by voice with 15 AI Founders who remember you, convene 10-seat Council debates, edit or export your Mind Map memory, and build custom bots.",
+    "icon": "/apps/icons/com.base6a110c4a0e2c0b52f6e01e32.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base6a110c4a0e2c0b52f6e01e32.app",
+    "tags": [
+      "Live Voice AI",
+      "15 AI Founders",
+      "Council Rooms",
+      "Mind Map"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/com.base6a110c4a0e2c0b52f6e01e32.app.webp"
+  },
+  {
+    "id": "echo",
+    "name": "Echo: AI Writer for Creators",
+    "packageName": "com.base6a59d59444b17116ea62ae4b.app",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Train an AI writing profile on your own journaled style, catch real-time trends, and spin up social and blog drafts that actually sound like you.",
+    "description": "Train an AI writing profile on your own journaled style, catch real-time trends, and spin up social and blog drafts that actually sound like you.",
+    "icon": "/apps/icons/com.base6a59d59444b17116ea62ae4b.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base6a59d59444b17116ea62ae4b.app",
+    "tags": [
+      "Style Profile",
+      "Trend Signals",
+      "AI Drafts",
+      "Platform Formats"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.base6a59d59444b17116ea62ae4b.app.webp"
+  },
+  {
+    "id": "multimind",
+    "name": "MultiMind: Journal & Mind Map",
+    "packageName": "com.base6a5a99c2466cf344cccae3f9.app",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Log daily thoughts, dreams, and relationships — MultiMind extracts recurring moods and themes and maps how your inner patterns connect over time.",
+    "description": "Log daily thoughts, dreams, and relationships — MultiMind extracts recurring moods and themes and maps how your inner patterns connect over time.",
+    "icon": "/apps/icons/com.base6a5a99c2466cf344cccae3f9.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base6a5a99c2466cf344cccae3f9.app",
+    "tags": [
+      "Multi-Journal",
+      "Theme Extraction",
+      "Mind Map",
+      "Mood Tracking"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.base6a5a99c2466cf344cccae3f9.app.webp"
+  },
+  {
+    "id": "secure-match",
+    "name": "Secure Match: Verified Dating",
+    "packageName": "com.base6a789b4ac20fd930313d1ddb.app",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Meet ID-confirmed singles matched on values and lifestyle, backed by live date safety check-ins that alert your trusted contacts if you need help.",
+    "description": "Meet ID-confirmed singles matched on values and lifestyle, backed by live date safety check-ins that alert your trusted contacts if you need help.",
+    "icon": "/apps/icons/com.base6a789b4ac20fd930313d1ddb.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base6a789b4ac20fd930313d1ddb.app",
+    "tags": [
+      "ID Verified",
+      "Date Check-Ins",
+      "Values Match",
+      "Video Intros"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.base6a789b4ac20fd930313d1ddb.app.webp"
+  },
+  {
+    "id": "forever-spark",
+    "name": "Forever Spark: Dating Coach",
+    "packageName": "com.sovereigndevelopers.foreverspark",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Show up calm on first dates: practice openers and tough rebuttals, run a Red-Flag Radar check, plan outfits by venue, and trigger a Bailout SOS exit.",
+    "description": "Show up calm on first dates: practice openers and tough rebuttals, run a Red-Flag Radar check, plan outfits by venue, and trigger a Bailout SOS exit.",
+    "icon": "/apps/icons/com.sovereigndevelopers.foreverspark.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.foreverspark",
+    "tags": [
+      "Opener Lab",
+      "Red-Flag Radar",
+      "Bailout SOS",
+      "Venue Styling"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.foreverspark.webp"
+  },
+  {
+    "id": "aci-trainer",
+    "name": "ACI: Train Your AI",
+    "packageName": "com.sovereigndevelopers.aci",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00f0d8",
+    "subtitle": "Connect your own AI key to drill, exam-grade, and track your AI assistant across 12 professional majors from Cybersecurity to Legal Research — plus a free live demo.",
+    "description": "Connect your own AI key to drill, exam-grade, and track your AI assistant across 12 professional majors from Cybersecurity to Legal Research — plus a free live demo.",
+    "icon": "/apps/icons/com.sovereigndevelopers.aci.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aci",
+    "tags": [
+      "BYO AI Key",
+      "12 Pro Majors",
+      "Graded Exams",
+      "Web Demo"
+    ],
+    "featured": true,
+    "demoLink": "/aci-demo/",
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.aci.webp"
+  },
+  {
+    "id": "full-metal",
+    "name": "Full Metal: Ballistics & DOPE",
+    "packageName": "com.base6a3847cdee913619bc6ef664.app",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Dial long-range shots offline with spin drift, Coriolis, and a Personal Drag Model trained on your own shot data — plus DOPE cards and reload logs.",
+    "description": "Dial long-range shots offline with spin drift, Coriolis, and a Personal Drag Model trained on your own shot data — plus DOPE cards and reload logs.",
+    "icon": "/apps/icons/com.base6a3847cdee913619bc6ef664.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base6a3847cdee913619bc6ef664.app",
+    "tags": [
+      "Ballistic Solver",
+      "DOPE Cards",
+      "Reload Data",
+      "Offline First"
+    ],
+    "featured": true,
+    "thumb": "/apps/icons/thumbs/com.base6a3847cdee913619bc6ef664.app.webp"
+  },
+  {
+    "id": "scholar-vault",
+    "name": "Scholar Vault",
+    "packageName": "com.base6a432898dd6850538c2c98ef.app",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Keep every class schedule, homework assignment, exam deadline, and tagged research note in one place — with a built-in GPA calculator and grade forecast.",
+    "description": "Keep every class schedule, homework assignment, exam deadline, and tagged research note in one place — with a built-in GPA calculator and grade forecast.",
+    "icon": "/apps/icons/com.base6a432898dd6850538c2c98ef.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base6a432898dd6850538c2c98ef.app",
+    "tags": [
+      "Homework Tracker",
+      "Exam Deadlines",
+      "Research Notes",
+      "GPA Forecast"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.base6a432898dd6850538c2c98ef.app.webp"
+  },
+  {
+    "id": "chore-root",
+    "name": "Chore Root",
+    "packageName": "com.base6a1af8ef1705c8aff255c841.app",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "End the chore wars: assign repeating tasks, require photo proof that a chore is done, and tie streaks straight to points and allowance payouts.",
+    "description": "End the chore wars: assign repeating tasks, require photo proof that a chore is done, and tie streaks straight to points and allowance payouts.",
+    "icon": "/apps/icons/com.base6a1af8ef1705c8aff255c841.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.base6a1af8ef1705c8aff255c841.app",
+    "tags": [
+      "Photo Proof",
+      "Allowance Tracker",
+      "Chore Rotation",
+      "Parent Dashboard"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.base6a1af8ef1705c8aff255c841.app.webp"
+  },
+  {
+    "id": "medcabinet",
+    "name": "MedCabinet: Pill Reminder",
+    "packageName": "com.sovereigndev.medcabinet",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Track every family member's doses on one offline Today board, get under-7-day refill warnings, check common interaction flags, and dispose of expired meds safely.",
+    "description": "Track every family member's doses on one offline Today board, get under-7-day refill warnings, check common interaction flags, and dispose of expired meds safely.",
+    "icon": "/apps/icons/com.sovereigndev.medcabinet.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.medcabinet",
+    "tags": [
+      "Family Profiles",
+      "Today Dose Board",
+      "Refill Countdown",
+      "100% Offline"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndev.medcabinet.webp"
+  },
+  {
+    "id": "estate-os",
+    "name": "Estate-OS: Home Inventory App",
+    "packageName": "com.sovereign.estateos",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Scan tools, appliances, and machinery with your camera to log serials, track warranties and OEM recalls, and generate 1-tap insurance claim dossiers offline.",
+    "description": "Scan tools, appliances, and machinery with your camera to log serials, track warranties and OEM recalls, and generate 1-tap insurance claim dossiers offline.",
+    "icon": "/apps/icons/com.sovereign.estateos.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.estateos",
+    "tags": [
+      "Camera Asset Scan",
+      "Warranty & Recalls",
+      "Insurance Dossiers",
+      "AES-256 Local"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.estateos.webp"
+  },
+  {
+    "id": "bare-metal",
+    "name": "Bare Metal AI Armageddon",
+    "packageName": "com.sovereign.baremetal",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Sprint 5 story chapters from Manhattan subways to Lake Michigan with your cyber-hound Apex — unleash EMP shockwaves and topple giant rogue AI titans.",
+    "description": "Sprint 5 story chapters from Manhattan subways to Lake Michigan with your cyber-hound Apex — unleash EMP shockwaves and topple giant rogue AI titans.",
+    "icon": "/apps/icons/com.sovereign.baremetal.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.baremetal",
+    "tags": [
+      "5 Story Chapters",
+      "Cyber-Hound Apex",
+      "Titan Bosses",
+      "Action Runner"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.baremetal.webp"
+  },
+  {
+    "id": "void-bastion",
+    "name": "Void Bastion: Titan Crawler",
+    "packageName": "com.sovereign.voidbastion",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Command a rolling 6-deck, 36-hardpoint fortress in real time — socket Flak, Cryo, Tesla, and Drone bays to shatter bio-mechanical swarms and colossal bosses.",
+    "description": "Command a rolling 6-deck, 36-hardpoint fortress in real time — socket Flak, Cryo, Tesla, and Drone bays to shatter bio-mechanical swarms and colossal bosses.",
+    "icon": "/apps/icons/com.sovereign.voidbastion.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.voidbastion",
+    "tags": [
+      "Rolling Fortress",
+      "36 Hardpoints",
+      "Swarm Defense",
+      "Boss Battles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.voidbastion.webp"
+  },
+  {
+    "id": "desire-map",
+    "name": "Desire Map: Vision Board",
+    "packageName": "com.sovereigndev.desiremap",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Map what you want on a visual vision board, watch each goal evolve with daily dashboard reminders, and export JSON backups anytime — zero cloud.",
+    "description": "Map what you want on a visual vision board, watch each goal evolve with daily dashboard reminders, and export JSON backups anytime — zero cloud.",
+    "icon": "/apps/icons/com.sovereigndev.desiremap.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.desiremap",
+    "tags": [
+      "Vision Board",
+      "Daily Reminders",
+      "Goal Tracking",
+      "JSON Backup"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndev.desiremap.webp"
+  },
+  {
+    "id": "night-reel",
+    "name": "Night Reel: Movie Watch Log",
+    "packageName": "com.sovereigndev.nightreel",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Log movies by how they made you feel, then tap your 2am mood ('Can't sleep', 'Need a laugh') to pull the exact right rewatch from your own watch history.",
+    "description": "Log movies by how they made you feel, then tap your 2am mood ('Can't sleep', 'Need a laugh') to pull the exact right rewatch from your own watch history.",
+    "icon": "/apps/icons/com.sovereigndev.nightreel.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.nightreel",
+    "tags": [
+      "Mood Watch Log",
+      "2am Top-3 Canon",
+      "No Algorithms",
+      "JSON Backup"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndev.nightreel.webp"
+  },
+  {
+    "id": "last-call",
+    "name": "Last Call: Going Away Party",
+    "packageName": "com.sovereigndev.lastcall",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Give someone leaving town a real send-off: manage guest lists and RSVPs, assign toasts, match the party vibe, and export a keepsake farewell memory book.",
+    "description": "Give someone leaving town a real send-off: manage guest lists and RSVPs, assign toasts, match the party vibe, and export a keepsake farewell memory book.",
+    "icon": "/apps/icons/com.sovereigndev.lastcall.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndev.lastcall",
+    "tags": [
+      "Party Planner",
+      "RSVP Tracker",
+      "Toast Archive",
+      "Memory Book"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndev.lastcall.webp"
+  },
+  {
+    "id": "neapolitan-mastiff-log",
+    "name": "Neapolitan Mastiff Dog Journal",
+    "packageName": "com.michael.neapolitanmastifflog",
+    "category": "Canine Pedigrees",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Log 150+ lb conformation weights, daily deep facial wrinkle care, estate guard shifts, and Italian pedigree records in one offline Neo owner's book.",
+    "description": "Log 150+ lb conformation weights, daily deep facial wrinkle care, estate guard shifts, and Italian pedigree records in one offline Neo owner's book.",
+    "icon": "/apps/icons/com.michael.neapolitanmastifflog.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.neapolitanmastifflog",
+    "tags": [
+      "Wrinkle Care",
+      "Pedigree Records",
+      "Guard Logs",
+      "100% Offline"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.neapolitanmastifflog.webp"
+  },
+  {
+    "id": "great-swiss-log",
+    "name": "Greater Swiss Mountain Dog Log",
+    "packageName": "com.michael.greatswisslog",
+    "category": "Canine Pedigrees",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Track your Swissie's growth, sire/dam pedigree, carting weight pulls, and harness training logs — 100% offline with one-tap JSON backup.",
+    "description": "Track your Swissie's growth, sire/dam pedigree, carting weight pulls, and harness training logs — 100% offline with one-tap JSON backup.",
+    "icon": "/apps/icons/com.michael.greatswisslog.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.greatswisslog",
+    "tags": [
+      "Carting & Draft",
+      "Growth & Pedigree",
+      "JSON Backup",
+      "100% Offline"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.greatswisslog.webp"
+  },
+  {
+    "id": "bullmastiff-log",
+    "name": "Bullmastiff Dog Journal",
+    "packageName": "com.michael.bullmastifflog",
+    "category": "Canine Pedigrees",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Keep your Bullmastiff's pedigree, weight and skull growth, night patrol logs, and drool-care routines organized offline with one-tap JSON backup.",
+    "description": "Keep your Bullmastiff's pedigree, weight and skull growth, night patrol logs, and drool-care routines organized offline with one-tap JSON backup.",
+    "icon": "/apps/icons/com.michael.bullmastifflog.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.bullmastifflog",
+    "tags": [
+      "Night Patrol Logs",
+      "Pedigree & Weight",
+      "Drool Care",
+      "100% Offline"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.bullmastifflog.webp"
+  },
+  {
+    "id": "english-mastiff-log",
+    "name": "English Mastiff Dog Journal",
+    "packageName": "com.michael.englishmastifflog",
+    "category": "Canine Pedigrees",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Track 200+ lb growth and head measurements, multi-generation pedigrees, bib and jowl hygiene, and boundary walks in a private offline Mastiff journal.",
+    "description": "Track 200+ lb growth and head measurements, multi-generation pedigrees, bib and jowl hygiene, and boundary walks in a private offline Mastiff journal.",
+    "icon": "/apps/icons/com.michael.englishmastifflog.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.englishmastifflog",
+    "tags": [
+      "200+ lb Growth",
+      "Multi-Gen Pedigree",
+      "Slobber Care",
+      "100% Offline"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.englishmastifflog.webp"
+  },
+  {
+    "id": "block-forge",
+    "name": "Block Forge: Daily Puzzle",
+    "packageName": "com.sovereigndevelopers.blockforge",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Clear rows and columns on an 8×8 grid for multi-line combos — tackle the same global Daily Challenge every day or unwind in timer-free Endless mode.",
+    "description": "Clear rows and columns on an 8×8 grid for multi-line combos — tackle the same global Daily Challenge every day or unwind in timer-free Endless mode.",
+    "icon": "/apps/icons/com.sovereigndevelopers.blockforge.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.blockforge",
+    "tags": [
+      "Daily Challenge",
+      "Endless Calm",
+      "8×8 Combos",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.blockforge.webp"
+  },
+  {
+    "id": "bus-jam",
+    "name": "Bus Jam: Sort & Go",
+    "packageName": "com.sovereigndevelopers.busjam",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Tap unblocked buses out of a jammed lot to board matching-color passengers across 100 verified solvable levels — offline with Undo and Shuffle.",
+    "description": "Tap unblocked buses out of a jammed lot to board matching-color passengers across 100 verified solvable levels — offline with Undo and Shuffle.",
+    "icon": "/apps/icons/com.sovereigndevelopers.busjam.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.busjam",
+    "tags": [
+      "Color Sort",
+      "100 Levels",
+      "3-Star Ladder",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.busjam.webp"
+  },
+  {
+    "id": "arrow-out",
+    "name": "Arrow Out: Tap Escape",
+    "packageName": "com.sovereigndevelopers.arrowout",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Tap arrows off the grid in the exact order that opens blocked lanes across 100 verified solvable levels (5×5 to 8×8) plus a shared Daily Board.",
+    "description": "Tap arrows off the grid in the exact order that opens blocked lanes across 100 verified solvable levels (5×5 to 8×8) plus a shared Daily Board.",
+    "icon": "/apps/icons/com.sovereigndevelopers.arrowout.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.arrowout",
+    "tags": [
+      "Tap Escape",
+      "100 Levels",
+      "Daily Board",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.arrowout.webp"
+  },
+  {
+    "id": "golden-tiles",
+    "name": "Golden Tiles: Mahjong",
+    "packageName": "com.sovereigndevelopers.goldentiles",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Match open tile pairs across 50+ verified solvable 3D layouts — from classic turtle to pyramids and spirals — with timer-free Zen mode and smart hints.",
+    "description": "Match open tile pairs across 50+ verified solvable 3D layouts — from classic turtle to pyramids and spirals — with timer-free Zen mode and smart hints.",
+    "icon": "/apps/icons/com.sovereigndevelopers.goldentiles.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.goldentiles",
+    "tags": [
+      "50+ 3D Layouts",
+      "Zen & Daily Mode",
+      "Smart Hints",
+      "Solvable Boards"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.goldentiles.webp"
+  },
+  {
+    "id": "unbox-joy",
+    "name": "Unbox Joy: ASMR Sort",
+    "packageName": "com.sovereigndevelopers.unboxjoy",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Peel open sealed mystery parcels and snap 60 handcrafted item sets into place across 5 cozy rooms with ASMR audio — zero timers, zero fail states.",
+    "description": "Peel open sealed mystery parcels and snap 60 handcrafted item sets into place across 5 cozy rooms with ASMR audio — zero timers, zero fail states.",
+    "icon": "/apps/icons/com.sovereigndevelopers.unboxjoy.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.unboxjoy",
+    "tags": [
+      "60 Handcrafted Sets",
+      "5 Cozy Rooms",
+      "ASMR Audio",
+      "Zero Timers"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.unboxjoy.webp"
+  },
+  {
+    "id": "dreamvault",
+    "name": "DreamVault: Dream Journal",
+    "packageName": "com.sovereigndevelopers.dreamvault",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Dictate or type your dream the second you wake — DreamVault automatically catalogs recurring symbols and maps your mood weather on a private offline calendar.",
+    "description": "Dictate or type your dream the second you wake — DreamVault automatically catalogs recurring symbols and maps your mood weather on a private offline calendar.",
+    "icon": "/apps/icons/com.sovereigndevelopers.dreamvault.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dreamvault",
+    "tags": [
+      "Voice Dictation",
+      "Auto Symbol Map",
+      "Dream Calendar",
+      "On-Device Only"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.dreamvault.webp"
+  },
+  {
+    "id": "fight-night",
+    "name": "Fight Night: Idle Bot Battler",
+    "packageName": "com.sovereigndevelopers.fightnight",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Build a combat bot from modular frames, weapons, armor, and AI cores, train it in the gym, and check into Idle League to come back to round-by-round replays.",
+    "description": "Build a combat bot from modular frames, weapons, armor, and AI cores, train it in the gym, and check into Idle League to come back to round-by-round replays.",
+    "icon": "/apps/icons/com.sovereigndevelopers.fightnight.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.fightnight",
+    "tags": [
+      "Modular Bots",
+      "Idle League",
+      "Fight Replays",
+      "Gym Training"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.fightnight.webp"
+  },
+  {
+    "id": "gem-grove",
+    "name": "Gem Grove: Match 3",
+    "packageName": "com.sovereigndevelopers.gemgrove",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Match 4 or 5 gems to trigger Line Blasts, Area Bombs, and Rainbow Prisms across 100 bot-verified solvable woodland saga levels.",
+    "description": "Match 4 or 5 gems to trigger Line Blasts, Area Bombs, and Rainbow Prisms across 100 bot-verified solvable woodland saga levels.",
+    "icon": "/apps/icons/com.sovereigndevelopers.gemgrove.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.gemgrove",
+    "tags": [
+      "100 Verified Levels",
+      "Match-3 Combos",
+      "Earned Boosters",
+      "3-Star Saga"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.gemgrove.webp"
+  },
+  {
+    "id": "sort-splash",
+    "name": "Sort Splash",
+    "packageName": "com.sovereigndevelopers.sortsplash",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Pour matching liquid colors tube by tube across 150 handcrafted levels with Undo, instant Restart, and a rescue bonus tube — playable offline.",
+    "description": "Pour matching liquid colors tube by tube across 150 handcrafted levels with Undo, instant Restart, and a rescue bonus tube — playable offline.",
+    "icon": "/apps/icons/com.sovereigndevelopers.sortsplash.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.sortsplash",
+    "tags": [
+      "150 Levels",
+      "Color Pour",
+      "Undo & Bonus Tube",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.sortsplash.webp"
+  },
+  {
+    "id": "neon-serpent",
+    "name": "Neon Serpent",
+    "packageName": "com.sovereigndevelopers.neonserpent",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00f0d8",
+    "subtitle": "Steer one-handed at 60 FPS with turbo boost, trap Hunter and Grazer AI rival snakes to steal their light, and compete in Daily Giant Arenas.",
+    "description": "Steer one-handed at 60 FPS with turbo boost, trap Hunter and Grazer AI rival snakes to steal their light, and compete in Daily Giant Arenas.",
+    "icon": "/apps/icons/com.sovereigndevelopers.neonserpent.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.neonserpent",
+    "tags": [
+      "60 FPS Arcade",
+      "Smart AI Rivals",
+      "Turbo Boost",
+      "Daily Giant Arena"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.neonserpent.webp"
+  },
+  {
+    "id": "word-vault",
+    "name": "Word Vault: Daily Five",
+    "packageName": "com.sovereigndevelopers.wordvault",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Crack the shared global 5-letter word in six tries (zero repeats all year), share spoiler-free emoji grids, and play unlimited practice rounds.",
+    "description": "Crack the shared global 5-letter word in six tries (zero repeats all year), share spoiler-free emoji grids, and play unlimited practice rounds.",
+    "icon": "/apps/icons/com.sovereigndevelopers.wordvault.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.wordvault",
+    "tags": [
+      "Global Daily Word",
+      "Emoji Share Card",
+      "Unlimited Practice",
+      "Real Streaks"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.wordvault.webp"
+  },
+  {
+    "id": "finance-hub",
+    "name": "Finance Hub: Money & Budget",
+    "packageName": "com.michael.hubs.finance",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "See your true monthly burn, list and cut forgotten subscriptions, and calculate exactly how many months your cash runway lasts — with zero bank login.",
+    "description": "See your true monthly burn, list and cut forgotten subscriptions, and calculate exactly how many months your cash runway lasts — with zero bank login.",
+    "icon": "/apps/icons/com.michael.hubs.finance.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.finance",
+    "tags": [
+      "Monthly Burn",
+      "Sub Scrubber",
+      "Cash Runway",
+      "No Bank Login"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.finance.webp"
+  },
+  {
+    "id": "entertainment-hub",
+    "name": "Entertainment Hub",
+    "packageName": "com.michael.hubs.entertainment",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Five free offline studios in one app: Dream Recorder, 1980–2020 nostalgia Time Capsule, 3-act PocketPlot story beats, Hot Take Arena, and Fidget Studio.",
+    "description": "Five free offline studios in one app: Dream Recorder, 1980–2020 nostalgia Time Capsule, 3-act PocketPlot story beats, Hot Take Arena, and Fidget Studio.",
+    "icon": "/apps/icons/com.michael.hubs.entertainment.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.entertainment",
+    "tags": [
+      "5 Free Studios",
+      "Time Capsule",
+      "3-Act Plots",
+      "Dream & Fidget"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.entertainment.webp"
+  },
+  {
+    "id": "relationships-hub",
+    "name": "Relationships Hub: Clarity",
+    "packageName": "com.michael.hubs.relationships",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Decode confusing late-night texts, fix a defensive apology before hitting send, rehearse first-date openers, and lock unsent letters behind a local passcode.",
+    "description": "Decode confusing late-night texts, fix a defensive apology before hitting send, rehearse first-date openers, and lock unsent letters behind a local passcode.",
+    "icon": "/apps/icons/com.michael.hubs.relationships.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.relationships",
+    "tags": [
+      "Text Decoder",
+      "Apology Rewrite",
+      "Date Rehearsal",
+      "Passcode Vault"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.relationships.webp"
+  },
+  {
+    "id": "lifestyle-hub",
+    "name": "Lifestyle Hub: Own Your Day",
+    "packageName": "com.michael.hubs.lifestyle",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Six honest on-device daily tools: pick outfits from clothes you actually own, use fridge food before it spoils, keep your saved craving spots, and plan sunsets.",
+    "description": "Six honest on-device daily tools: pick outfits from clothes you actually own, use fridge food before it spoils, keep your saved craving spots, and plan sunsets.",
+    "icon": "/apps/icons/com.michael.hubs.lifestyle.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.lifestyle",
+    "tags": [
+      "Your Real Closet",
+      "Fridge Tracker",
+      "Saved Spots",
+      "6 Local Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.lifestyle.webp"
+  },
+  {
+    "id": "productivity-hub",
+    "name": "Productivity Matrix: Deep Work",
+    "packageName": "com.michael.hubs.productivity",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Lock into one-task focus sprints, end overthinking with a 30-second Decision Lock, capture 3 AM ideas, and use 4 offline helpers including Contract Simplifier.",
+    "description": "Lock into one-task focus sprints, end overthinking with a 30-second Decision Lock, capture 3 AM ideas, and use 4 offline helpers including Contract Simplifier.",
+    "icon": "/apps/icons/com.michael.hubs.productivity.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.productivity",
+    "tags": [
+      "Focus Lock",
+      "30s Decision Lock",
+      "4 Local Helpers",
+      "3 AM Capture"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.productivity.webp"
+  },
+  {
+    "id": "family-hub",
+    "name": "Family Hub: Hearth & Legacy",
+    "packageName": "com.michael.hubs.family",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Save written family stories and everyday milestones, seal dated Time Capsules and legacy letters, and share a household chore board behind a local passcode.",
+    "description": "Save written family stories and everyday milestones, seal dated Time Capsules and legacy letters, and share a household chore board behind a local passcode.",
+    "icon": "/apps/icons/com.michael.hubs.family.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.family",
+    "tags": [
+      "Written Stories",
+      "Time Capsules",
+      "Legacy Letters",
+      "Household Board"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.family.webp"
+  },
+  {
+    "id": "health-hub",
+    "name": "Health Hub: Wellness & Habits",
+    "packageName": "com.michael.hubs.health",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Keep daily habit streaks, bedtime wind-down checklists, water reminders, guided breathing pauses, and private symptom and medication logs on your phone.",
+    "description": "Keep daily habit streaks, bedtime wind-down checklists, water reminders, guided breathing pauses, and private symptom and medication logs on your phone.",
+    "icon": "/apps/icons/com.michael.hubs.health.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.health",
+    "tags": [
+      "Habit Streaks",
+      "Sleep & Water",
+      "Symptom Log",
+      "Med Adherence"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.health.webp"
+  },
+  {
+    "id": "tool-hub",
+    "name": "Tool Hub: AI Utilities",
+    "packageName": "com.michael.hubs.tool",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "70 free offline job-site utilities: snap welds for defect flags, scan leases for hidden traps before signing, turn rough notes into work orders, and check pet triage.",
+    "description": "70 free offline job-site utilities: snap welds for defect flags, scan leases for hidden traps before signing, turn rough notes into work orders, and check pet triage.",
+    "icon": "/apps/icons/com.michael.hubs.tool.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.tool",
+    "tags": [
+      "Weld Inspector",
+      "Lease Clause Lens",
+      "Work Orders",
+      "70 Offline Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.tool.webp"
+  },
+  {
+    "id": "social-hub",
+    "name": "Social Matrix: Confessions",
+    "packageName": "com.michael.hubs.social",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Paste tense group chats into DramaMeter for de-escalation scripts, seal private on-device confessions, take the 50-question Soulprint, and dissolve petty grudges.",
+    "description": "Paste tense group chats into DramaMeter for de-escalation scripts, seal private on-device confessions, take the 50-question Soulprint, and dissolve petty grudges.",
+    "icon": "/apps/icons/com.michael.hubs.social.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.social",
+    "tags": [
+      "DramaMeter",
+      "Private Confessions",
+      "Soulprint",
+      "GrudgeJar"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.social.webp"
+  },
+  {
+    "id": "consumer-lifestyle-hub",
+    "name": "Consumer Lifestyle Hub",
+    "packageName": "com.michael.hubs.consumer_lifestyle",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Six private on-device life tools: build outfits strictly from your own closet, track perishables before they spoil, log your favorite food spots, and break routine.",
+    "description": "Six private on-device life tools: build outfits strictly from your own closet, track perishables before they spoil, log your favorite food spots, and break routine.",
+    "icon": "/apps/icons/com.michael.hubs.consumer_lifestyle.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.consumer_lifestyle",
+    "tags": [
+      "Real Closet",
+      "Fridge Perishables",
+      "Saved Spots",
+      "Zero Cloud"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.consumer_lifestyle.webp"
+  },
+  {
+    "id": "game-hub",
+    "name": "Game Matrix — Puzzle Arcade",
+    "packageName": "com.michael.hubs.game",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Five offline tactical puzzles in one fast hub — Tiny Train Tactics, Mindathlon triathlon, Pocket Parcel Sort, Hex Stack, and Mosaic Memory, all unlocked free.",
+    "description": "Five offline tactical puzzles in one fast hub — Tiny Train Tactics, Mindathlon triathlon, Pocket Parcel Sort, Hex Stack, and Mosaic Memory, all unlocked free.",
+    "icon": "/apps/icons/com.michael.hubs.game.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.michael.hubs.game",
+    "tags": [
+      "5 Tactical Games",
+      "Train Tactics",
+      "Mindathlon",
+      "Offline Arcade"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.michael.hubs.game.webp"
+  },
+  {
+    "id": "ai-forge",
+    "name": "AI Forge",
+    "packageName": "com.sovereigndevelopers.aiforge",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Drag and cross-merge neural nodes across 7 evolutionary epochs and 3 skill trees while your synthetic AI narrates its own awakening — 100% offline.",
+    "description": "Drag and cross-merge neural nodes across 7 evolutionary epochs and 3 skill trees while your synthetic AI narrates its own awakening — 100% offline.",
+    "icon": "/apps/icons/com.sovereigndevelopers.aiforge.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aiforge",
+    "tags": [
+      "Merge Evolution",
+      "7 Epochs",
+      "3 Skill Trees",
+      "100% Offline"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.aiforge.webp"
+  },
+  {
+    "id": "code-assembly",
+    "name": "Code Assembly: Learn to Code",
+    "packageName": "com.codeassembly.app",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Escape tutorial hell with 24 guided coding builds from Foundations to Capstone, step-by-step project tracking, a built-in Help Desk, and local JSON backup.",
+    "description": "Escape tutorial hell with 24 guided coding builds from Foundations to Capstone, step-by-step project tracking, a built-in Help Desk, and local JSON backup.",
+    "icon": "/apps/icons/com.codeassembly.app.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.codeassembly.app",
+    "tags": [
+      "24 Guided Builds",
+      "Project Tracker",
+      "Help Desk",
+      "On-Device"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.codeassembly.app.webp"
+  },
+  {
+    "id": "grand-solitaire",
+    "name": "Grand Solitaire",
+    "packageName": "com.sovereigndevelopers.grandsolitaire",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Pure classic Klondike solitaire with zero filler — choose Draw 1 or Draw 3, double-tap cards straight to foundations, and use Undo and Hints offline.",
+    "description": "Pure classic Klondike solitaire with zero filler — choose Draw 1 or Draw 3, double-tap cards straight to foundations, and use Undo and Hints offline.",
+    "icon": "/apps/icons/com.sovereigndevelopers.grandsolitaire.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.grandsolitaire",
+    "tags": [
+      "Pure Klondike",
+      "Draw 1 or 3",
+      "Undo & Hints",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.grandsolitaire.webp"
+  },
+  {
+    "id": "tripeaks-harbor",
+    "name": "TriPeaks Harbor",
+    "packageName": "com.sovereigndevelopers.tripeaksharbor",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Clear all three peaks by chaining cards one rank up or down (Kings wrap onto Aces) for big streak bonuses — with Undo, Hints, and best-streak tracking.",
+    "description": "Clear all three peaks by chaining cards one rank up or down (Kings wrap onto Aces) for big streak bonuses — with Undo, Hints, and best-streak tracking.",
+    "icon": "/apps/icons/com.sovereigndevelopers.tripeaksharbor.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.tripeaksharbor",
+    "tags": [
+      "TriPeaks Rules",
+      "King-Ace Wrap",
+      "Streak Bonuses",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.tripeaksharbor.webp"
+  },
+  {
+    "id": "spades-clubhouse",
+    "name": "Spades Clubhouse",
+    "packageName": "com.sovereigndevelopers.spadesclubhouse",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Sit South with a computer partner against honest-bidding opponents — play real partnership Spades with ±100 Nil bids, 10-bag penalties, and table hints.",
+    "description": "Sit South with a computer partner against honest-bidding opponents — play real partnership Spades with ±100 Nil bids, 10-bag penalties, and table hints.",
+    "icon": "/apps/icons/com.sovereigndevelopers.spadesclubhouse.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.spadesclubhouse",
+    "tags": [
+      "Partnership Spades",
+      "Nil & Bags",
+      "Honest AI Bids",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.spadesclubhouse.webp"
+  },
+  {
+    "id": "hearts-clubhouse",
+    "name": "Hearts Clubhouse",
+    "packageName": "com.sovereigndevelopers.heartsclubhouse",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Pass 3 cards (left, right, across, hold), dodge the 13-point Queen of Spades, or Shoot the Moon for all 26 points against three offline computer rivals.",
+    "description": "Pass 3 cards (left, right, across, hold), dodge the 13-point Queen of Spades, or Shoot the Moon for all 26 points against three offline computer rivals.",
+    "icon": "/apps/icons/com.sovereigndevelopers.heartsclubhouse.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.heartsclubhouse",
+    "tags": [
+      "Pass-3 Rotation",
+      "Shoot the Moon",
+      "Queen of Spades",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.heartsclubhouse.webp"
+  },
+  {
+    "id": "merge-diner",
+    "name": "Merge Diner",
+    "packageName": "com.sovereigndevelopers.mergediner",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Tap Grill, Drinks, and Fridge generators to merge 5-tier dishes from Eggs to Deluxe Burgers and serve live customer orders for coins, stars, and bonus energy.",
+    "description": "Tap Grill, Drinks, and Fridge generators to merge 5-tier dishes from Eggs to Deluxe Burgers and serve live customer orders for coins, stars, and bonus energy.",
+    "icon": "/apps/icons/com.sovereigndevelopers.mergediner.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mergediner",
+    "tags": [
+      "3 Generators",
+      "5-Tier Dishes",
+      "Customer Orders",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.mergediner.webp"
+  },
+  {
+    "id": "mahjong-serenity",
+    "name": "Mahjong Serenity",
+    "packageName": "com.sovereigndevelopers.mahjongserenity",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Clear calm mahjong boards with extra-large readable tiles — open tiles light up clearly while blocked ones dim, backed by Undo, Hint, and Shuffle offline.",
+    "description": "Clear calm mahjong boards with extra-large readable tiles — open tiles light up clearly while blocked ones dim, backed by Undo, Hint, and Shuffle offline.",
+    "icon": "/apps/icons/com.sovereigndevelopers.mahjongserenity.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mahjongserenity",
+    "tags": [
+      "Large Easy Tiles",
+      "Open-Tile Glow",
+      "Undo & Shuffle",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.mahjongserenity.webp"
+  },
+  {
+    "id": "jigsaw-gallery",
+    "name": "Jigsaw Gallery",
+    "packageName": "com.sovereigndevelopers.jigsawgallery",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Solve 12 real-photo jigsaws — or turn your own phone photos into 16-to-64-piece puzzles — with an Edges filter, snap-lock fit, and a framed Gallery Wall.",
+    "description": "Solve 12 real-photo jigsaws — or turn your own phone photos into 16-to-64-piece puzzles — with an Edges filter, snap-lock fit, and a framed Gallery Wall.",
+    "icon": "/apps/icons/com.sovereigndevelopers.jigsawgallery.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.jigsawgallery",
+    "tags": [
+      "Your Own Photos",
+      "16-64 Pieces",
+      "Edges Filter",
+      "Gallery Wall"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.jigsawgallery.webp"
+  },
+  {
+    "id": "ginseng-sniper",
+    "name": "Ginseng Sniper",
+    "packageName": "com.sovereigndevelopers.ginsengsniper",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Compare wild finds against real photos of live American ginseng and toxic lookalikes — find a plant, drop a private GPS pin, and Google Maps brings you right back to it.",
+    "description": "Compare wild finds against real photos of live American ginseng and toxic lookalikes — find a plant, drop a private GPS pin, and Google Maps brings you right back to it.",
+    "icon": "/apps/icons/com.sovereigndevelopers.ginsengsniper.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ginsengsniper",
+    "tags": [
+      "Real Plant Photos",
+      "Toxic Lookalikes",
+      "GPS Spot Pin",
+      "Maps Return"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.ginsengsniper.webp"
+  },
+  {
+    "id": "deckforge",
+    "name": "Deckforge",
+    "packageName": "com.sovereigndevelopers.deckforge",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00f0d8",
+    "subtitle": "Draft strikes, blocks, and spells across 3 monster acts, temper cards at the forge to grow their power, and stack relics offline — zero ads, ever.",
+    "description": "Draft strikes, blocks, and spells across 3 monster acts, temper cards at the forge to grow their power, and stack relics offline — zero ads, ever.",
+    "icon": "/apps/icons/com.sovereigndevelopers.deckforge.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.deckforge",
+    "tags": [
+      "3-Act Roguelite",
+      "Card Forging",
+      "Relic Synergies",
+      "Zero Ads"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.deckforge.webp"
+  },
+  {
+    "id": "hexa-stack",
+    "name": "Hexa Stack",
+    "packageName": "com.sovereigndevelopers.hexastack",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Drop hex pieces onto a 19-cell honeycomb to clear full 3-way lines or center rings, chain combo multipliers as levels speed up, and resume anytime offline.",
+    "description": "Drop hex pieces onto a 19-cell honeycomb to clear full 3-way lines or center rings, chain combo multipliers as levels speed up, and resume anytime offline.",
+    "icon": "/apps/icons/com.sovereigndevelopers.hexastack.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hexastack",
+    "tags": [
+      "19-Cell Honeycomb",
+      "Ring & Line Clears",
+      "Combo Multipliers",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.hexastack.webp"
+  },
+  {
+    "id": "unbolt",
+    "name": "Unbolt",
+    "packageName": "com.sovereigndevelopers.unbolt",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Unscrew bolts into spare holes in the exact order that drops layered metal plates without trapping your remaining bolts — 8 hand-built logic levels with Undo.",
+    "description": "Unscrew bolts into spare holes in the exact order that drops layered metal plates without trapping your remaining bolts — 8 hand-built logic levels with Undo.",
+    "icon": "/apps/icons/com.sovereigndevelopers.unbolt.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.unbolt",
+    "tags": [
+      "Bolt Logic",
+      "8 Hand-Built Levels",
+      "Star Moves",
+      "Offline Play"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.unbolt.webp"
+  },
+  {
+    "id": "vibe",
+    "name": "Vibe: AI Model Guide",
+    "packageName": "com.sovereigndevelopers.vibe",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00f0d8",
+    "subtitle": "Enter your PC's VRAM and RAM to see which of 24 open-weight AI models (Gemma, Llama, Qwen, DeepSeek) truly fit in FP16/INT8/INT4 — plus copy-ready starter prompts.",
+    "description": "Enter your PC's VRAM and RAM to see which of 24 open-weight AI models (Gemma, Llama, Qwen, DeepSeek) truly fit in FP16/INT8/INT4 — plus copy-ready starter prompts.",
+    "icon": "/apps/icons/com.sovereigndevelopers.vibe.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.vibe",
+    "tags": [
+      "24 Open Models",
+      "VRAM Fit Verdict",
+      "Starter Prompts",
+      "Offline Guide"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.vibe.webp"
+  },
+  {
+    "id": "golden-day-journal",
+    "name": "Golden Day Journal",
+    "packageName": "com.sovereigndevelopers.goldendayjournal",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Write one honest daily entry, rate your day yourself, and note one thing you're grateful for — searchable on-device history with zero prompts or cloud sync.",
+    "description": "Write one honest daily entry, rate your day yourself, and note one thing you're grateful for — searchable on-device history with zero prompts or cloud sync.",
+    "icon": "/apps/icons/com.sovereigndevelopers.goldendayjournal.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.goldendayjournal",
+    "tags": [
+      "One Entry a Day",
+      "Full-Text Search",
+      "Day Streaks",
+      "On-Device Only"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.goldendayjournal.webp"
+  },
+  {
+    "id": "perfect-gift",
+    "name": "Perfect Gift",
+    "packageName": "com.sovereigndevelopers.perfectgift",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00f0d8",
+    "subtitle": "Filter 36 gift ideas by budget and occasion, save recipient likes and live day countdowns, and auto-sort gift shortlists offline without losing track.",
+    "description": "Filter 36 gift ideas by budget and occasion, save recipient likes and live day countdowns, and auto-sort gift shortlists offline without losing track.",
+    "icon": "/apps/icons/com.sovereigndevelopers.perfectgift.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.perfectgift",
+    "tags": [
+      "36 Gift Ideas",
+      "Live Countdowns",
+      "Likes Matching",
+      "100% Offline"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.perfectgift.webp"
+  },
+  {
+    "id": "empire-idle",
+    "name": "Empire Idle: Tycoon Builder",
+    "packageName": "com.sovereigndevelopers.empireidle",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Start with $10 and a Lemonade Stand, unlock 6 food businesses up to a Grand Restaurant, hire managers, toggle 2X speed, and franchise your empire.",
+    "description": "Start with $10 and a Lemonade Stand, unlock 6 food businesses up to a Grand Restaurant, hire managers, toggle 2X speed, and franchise your empire.",
+    "icon": "/apps/icons/com.sovereigndevelopers.empireidle.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.empireidle",
+    "tags": [
+      "Food Tycoon",
+      "6 Businesses",
+      "Hire Managers",
+      "2X & Franchise"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.empireidle.webp"
+  },
+  {
+    "id": "parcel-ping",
+    "name": "ParcelPing: Package Tracker",
+    "packageName": "com.sovereign.parcelping",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00f0d8",
+    "subtitle": "Paste any tracking number to auto-detect the carrier, follow every delivery on one clean timeline, and get instant Out-for-Delivery and Delivered alerts.",
+    "description": "Paste any tracking number to auto-detect the carrier, follow every delivery on one clean timeline, and get instant Out-for-Delivery and Delivered alerts.",
+    "icon": "/apps/icons/com.sovereign.parcelping.png",
+    "thumb": "/apps/icons/thumbs/com.sovereign.parcelping.webp",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.parcelping",
+    "tags": [
+      "Auto Carrier ID",
+      "Delivery Timeline",
+      "Drop Alerts",
+      "Multi-Carrier"
+    ],
+    "featured": false
+  }
 ]
