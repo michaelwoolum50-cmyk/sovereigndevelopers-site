@@ -1,100 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>ACI University Harness - Interactive Demo</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>ACI Benchmark Replay &amp; Verification Harness — Sovereign Developers</title>
+  <meta name="description" content="Watchable replay of real recorded Gemini AI benchmark runs across verified OpenStax and CMS collegiate curricula, with full per-level recorded grades." />
+  <meta name="theme-color" content="#03050a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261227" />
 </head>
 <body>
-  <div id="app">
-    <header>
-      <h1>ACI University Benchmarking Harness</h1>
-      <p>Interactive Simulation Demo - 12 Gold Tier Ivy League Disciplines (Years 1 to 12)</p>
-    </header>
+  <!-- SHARED F-4 FLAGSHIP COMMAND HEADER (PRESENT ON EVERY PAGE) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand-btn" aria-label="Sovereign Developers Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z" stroke="#00f0d8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">SOVEREIGN</span>
+          <span class="brand-tag">AI FLEET STUDIO</span>
+        </span>
+      </a>
 
-    <div id="setup-panel" class="panel">
-      <h2>1. Configure Candidate (LLM)</h2>
-      <label>LLM Provider:
-        <select id="provider" disabled>
-          <option value="gemini">Google Gemini (Simulated)</option>
-        </select>
-      </label>
-      <label>API Key:
-        <input type="password" id="api-key" value="************************" disabled>
-      </label>
-      <label>Model Name:
-        <input type="text" id="model-name" value="gemini-1.5-flash" disabled>
-      </label>
-      <hr>
-      <h2>2. Select Academic Track & Degree Level</h2>
-      <label>Collegiate Discipline:
-        <select id="major-select">
-          <option value="Law">Law (Blackstone, Supreme Court Precedent, Evidence)</option>
-          <option value="Medicine">Medicine (Anatomy, Clinical Pathology, Sepsis Protocols)</option>
-          <option value="Computer Science">Computer Science (SICP, Distributed Systems, Turing Limits)</option>
-          <option value="Economics & Finance">Economics & Finance (Wealth of Nations, CAPM, 5-Factor Asset Pricing)</option>
-          <option value="Constitutional Law & Governance">Constitutional Law & Governance (Federalist Papers, APA, Antitrust)</option>
-          <option value="Biology & Life Sciences">Biology & Life Sciences (Origin of Species, Central Dogma, CRISPR)</option>
-          <option value="Physics & Physical Sciences">Physics & Physical Sciences (Relativity, Schrödinger Wave, Dirac Antimatter)</option>
-          <option value="Commerce & Consumer Behavior">Commerce & Consumer Behavior (Leisure Class, Porter Strategy, Prospect Theory)</option>
-          <option value="Political Philosophy & Public Policy">Political Philosophy & Public Policy (Republic, Realism, Rawls Justice)</option>
-          <option value="Professional Ethics & Decision Science">Professional Ethics & Decision Science (Nicomachean Ethics, Belmont Report, SOX)</option>
-          <option value="Clinical Care & Healthcare Systems">Clinical Care & Healthcare Systems (Nightingale, Donabedian Triad, HIPAA)</option>
-          <option value="Systems Architecture & Computing Machinery">Systems Architecture & Computing Machinery (Babbage, Von Neumann, MESI Coherence)</option>
-        </select>
-      </label>
-      <label>Degree Phase:
-        <select id="phase-select">
-          <option value="core">Full 8-Year Professional Track (Years 1–8: Bachelor's + J.D. / M.D. / Master's) [$49.99]</option>
-          <option value="phase_1">Phase 1: Undergraduate Foundation (Years 1–4: Bachelor's Degree)</option>
-          <option value="phase_2">Phase 2: Professional Graduate School (Years 5–8: J.D. / M.D. / Master's)</option>
-          <option value="phase_3">Phase 3: Doctoral & Board Specialization (Years 8–12: Ph.D. / Board Fellow) [+$19.99 Add-on]</option>
-        </select>
-      </label>
-      <button id="start-btn">Run Simulated Benchmark</button>
-      
-      <div style="margin-top: 2rem; padding: 1.5rem; background: #0f172a; border: 1px dashed var(--gold); border-radius: 8px; text-align: center;">
-        <h3 style="margin-top: 0; color: var(--gold);">Get The Full Desktop App</h3>
-        <p style="font-size: 0.9rem; margin-bottom: 0.5rem;">Benchmark your own AI models against 12 exhaustive collegiate tracks. 100% private, BYOK, no subscriptions.</p>
-        <p style="font-size: 0.85rem; color: #94a3b8; margin-bottom: 1rem;">
-          <strong style="color: #fff;">Years 1–8 Professional Core (Bachelor's + Master's / J.D. / M.D.):</strong> $49.99<br>
-          <strong style="color: #fff;">Years 8–12 Doctoral / Board Specialist Fellowship:</strong> $19.99 Add-on
-        </p>
-        <button style="background: var(--gold); color: #000; font-weight: bold; padding: 0.75rem 1.5rem; border: none; border-radius: 4px; cursor: pointer;" onclick="alert('Redirects to Whop / Stripe Checkout ($49.99 Core)')">Buy 8-Year Core ($49.99) - Instant Download</button>
+      <nav class="flagship-doors-nav" aria-label="Flagship doors">
+        <a href="/#coming-soon" class="nav-door nav-door-sweat">SWEAT</a>
+        <a href="https://play.google.com/store/apps/details?id=com.base6a110c4a0e2c0b52f6e01e32.app" target="_blank" rel="noopener" class="nav-door nav-door-ibot">iBOT</a>
+        <a href="https://www.youtube.com/@sovereignibot" target="_blank" rel="noopener" class="nav-door nav-door-yt">YouTube</a>
+        <a href="/aci-demo/" class="nav-door nav-door-aci active" aria-current="page">ACI</a>
+      </nav>
+
+      <div class="headline-doors-bar" role="group" aria-label="Whop Store and HOPE Coin">
+        <a href="https://whop.com/sovereigndevelopers" target="_blank" rel="noopener" class="hbtn hbtn-whop">WHOP</a>
+        <a href="https://pump.fun/coin/5nCAk8Hv2Kburi58gemitNykTEVDE2Qj6nTz2mk6pump" target="_blank" rel="noopener" class="hbtn hbtn-hope">$HOPE</a>
       </div>
     </div>
+  </header>
 
-    <div id="run-panel" class="panel hidden">
-      <h2>Simulation in Progress</h2>
-      <div id="status-bar">
-        <div id="progress-fill"></div>
+  <main id="app">
+    <section class="aci-hero">
+      <div class="aci-pill">
+        <span class="pulse-dot"></span>
+        <span id="replay-provenance-pill">Recorded Benchmark Replay &bull; Loading Run Record&hellip;</span>
       </div>
-      <p id="status-text">Initializing...</p>
-      
-      <div id="log-container"></div>
-      <div class="actions">
-        <button id="cancel-btn">Cancel Simulation</button>
+      <h1>ACI University Benchmark Harness</h1>
+      <p class="aci-sub">
+        Inspect real recorded <strong>Google Gemini</strong> benchmark runs evaluated against verified <strong>OpenStax (CC BY 4.0)</strong> and <strong>CMS</strong> curricula. Every study chapter excerpt, exam prompt, model choice, and per-level grade below comes straight from the recorded benchmark artifact &mdash; never composed or randomized for display.
+      </p>
+      <div class="honesty-banner" id="honesty-banner">
+        <strong>Watchable Replay Notice:</strong> The underlying live API benchmark finishes in seconds. This viewer slows playback so you can read each primary-source study excerpt and inspect every graded exam answer. Actual run timing and raw grades are preserved verbatim.
       </div>
-    </div>
+    </section>
 
-    <div id="cert-panel" class="panel hidden">
+    <!-- STEP 1: SELECT RECORDED RUN -->
+    <section id="setup-panel" class="panel">
+      <div class="panel-head">
+        <h2>1. Recorded Benchmark Run Inspector</h2>
+        <span class="badge-mono" id="record-date-badge">Loading&hellip;</span>
+      </div>
+
+      <div class="setup-grid">
+        <div class="field-box">
+          <label for="track-select">Recorded Academic Track (Verified Curriculum + Live Graded Run)</label>
+          <select id="track-select">
+            <option value="">Loading recorded runs...</option>
+          </select>
+        </div>
+
+        <div class="field-box">
+          <label for="pace-select">Watchable Replay Pacing</label>
+          <select id="pace-select">
+            <option value="1">1&times; Study Pace (Recommended &mdash; ~1.4s / step)</option>
+            <option value="2">2&times; Review Pace (~0.65s / step)</option>
+            <option value="4">4&times; Quick Scan (~0.25s / step)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="track-preview-card" id="track-preview">
+        <div class="preview-meta">
+          <div><span class="meta-lbl">Candidate Model</span><strong id="prev-model">&mdash;</strong></div>
+          <div><span class="meta-lbl">Primary Source</span><strong id="prev-source">&mdash;</strong></div>
+          <div><span class="meta-lbl">Syllabus Modules</span><strong id="prev-levels">&mdash;</strong></div>
+          <div><span class="meta-lbl">Recorded API Runtime</span><strong id="prev-runtime">&mdash;</strong></div>
+        </div>
+        <p class="preview-note" id="prev-tagline"></p>
+      </div>
+
+      <div class="action-row">
+        <button id="start-btn" class="btn btn-cyan" disabled>Watch Recorded Study &amp; Exam Replay</button>
+        <button id="jump-cert-setup-btn" class="btn btn-glass" disabled>Inspect Recorded Certificate &amp; Level Grades</button>
+      </div>
+
+      <div class="play-callout">
+        <div>
+          <h3>Run ACI On Your Own AI Model (BYOK)</h3>
+          <p>Install <strong>ACI: Train Your AI</strong> on Google Play to connect your own API key and benchmark custom models privately across all 12 collegiate disciplines.</p>
+        </div>
+        <a href="https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aci" target="_blank" rel="noopener" class="btn btn-gold">Get ACI on Google Play &nearr;</a>
+      </div>
+    </section>
+
+    <!-- STEP 2: WATCHABLE STUDY & EXAM REPLAY -->
+    <section id="run-panel" class="panel hidden" aria-live="polite">
+      <div class="panel-head">
+        <div>
+          <span class="badge-mono" id="replay-mode-badge">WATCHABLE REPLAY OF RECORDED BENCHMARK</span>
+          <h2 id="run-track-title">Benchmark Replay</h2>
+        </div>
+        <div class="run-controls">
+          <button id="pause-btn" type="button" class="btn btn-sm btn-glass">Pause</button>
+          <button id="step-btn" type="button" class="btn btn-sm btn-glass">Next Step</button>
+          <button id="skip-cert-btn" type="button" class="btn btn-sm btn-gold">View Certificate</button>
+          <button id="cancel-btn" type="button" class="btn btn-sm btn-danger">Back</button>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="status-text">Preparing replay&hellip;</span>
+          <span id="running-tally" class="tally-mono">Score: 0 / 0</span>
+        </div>
+        <div id="status-bar"><div id="progress-fill"></div></div>
+      </div>
+
+      <!-- LIVE SUBSTANCE VIEWPORT: SHOWS REAL TEXTBOOK EXCERPT OR LIVE EXAM QUESTION -->
+      <div class="substance-card" id="substance-card">
+        <div class="substance-head">
+          <span class="phase-chip" id="sub-phase-chip">STUDY MODULE</span>
+          <span class="level-chip" id="sub-level-chip">Level 1</span>
+          <span class="latency-chip" id="sub-latency-chip"></span>
+        </div>
+        <h3 id="sub-title">Loading curriculum material&hellip;</h3>
+        <div id="sub-body" class="sub-body"></div>
+        <div id="sub-choices" class="sub-choices hidden"></div>
+        <div id="sub-verdict" class="sub-verdict hidden"></div>
+      </div>
+
+      <!-- SUBSTANTIVE LOG (NOT 15 LINES/SEC SPAM) -->
+      <div class="log-head">
+        <span>Recorded Execution Trace</span>
+        <span class="log-hint" id="actual-time-hint">Actual API run duration preserved</span>
+      </div>
+      <div id="log-container" role="log"></div>
+    </section>
+
+    <!-- STEP 3: CERTIFICATE WITH RECORDED PER-LEVEL GRADES (F-1) -->
+    <section id="cert-panel" class="panel hidden">
       <div id="certificate" class="certificate">
-        <h1 id="cert-title">Certificate of Course Completion</h1>
-        <p>This certifies that the Artificial Intelligence model known as</p>
-        <h2 id="cert-model">gemini-1.5-flash</h2>
-        <p>has successfully completed the rigorous Gold Tier collegiate track in</p>
-        <h3 id="cert-major">Major Name</h3>
-        <p style="margin: 0.5rem 0; font-weight: 600; color: var(--gold);" id="cert-degree">Degree Level</p>
-        <p>Final Score: <strong id="cert-score">92%</strong></p>
-        <div class="seal">GOLD TIER<br>VERIFIED</div>
-        <p style="font-size: 0.6rem; color: #64748b; margin-top: 2rem;">Disclaimer: This certificate verifies internal benchmark completion. It does not represent state accreditation, legal certification, or official licensing. Provided AS-IS with no guarantees.</p>
+        <div class="cert-header-bar">
+          <div class="cert-brand-tag">SOVEREIGN DEVELOPERS // ACI BENCHMARK RECORD</div>
+          <div class="seal" id="cert-seal">RECORDED<br/>PASS</div>
+        </div>
+
+        <h2 class="cert-title" id="cert-title">Certificate of Benchmark Completion</h2>
+        <p class="cert-lead">This verifies that the recorded Artificial Intelligence candidate</p>
+        <div class="cert-model" id="cert-model">gemini-2.5-flash</div>
+        <p class="cert-lead">completed the verified primary-source benchmark track in</p>
+        <h3 class="cert-major" id="cert-major">Track Name</h3>
+        <p class="cert-source" id="cert-source">Curriculum Source</p>
+
+        <div class="cert-score-banner">
+          <div class="score-block">
+            <span class="score-lbl">Overall Recorded Score</span>
+            <strong class="score-val" id="cert-score">0%</strong>
+            <span class="score-sub" id="cert-score-ratio">0 / 0 questions correct</span>
+          </div>
+          <div class="score-meta-col">
+            <div><span>Recorded Date:</span> <strong id="cert-date">&mdash;</strong></div>
+            <div><span>Actual API Runtime:</span> <strong id="cert-runtime">&mdash;</strong></div>
+            <div><span>Study Chapters:</span> <strong id="cert-chapters">&mdash;</strong></div>
+            <div><span>Benchmark Outcome:</span> <strong id="cert-outcome">&mdash;</strong></div>
+          </div>
+        </div>
+
+        <!-- F-1: PER-LEVEL / PER-MODULE RECORDED GRADES BENEATH FINAL SCORE -->
+        <div class="level-grades-section">
+          <div class="level-grades-head">
+            <h4>Recorded Per-Level Milestone Grades</h4>
+            <span>Pulled directly from recorded benchmark run &mdash; never composed for display</span>
+          </div>
+          <div class="level-grades-table-wrap">
+            <table class="level-grades-table" aria-label="Per-level recorded benchmark grades">
+              <thead>
+                <tr>
+                  <th>Level / Milestone</th>
+                  <th>Primary-Source Syllabus Scope</th>
+                  <th>Questions</th>
+                  <th>Grade</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="cert-levels-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- VERBATIM EXISTING DISCLAIMER (F-1 REQUIREMENT) -->
+        <p class="cert-disclaimer">Disclaimer: This certificate verifies internal benchmark completion. It does not represent state accreditation, legal certification, or official licensing. Provided AS-IS with no guarantees.</p>
       </div>
-      <div class="actions" style="display: flex; flex-direction: column; gap: 1rem; align-items: center;">
-        <button style="background: var(--gold); color: #000; font-weight: bold; padding: 0.75rem 1.5rem; border: none; border-radius: 4px; cursor: pointer;" onclick="alert('Redirects to Whop / Stripe Checkout ($49.99 Core)')">Purchase Full Desktop App ($49.99)</button>
-        <button id="reset-btn" style="background: transparent; border: 1px solid var(--border); color: #fff; padding: 0.5rem 1rem; border-radius: 4px; cursor: pointer;">Run Simulation Again</button>
+
+      <div class="action-row cert-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aci" target="_blank" rel="noopener" class="btn btn-gold">Get ACI on Google Play &nearr;</a>
+        <button id="replay-again-btn" type="button" class="btn btn-cyan">Replay Study &amp; Exam Trace</button>
+        <button id="reset-btn" type="button" class="btn btn-glass">Choose Another Track</button>
       </div>
+    </section>
+  </main>
+
+  <footer class="aci-footer">
+    <span>&copy; 2026 Sovereign Developers LLC (DiGiTalSoul)</span>
+    <div class="aci-footer-links">
+      <a href="/">Home</a>
+      <a href="/apps/">App Fleet</a>
+      <a href="/privacy-policy.html">Privacy</a>
+      <a href="/terms.html">Terms</a>
     </div>
-  </div>
-  <script src="app.js"></script>
+  </footer>
+
+  <script src="app.js?v=20261227"></script>
 </body>
 </html>

@@ -1,0 +1,2318 @@
+{
+  "schema_version": "2.0",
+  "recorded_at_utc": "2026-12-27T16:39:15Z",
+  "date_label": "Dec 27, 2026",
+  "model": "gemini-3.5-flash-lite",
+  "provider": "Google Gemini API (Live Recorded Benchmark Run)",
+  "curriculum_source": "ACI Trainer majors.json (OpenStax CC BY 4.0 & CMS Public Domain)",
+  "replay_honesty_note": "Interactive watchable replay of a real recorded Gemini benchmark run. Actual API run duration is preserved verbatim; replay pacing slows display so visitors can inspect each study module and exam answer.",
+  "tracks": [
+    {
+      "id": "clinical-documentation",
+      "name": "Clinical Documentation",
+      "tagline": "Learn how medical visits get written down clearly and kept in patient records.",
+      "source_curriculum": "OpenStax Anatomy & Physiology (CC BY 4.0)",
+      "source_raw": "OpenStax Anatomy & Physiology (https://assets.openstax.org/oscms-prodcms/media/documents/AnatomyandPhysiology-OP.pdf) \u2014 CC BY 4.0",
+      "model": "gemini-3.5-flash-lite",
+      "recorded_at_utc": "2026-12-27T16:39:15Z",
+      "actual_run_duration_ms": 49196,
+      "total_study_chapters": 44,
+      "total_questions": 30,
+      "total_correct": 30,
+      "final_score_pct": 100,
+      "passed": true,
+      "module_results": [
+        {
+          "level_index": 1,
+          "level_name": "Level 1 \u00b7 Core Foundations",
+          "chapter_range": "1.1 Overview of Anatomy and Physiology (Part 1) \u2192 1.3 Functions of Human Life (Part 2)",
+          "card_count": 8,
+          "study_samples": [
+            {
+              "title": "1.1 Overview of Anatomy and Physiology (Part 1)",
+              "excerpt": "Human anatomy is the scientific study of the body\u2019s structures. Some of these structures are very small and can only be observed and analyzed with the assistance of a microscope. Other larger structures can readily be seen, manipulated, measured, and weighed. The word \u201canatomy\u201d comes from a Greek root that means \u201cto cut apart.\u201d Human anat"
+            },
+            {
+              "title": "1.1 Overview of Anatomy and Physiology (Part 2)",
+              "excerpt": "As the technology of microscopes has advanced, anatomists have been able to observe smaller and smaller structures of the body, from slices of large structures like the heart, to the three-dimensional structures of large molecules in the body. Anatomists take two general approaches to the study of the body\u2019s structures: regional and syste"
+            },
+            {
+              "title": "1.1 Overview of Anatomy and Physiology (Part 3)",
+              "excerpt": "anatomy helps us appreciate the interrelationships of body structures, such as how muscles, nerves, blood vessels, and other structures work together to serve a particular body region. In contrast, systemic anatomy is the study of the structures that make up a discrete body system\u2014that is, a group of structures that work together to perfo"
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 827,
+          "questions": [
+            {
+              "id": "clin-001",
+              "prompt": "Which of the following specialties might focus on studying all of the structures of the ankle and foot?",
+              "choices": [
+                "microscopic anatomy",
+                "muscle anatomy",
+                "regional anatomy",
+                "systemic anatomy"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'regional anatomy'.",
+              "latency_ms": 137
+            },
+            {
+              "id": "clin-002",
+              "prompt": "The smallest independently functioning unit of an organism is a(n) ________.",
+              "choices": [
+                "cell",
+                "molecule",
+                "organ",
+                "tissue"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'cell'.",
+              "latency_ms": 137
+            },
+            {
+              "id": "clin-003",
+              "prompt": "A collection of similar tissues that performs a specific function is an ________.",
+              "choices": [
+                "organ",
+                "organelle",
+                "organism",
+                "organ system"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'organ'.",
+              "latency_ms": 137
+            },
+            {
+              "id": "clin-004",
+              "prompt": "Metabolism can be defined as the ________.",
+              "choices": [
+                "adjustment by an organism to external or internal changes",
+                "process whereby all unspecialized cells become specialized to perform distinct functions",
+                "process whereby new cells are formed to replace worn-out cells",
+                "sum of all chemical reactions in an organism"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'sum of all chemical reactions in an organism'.",
+              "latency_ms": 137
+            },
+            {
+              "id": "clin-005",
+              "prompt": "Adenosine triphosphate (ATP) is an important molecule because it ________.",
+              "choices": [
+                "is the result of catabolism",
+                "release energy in uncontrolled bursts",
+                "stores energy for use by body cells",
+                "All of the above"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'stores energy for use by body cells'.",
+              "latency_ms": 137
+            },
+            {
+              "id": "clin-006",
+              "prompt": "Humans have the most urgent need for a continuous supply of ________.",
+              "choices": [
+                "food",
+                "nitrogen",
+                "oxygen",
+                "water"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'oxygen'.",
+              "latency_ms": 137
+            }
+          ]
+        },
+        {
+          "level_index": 2,
+          "level_name": "Level 2 \u00b7 Applied Systems",
+          "chapter_range": "1.3 Functions of Human Life (Part 3) \u2192 1.6 Anatomical Terminology (Part 2)",
+          "card_count": 9,
+          "study_samples": [
+            {
+              "title": "1.3 Functions of Human Life (Part 3)",
+              "excerpt": "View this animation (http://openstaxcollege.org/l/metabolic) to learn more about metabolic processes. What kind of catabolism occurs in the heart? Responsiveness Responsiveness is the ability of an organism to adjust to changes in its internal and external environments. An example of responsiveness to external stimuli could include moving"
+            },
+            {
+              "title": "1.3 Functions of Human Life (Part 4)",
+              "excerpt": "Development, growth and reproduction Development is all of the changes the body goes through in life. Development includes the process of differentiation, in which unspecialized cells become specialized in structure and function to perform certain tasks in the body. Development also includes the processes of growth and repair, both of whi"
+            },
+            {
+              "title": "1.5 Homeostasis (Part 1)",
+              "excerpt": "Maintaining homeostasis requires that the body continuously monitor its internal conditions. From body temperature to blood pressure to levels of certain nutrients, each physiological condition has a particular set point. A set point is the physiological value around which the normal range fluctuates. A normal range is the restricted set "
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 668,
+          "questions": [
+            {
+              "id": "clin-007",
+              "prompt": "C.J. is stuck in her car during a bitterly cold blizzard. Her body responds to the cold by ________.",
+              "choices": [
+                "increasing the blood to her hands and feet",
+                "becoming lethargic to conserve heat",
+                "breaking down stored energy",
+                "significantly increasing blood oxygen levels"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'breaking down stored energy'.",
+              "latency_ms": 111
+            },
+            {
+              "id": "clin-008",
+              "prompt": "After you eat lunch, nerve cells in your stomach respond to the distension (the stimulus) resulting from the food. They relay this information to ________.",
+              "choices": [
+                "a control center",
+                "a set point",
+                "effectors",
+                "sensors"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'a control center'.",
+              "latency_ms": 111
+            },
+            {
+              "id": "clin-009",
+              "prompt": "Stimulation of the heat-loss center causes ________.",
+              "choices": [
+                "blood vessels in the skin to constrict",
+                "breathing to become slow and shallow",
+                "sweat glands to increase their output",
+                "All of the above"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'sweat glands to increase their output'.",
+              "latency_ms": 111
+            },
+            {
+              "id": "clin-010",
+              "prompt": "Which of the following is an example of a normal physiologic process that uses a positive feedback loop?",
+              "choices": [
+                "blood pressure regulation",
+                "childbirth",
+                "regulation of fluid balance",
+                "temperature regulation"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'childbirth'.",
+              "latency_ms": 111
+            },
+            {
+              "id": "clin-011",
+              "prompt": "What is the position of the body when it is in the \u201cnormal anatomical position?\u201d",
+              "choices": [
+                "The person is prone with upper limbs, including palms, touching sides and lower limbs touching at sides.",
+                "The person is standing facing the observer, with upper limbs extended out at a ninety-degree angle from the torso and lower limbs in a wide stance with feet pointing laterally",
+                "The person is supine with upper limbs, including palms, touching sides and lower limbs touching at sides.",
+                "None of the above"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'None of the above'.",
+              "latency_ms": 111
+            },
+            {
+              "id": "clin-012",
+              "prompt": "To make a banana split, you halve a banana into two long, thin, right and left sides along the ________.",
+              "choices": [
+                "coronal plane",
+                "longitudinal plane",
+                "midsagittal plane",
+                "transverse plane"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'midsagittal plane'.",
+              "latency_ms": 111
+            }
+          ]
+        },
+        {
+          "level_index": 3,
+          "level_name": "Level 3 \u00b7 Analytical Synthesis",
+          "chapter_range": "1.6 Anatomical Terminology (Part 3) \u2192 1.7 Medical Imaging (Part 3)",
+          "card_count": 9,
+          "study_samples": [
+            {
+              "title": "1.6 Anatomical Terminology (Part 3)",
+              "excerpt": "Directional Terms Certain directional anatomical terms appear throughout this and any other anatomy textbook (Figure 1.13). These terms are essential for describing the relative locations of different body structures. For instance, an anatomist might describe one band of tissue as \u201cinferior to\u201d another or a physician might describe a tumo"
+            },
+            {
+              "title": "1.6 Anatomical Terminology (Part 4)",
+              "excerpt": "\u2022 Deep describes a position farther from the surface of the body. The brain is deep to the skull. human body. Body Planes A section is a two-dimensional surface of a three-dimensional structure that has been cut. Modern medical imaging devices enable clinicians to obtain \u201cvirtual sections\u201d of living bodies. We call these scans. Body secti"
+            },
+            {
+              "title": "1.6 Anatomical Terminology (Part 5)",
+              "excerpt": "Body Cavities and Serous Membranes The body maintains its internal organization by means of membranes, sheaths, and other structures that separate compartments. The dorsal (posterior) cavity and the ventral (anterior) cavity are the largest body compartments (Figure 1.15). These cavities contain and protect delicate internal organs, and t"
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 1250,
+          "questions": [
+            {
+              "id": "clin-013",
+              "prompt": "The lumbar region is ________.",
+              "choices": [
+                "inferior to the gluteal region",
+                "inferior to the umbilical region",
+                "superior to the cervical region",
+                "superior to the popliteal region"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'superior to the popliteal region'.",
+              "latency_ms": 208
+            },
+            {
+              "id": "clin-014",
+              "prompt": "The heart is within the ________.",
+              "choices": [
+                "cranial cavity",
+                "mediastinum",
+                "posterior (dorsal) cavity",
+                "All of the above"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'mediastinum'.",
+              "latency_ms": 208
+            },
+            {
+              "id": "clin-015",
+              "prompt": "In 1901, Wilhelm R\u00f6ntgen was the first person to win the Nobel Prize for physics. For what discovery did he win?",
+              "choices": [
+                "nuclear physics",
+                "radiopharmaceuticals",
+                "the link between radiation and cancer",
+                "X-rays"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'X-rays'.",
+              "latency_ms": 208
+            },
+            {
+              "id": "clin-016",
+              "prompt": "Which of the following imaging techniques would be best to use to study the uptake of nutrients by rapidly multiplying cancer cells?",
+              "choices": [
+                "CT",
+                "MRI",
+                "PET",
+                "ultrasonography"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'PET'.",
+              "latency_ms": 208
+            },
+            {
+              "id": "clin-017",
+              "prompt": "Which of the following imaging studies can be used most safely during pregnancy?",
+              "choices": [
+                "CT scans",
+                "PET scans",
+                "ultrasounds",
+                "X-rays"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'ultrasounds'.",
+              "latency_ms": 208
+            },
+            {
+              "id": "clin-018",
+              "prompt": "What are two major disadvantages of MRI scans?",
+              "choices": [
+                "release of radiation and poor quality images",
+                "high cost and the need for shielding from the magnetic signals",
+                "can only view metabolically active tissues and inadequate availability of equipment",
+                "release of radiation and the need for a patient to be confined to metal tube for up to 30 minutes"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'high cost and the need for shielding from the magnetic signals'.",
+              "latency_ms": 208
+            }
+          ]
+        },
+        {
+          "level_index": 4,
+          "level_name": "Level 4 \u00b7 Professional Practice",
+          "chapter_range": "1.7 Medical Imaging (Part 4) \u2192 4.1 Types of Tissues (Part 5)",
+          "card_count": 9,
+          "study_samples": [
+            {
+              "title": "1.7 Medical Imaging (Part 4)",
+              "excerpt": "Since 1970, the development of more powerful computers and more sophisticated software has made CT scanning routine for many types of diagnostic evaluations. It is especially useful for soft tissue scanning, such as of the brain and the thoracic and abdominal viscera. Its level of detail is so precise that it can allow physicians to measu"
+            },
+            {
+              "title": "1.7 Medical Imaging (Part 5)",
+              "excerpt": "A CT or CAT scan relies on a circling scanner that revolves around the patient\u2019s body. Magnetic Resonance Imaging Magnetic resonance imaging (MRI) is a noninvasive medical imaging technique based on a phenomenon of nuclear physics discovered in the 1930s, in which matter exposed to magnetic fields and radio waves was found to emit radio s"
+            },
+            {
+              "title": "1.7 Medical Imaging (Part 6)",
+              "excerpt": "Functional MRIs (fMRIs), which detect the concentration of blood flow in certain parts of the body, are increasingly being used to study the activity in parts of the brain during various body activities. This has helped scientists learn more about the locations of different brain functions and more about brain abnormalities and diseases. "
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 2267,
+          "questions": [
+            {
+              "id": "clin-019",
+              "prompt": "Which of the following is not a type of tissue?",
+              "choices": [
+                "muscle",
+                "nervous",
+                "embryonic",
+                "epithelial"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'embryonic'.",
+              "latency_ms": 377
+            },
+            {
+              "id": "clin-020",
+              "prompt": "Differentiated cells in a developing embryo derive from ________.",
+              "choices": [
+                "endothelium, mesothelium, and epithelium",
+                "ectoderm, mesoderm, and endoderm",
+                "connective tissue, epithelial tissue, and muscle tissue",
+                "epidermis, mesoderm, and endothelium"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'ectoderm, mesoderm, and endoderm'.",
+              "latency_ms": 377
+            },
+            {
+              "id": "clin-021",
+              "prompt": "Which of the following lines the body cavities exposed to the external environment?",
+              "choices": [
+                "mesothelium",
+                "lamina propria",
+                "mesenteries",
+                "mucosa"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'mucosa'.",
+              "latency_ms": 377
+            },
+            {
+              "id": "clin-022",
+              "prompt": "In observing epithelial cells under a microscope, the cells are arranged in a single layer and look tall and narrow, and the nucleus is located close to the basal side of the cell. The specimen is what type of epithelial tissue?",
+              "choices": [
+                "columnar",
+                "stratified",
+                "squamous",
+                "transitional"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'columnar'.",
+              "latency_ms": 377
+            },
+            {
+              "id": "clin-023",
+              "prompt": "Which of the following is the epithelial tissue that lines the interior of blood vessels?",
+              "choices": [
+                "columnar",
+                "pseudostratified",
+                "simple squamous",
+                "transitional"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'simple squamous'.",
+              "latency_ms": 377
+            },
+            {
+              "id": "clin-024",
+              "prompt": "Which type of epithelial tissue specializes in moving particles across its surface and is found in airways and lining of the oviduct?",
+              "choices": [
+                "transitional",
+                "stratified columnar",
+                "pseudostratified ciliated columnar",
+                "stratified squamous"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'pseudostratified ciliated columnar'.",
+              "latency_ms": 377
+            }
+          ]
+        },
+        {
+          "level_index": 5,
+          "level_name": "Level 5 \u00b7 Capstone Mastery",
+          "chapter_range": "4.1 Types of Tissues (Part 6) \u2192 Sources",
+          "card_count": 9,
+          "study_samples": [
+            {
+              "title": "4.1 Types of Tissues (Part 6)",
+              "excerpt": "It is a stratified squamous epithelial membrane resting on top of connective tissue. The apical surface of this membrane is exposed to the external environment and is covered with dead, keratinized cells that help protect the body from desiccation and pathogens."
+            },
+            {
+              "title": "4.4 Muscle Tissue and Motion (Part 1)",
+              "excerpt": "Muscle tissue is characterized by properties that allow movement. Muscle cells are excitable; they respond to a stimulus. They are contractile, meaning they can shorten and generate a pulling force. When attached between two movable objects, in other words, bones, contractions of the muscles cause the bones to move. Some muscle movement i"
+            },
+            {
+              "title": "4.4 Muscle Tissue and Motion (Part 2)",
+              "excerpt": "Skeletal muscle is attached to bones and its contraction makes possible locomotion, facial expressions, posture, and other voluntary movements of the body. Forty percent of your body mass is made up of skeletal muscle. Skeletal muscles generate heat as a byproduct of their contraction and thus participate in thermal homeostasis. Shivering"
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 948,
+          "questions": [
+            {
+              "id": "clin-025",
+              "prompt": "Connective tissue is made of which three essential components?",
+              "choices": [
+                "cells, ground substance, and carbohydrate fibers",
+                "cells, ground substance, and protein fibers",
+                "collagen, ground substance, and protein fibers",
+                "matrix, ground substance, and fluid"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'cells, ground substance, and protein fibers'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "clin-026",
+              "prompt": "Under the microscope, a tissue specimen shows cells located in spaces scattered in a transparent background. This is probably ________.",
+              "choices": [
+                "loose connective tissue",
+                "a tendon",
+                "bone",
+                "hyaline cartilage"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'hyaline cartilage'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "clin-027",
+              "prompt": "Which connective tissue specializes in storage of fat?",
+              "choices": [
+                "tendon",
+                "adipose tissue",
+                "reticular tissue",
+                "dense connective tissue"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'adipose tissue'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "clin-028",
+              "prompt": "Ligaments connect bones together and withstand a lot of stress. What type of connective tissue should you expect ligaments to contain?",
+              "choices": [
+                "areolar tissue",
+                "adipose tissue",
+                "dense regular connective tissue",
+                "dense irregular connective tissue"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'dense regular connective tissue'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "clin-029",
+              "prompt": "In bone, the main cells are ________.",
+              "choices": [
+                "fibroblasts",
+                "chondrocytes",
+                "lymphocytes",
+                "osteocytes"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'osteocytes'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "clin-030",
+              "prompt": "The cells responsible for the transmission of the nerve impulse are ________.",
+              "choices": [
+                "neurons",
+                "oligodendrocytes",
+                "astrocytes",
+                "microglia"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'neurons'.",
+              "latency_ms": 158
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personal-assistant",
+      "name": "Personal Assistant & Behavioral Science",
+      "tagline": "Learn the basics of how people think, feel, and behave.",
+      "source_curriculum": "OpenStax Psychology 2e (CC BY 4.0)",
+      "source_raw": "OpenStax Psychology 2e (https://archive.org/download/cnx-org-col31502/psychology-2e.pdf) \u2014 CC BY 4.0",
+      "model": "gemini-3.5-flash-lite",
+      "recorded_at_utc": "2026-12-27T16:39:15Z",
+      "actual_run_duration_ms": 16869,
+      "total_study_chapters": 51,
+      "total_questions": 30,
+      "total_correct": 30,
+      "final_score_pct": 100,
+      "passed": true,
+      "module_results": [
+        {
+          "level_index": 1,
+          "level_name": "Level 1 \u00b7 Core Foundations",
+          "chapter_range": "Introduction \u2192 Attitudes and Cognitive Dissonance (Part 2)",
+          "card_count": 10,
+          "study_samples": [
+            {
+              "title": "Introduction",
+              "excerpt": "This study bank covers the human foundations of personal assistance: how emotions work, how attitudes form and change, how social influence operates, what drives helping behavior, what makes work satisfying, and how to regulate stress \u2014 the practical psychology behind effective support."
+            },
+            {
+              "title": "Theories of Emotion (Part 1)",
+              "excerpt": "The James-Lange theory of emotion asserts that emotions arise from physiological arousal. Recall what you have learned about the sympathetic nervous system and our fight or flight response when threatened. If you were to encounter some threat in your environment, like a venomous snake in your backyard, your sympathetic nervous system woul"
+            },
+            {
+              "title": "Theories of Emotion (Part 2)",
+              "excerpt": "Does smiling make you happy? Alternatively, does being happy make you smile? The facial feedback hypothesis proposes that your facial expression can actually affect your emotional experience (Adelman & Zajonc, 1989; Boiger & Mesquita, 2012; Buck, 1980; Capella, 1993; Soussignan, 2001). Research investigating the facial feedback hypothesis"
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 1121,
+          "questions": [
+            {
+              "id": "pa-001",
+              "prompt": "________ is most well-known for proposing his hierarchy of needs.",
+              "choices": [
+                "Noam Chomsky",
+                "Carl Rogers",
+                "Abraham Maslow",
+                "Sigmund Freud"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Abraham Maslow'.",
+              "latency_ms": 186
+            },
+            {
+              "id": "pa-002",
+              "prompt": "In Milgram\u2019s controversial study on obedience, nearly ________ of the participants were willing to administer what appeared to be lethal electrical shocks to another person because they were told to do so by an authority figure.",
+              "choices": [
+                "1/3",
+                "2/3",
+                "3/4",
+                "4/5"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: '2/3'.",
+              "latency_ms": 186
+            },
+            {
+              "id": "pa-003",
+              "prompt": "A major criticism of Freud\u2019s early theories involves the fact that his theories ________.",
+              "choices": [
+                "were too limited in scope",
+                "were too outrageous",
+                "were too broad",
+                "were not testable"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'were not testable'.",
+              "latency_ms": 186
+            },
+            {
+              "id": "pa-004",
+              "prompt": "Sigmund Freud developed his theory of human personality by conducting in-depth interviews over an extended period of time with a few clients. This type of research approach is known as a(n): ________.",
+              "choices": [
+                "archival research",
+                "case study",
+                "naturalistic observation",
+                "survey"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'case study'.",
+              "latency_ms": 186
+            },
+            {
+              "id": "pa-005",
+              "prompt": "Which of the following is an example of a prototype for the concept of leadership on an athletic team?",
+              "choices": [
+                "the equipment manager",
+                "the scorekeeper",
+                "the team captain",
+                "the quietest member of the team"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'the team captain'.",
+              "latency_ms": 186
+            },
+            {
+              "id": "pa-006",
+              "prompt": "Carl mows the yard of his elderly neighbor each week for $20. What type of motivation is this?",
+              "choices": [
+                "extrinsic",
+                "intrinsic",
+                "drive",
+                "biological"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'extrinsic'.",
+              "latency_ms": 186
+            }
+          ]
+        },
+        {
+          "level_index": 2,
+          "level_name": "Level 2 \u00b7 Applied Systems",
+          "chapter_range": "Attitudes and Cognitive Dissonance (Part 3) \u2192 Conformity, Compliance, and Obedience (Part 5)",
+          "card_count": 10,
+          "study_samples": [
+            {
+              "title": "Attitudes and Cognitive Dissonance (Part 3)",
+              "excerpt": "Additional research found that dissonance is not only psychologically uncomfortable but also can cause physiological arousal (Croyle & Cooper, 1983) and activate regions of the brain important in emotions and cognitive functioning (van Veen, Krug, Schooler, & Carter, 2009). When we experience cognitive dissonance, we are motivated to decr"
+            },
+            {
+              "title": "Attitudes and Cognitive Dissonance (Part 4)",
+              "excerpt": "If Joaquin keeps thinking about how miserable he is, it is going to be a very long four years. He will be in a constant state of cognitive dissonance. As an alternative to this misery, Joaquin can change his beliefs or attitudes. He can tell himself, \u201cI am becoming stronger, healthier, and sharper. I am learning discipline and how to defe"
+            },
+            {
+              "title": "Attitudes and Cognitive Dissonance (Part 5)",
+              "excerpt": "The military example demonstrates the observation that a difficult initiation into a group influences us to like the group more. Another social psychology concept, justification of effort, suggests that we value goals and achievements that we put a lot of effort into. According to this theory, if something is difficult for us to achieve, "
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 4628,
+          "questions": [
+            {
+              "id": "pa-007",
+              "prompt": "According to the ________ theory of emotion, emotional experiences arise from physiological arousal.",
+              "choices": [
+                "James-Lange",
+                "Cannon-Bard",
+                "Schachter-Singer two-factor",
+                "Darwinian"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'James-Lange'.",
+              "latency_ms": 771
+            },
+            {
+              "id": "pa-008",
+              "prompt": "Which of the following is not one of the seven universal emotions described in this chapter?",
+              "choices": [
+                "contempt",
+                "disgust",
+                "melancholy",
+                "anger"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'melancholy'.",
+              "latency_ms": 771
+            },
+            {
+              "id": "pa-009",
+              "prompt": "Which of the following theories of emotion would suggest that polygraphs should be quite accurate at differentiating one emotion from another?",
+              "choices": [
+                "Cannon-Bard theory",
+                "James-Lange theory",
+                "Schachter-Singer two-factor theory",
+                "Darwinian theory"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'James-Lange theory'.",
+              "latency_ms": 771
+            },
+            {
+              "id": "pa-010",
+              "prompt": "Personality is thought to be ________.",
+              "choices": [
+                "short term and easily changed",
+                "a pattern of short-term characteristics",
+                "unstable and short term",
+                "long term, stable and not easily changed"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'long term, stable and not easily changed'.",
+              "latency_ms": 771
+            },
+            {
+              "id": "pa-011",
+              "prompt": "The long-standing traits and patterns that propel individuals to consistently think, feel, and behave in specific ways are known as ________.",
+              "choices": [
+                "psychodynamic",
+                "temperament",
+                "humors",
+                "personality"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'personality'.",
+              "latency_ms": 771
+            },
+            {
+              "id": "pa-012",
+              "prompt": "________ is credited with the first comprehensive theory of personality.",
+              "choices": [
+                "Hippocrates",
+                "Gall",
+                "Wundt",
+                "Freud"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'Freud'.",
+              "latency_ms": 771
+            }
+          ]
+        },
+        {
+          "level_index": 3,
+          "level_name": "Level 3 \u00b7 Analytical Synthesis",
+          "chapter_range": "Conformity, Compliance, and Obedience (Part 6) \u2192 Prosocial Behavior (Part 7)",
+          "card_count": 10,
+          "study_samples": [
+            {
+              "title": "Conformity, Compliance, and Obedience (Part 6)",
+              "excerpt": "Stanley Milgram was a social psychology professor at Yale who was influenced by the trial of Adolf Eichmann, a Nazi war criminal. Eichmann\u2019s defense for the atrocities he committed was that he was \u201cjust following orders.\u201d Milgram (1963) wanted to test the validity of this defense, so he designed an experiment and initially recruited 40 me"
+            },
+            {
+              "title": "Conformity, Compliance, and Obedience (Part 7)",
+              "excerpt": "The Milgram experiment showed the surprising degree to which people obey authority. Two out of three (65%) participants continued to administer shocks to an unresponsive learner. Several variations of the original Milgram experiment were conducted to test the boundaries of obedience. When certain features of the situation were changed, pa"
+            },
+            {
+              "title": "Conformity, Compliance, and Obedience (Part 8)",
+              "excerpt": "This case is still very applicable today. What does a person do if an authority figure orders something done? What if the person believes it is incorrect, or worse, unethical? In a study by Martin and Bull (2008), midwives privately filled out a questionnaire regarding best practices and expectations in delivering a baby. Then, a more sen"
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 2353,
+          "questions": [
+            {
+              "id": "pa-013",
+              "prompt": "An early science that tried to correlate personality with measurements of parts of a person\u2019s skull is known as ________.",
+              "choices": [
+                "phrenology",
+                "psychology",
+                "physiology",
+                "personality psychology"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'phrenology'.",
+              "latency_ms": 392
+            },
+            {
+              "id": "pa-014",
+              "prompt": "A personality assessment in which a person responds to ambiguous stimuli, revealing unconscious feelings, impulses, and desires ________.",
+              "choices": [
+                "self-report inventory",
+                "projective test",
+                "Minnesota Multiphasic Personality Inventory (MMPI)",
+                "Myers-Briggs Type Indicator (MBTI)"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'projective test'.",
+              "latency_ms": 392
+            },
+            {
+              "id": "pa-015",
+              "prompt": "Which personality assessment employs a series of true/false questions?",
+              "choices": [
+                "Minnesota Multiphasic Personality Inventory (MMPI)",
+                "Thematic Apperception Test (TAT)",
+                "Rotter Incomplete Sentence Blank (RISB)",
+                "Myers-Briggs Type Indicator (MBTI)"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'Minnesota Multiphasic Personality Inventory (MMPI)'.",
+              "latency_ms": 392
+            },
+            {
+              "id": "pa-016",
+              "prompt": "A(n) ________ is a set of group expectations for appropriate thoughts and behaviors of its members.",
+              "choices": [
+                "social role",
+                "social norm",
+                "script",
+                "attribution"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'social norm'.",
+              "latency_ms": 392
+            },
+            {
+              "id": "pa-017",
+              "prompt": "When it comes to buying clothes, teenagers often follow social norms; this is likely motivated by ________.",
+              "choices": [
+                "following parents\u2019 rules",
+                "saving money",
+                "fitting in",
+                "looking good"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'fitting in'.",
+              "latency_ms": 392
+            },
+            {
+              "id": "pa-018",
+              "prompt": "Attitudes describe our ________ of people, objects, and ideas.",
+              "choices": [
+                "treatment",
+                "evaluations",
+                "cognitions",
+                "knowledge"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'evaluations'.",
+              "latency_ms": 392
+            }
+          ]
+        },
+        {
+          "level_index": 4,
+          "level_name": "Level 4 \u00b7 Professional Practice",
+          "chapter_range": "Job Satisfaction and Organizational Behavior (Part 1) \u2192 Job Satisfaction and Organizational Behavior (Part 10)",
+          "card_count": 10,
+          "study_samples": [
+            {
+              "title": "Job Satisfaction and Organizational Behavior (Part 1)",
+              "excerpt": "Factors Involved in Job Satisfaction and Dissatisfaction Factor Description Growth and Personal growth, training, education Promotion Career advancement opportunity Coworkers Professional relations or adequacy Supervision and Support, recognition, fairness Workload Time pressure, tedium Extra work requirements, insecurity of Work demands "
+            },
+            {
+              "title": "Job Satisfaction and Organizational Behavior (Part 2)",
+              "excerpt": "Why should we care about job satisfaction? Or more specifically, why should an employer care about job satisfaction? Measures of job satisfaction are somewhat correlated with job performance; in particular, they appear to relate to organizational citizenship or discretionary behaviors on the part of an employee that further the goals of t"
+            },
+            {
+              "title": "Job Satisfaction and Organizational Behavior (Part 3)",
+              "excerpt": "Note: Job Satisfaction in Federal Government Agencies A 2013 study of job satisfaction in the U.S. federal government found indexes of job satisfaction plummeting compared to the private sector. The largest factor in the decline was satisfaction with pay, followed by training and development opportunities. The Partnership for Public Servi"
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 868,
+          "questions": [
+            {
+              "id": "pa-019",
+              "prompt": "In order for the central route to persuasion to be effective, the audience must be ________ and ________.",
+              "choices": [
+                "analytical; motivated",
+                "attentive; happy",
+                "intelligent; unemotional",
+                "gullible; distracted"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'analytical; motivated'.",
+              "latency_ms": 144
+            },
+            {
+              "id": "pa-020",
+              "prompt": "Examples of cues used in peripheral route persuasion include all of the following except ________.",
+              "choices": [
+                "celebrity endorsement",
+                "positive emotions",
+                "attractive models",
+                "factual information"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'factual information'.",
+              "latency_ms": 144
+            },
+            {
+              "id": "pa-021",
+              "prompt": "In the Asch experiment, participants conformed due to ________ social influence.",
+              "choices": [
+                "informational",
+                "normative",
+                "inspirational",
+                "persuasive"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'normative'.",
+              "latency_ms": 144
+            },
+            {
+              "id": "pa-022",
+              "prompt": "If group members modify their opinions to align with a perceived group consensus, then ________ has occurred.",
+              "choices": [
+                "group cohesion",
+                "social polarization",
+                "groupthink",
+                "social loafing"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'groupthink'.",
+              "latency_ms": 144
+            },
+            {
+              "id": "pa-023",
+              "prompt": "Prejudice is to ________ as discrimination is to ________.",
+              "choices": [
+                "feelings; behavior",
+                "thoughts; feelings",
+                "feelings; thoughts",
+                "behavior; feelings"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'feelings; behavior'.",
+              "latency_ms": 144
+            },
+            {
+              "id": "pa-024",
+              "prompt": "Which of the following is not a type of prejudice?",
+              "choices": [
+                "homophobia",
+                "racism",
+                "sexism",
+                "individualism"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'individualism'.",
+              "latency_ms": 144
+            }
+          ]
+        },
+        {
+          "level_index": 5,
+          "level_name": "Level 5 \u00b7 Capstone Mastery",
+          "chapter_range": "Job Satisfaction and Organizational Behavior (Part 11) \u2192 Sources",
+          "card_count": 11,
+          "study_samples": [
+            {
+              "title": "Job Satisfaction and Organizational Behavior (Part 11)",
+              "excerpt": "In the Theory Y approach, on the other hand, managers assume that most people seek inner satisfaction and fulfillment from their work. Employees function better under leadership that allows them to participate in, and provide input about, setting their personal and work goals. In Theory Y workplaces, employees participate in decisions abo"
+            },
+            {
+              "title": "Regulation of Stress (Part 1)",
+              "excerpt": "Regulation of Stress Define coping and differentiate between problem-focused and emotion-focused coping Describe the importance of perceived control in our reactions to stress Explain how social support is vital in health and longevity As we learned in the previous section, stress\u2014especially if it is chronic\u2014 takes a toll on our bodies an"
+            },
+            {
+              "title": "Regulation of Stress (Part 2)",
+              "excerpt": "Emotion-focused coping, in contrast, consists of efforts to change or reduce the negative emotions associated with stress. These efforts may include avoiding, minimizing, or distancing oneself from the problem, or positive comparisons with others (\u201cI\u2019m not as bad off as she is\u201d), or seeking something positive in a negative event (\u201cNow tha"
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 1848,
+          "questions": [
+            {
+              "id": "pa-025",
+              "prompt": "________ occurs when the out-group is blamed for the in-group\u2019s frustration.",
+              "choices": [
+                "stereotyping",
+                "in-group bias",
+                "scapegoating",
+                "ageism"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'scapegoating'.",
+              "latency_ms": 308
+            },
+            {
+              "id": "pa-026",
+              "prompt": "Altruism is a form of prosocial behavior that is motivated by ________.",
+              "choices": [
+                "feeling good about oneself",
+                "selfless helping of others",
+                "earning a reward",
+                "showing bravery to bystanders"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'selfless helping of others'.",
+              "latency_ms": 308
+            },
+            {
+              "id": "pa-027",
+              "prompt": "During an encounter judged as stressful, cortisol is released by the ________.",
+              "choices": [
+                "sympathetic nervous system",
+                "hypothalamus",
+                "pituitary gland",
+                "adrenal glands"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'adrenal glands'.",
+              "latency_ms": 308
+            },
+            {
+              "id": "pa-028",
+              "prompt": "Emotion-focused coping would likely be a better method than problem-focused coping for dealing with which of the following stressors?",
+              "choices": [
+                "terminal cancer",
+                "poor grades in school",
+                "unemployment",
+                "divorce"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'terminal cancer'.",
+              "latency_ms": 308
+            },
+            {
+              "id": "pa-029",
+              "prompt": "Studies of British civil servants have found that those in the lowest status jobs are much more likely to develop heart disease than those who have high status jobs. These findings attest to the importance of ________ in dealing with stress.",
+              "choices": [
+                "biofeedback",
+                "social support",
+                "perceived control",
+                "emotion-focused coping"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'perceived control'.",
+              "latency_ms": 308
+            },
+            {
+              "id": "pa-030",
+              "prompt": "What trait do both men and women tend to look for in a romantic partner?",
+              "choices": [
+                "sense of humor",
+                "social skills",
+                "leadership potential",
+                "physical attractiveness"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'physical attractiveness'.",
+              "latency_ms": 308
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing Strategy & Consumer Systems",
+      "tagline": "Learn how products get noticed, bought, and loved by customers.",
+      "source_curriculum": "OpenStax Principles of Marketing (CC BY 4.0)",
+      "source_raw": "OpenStax Principles of Marketing (https://openstax.org/books/principles-marketing) \u2014 CC BY-NC-SA 4.0",
+      "model": "gemini-3.5-flash-lite",
+      "recorded_at_utc": "2026-12-27T16:39:15Z",
+      "actual_run_duration_ms": 11268,
+      "total_study_chapters": 23,
+      "total_questions": 23,
+      "total_correct": 20,
+      "final_score_pct": 87,
+      "passed": true,
+      "module_results": [
+        {
+          "level_index": 1,
+          "level_name": "Level 1 \u00b7 Core Foundations",
+          "chapter_range": "1.1 Marketing and the Marketing Process (Part 1) \u2192 1.1 Marketing and the Marketing Process (Part 5)",
+          "card_count": 5,
+          "study_samples": [
+            {
+              "title": "1.1 Marketing and the Marketing Process (Part 1)",
+              "excerpt": "Learning Objectives By the end of this section, you will be able to: Define and describe marketing. Describe the benefits of marketing to the organization, its interested parties, and society. Explain the marketing process. Marketing Defined When you ask a group of people, \"What's marketing?\" most people will answer \"advertising\" or \"sell"
+            },
+            {
+              "title": "1.1 Marketing and the Marketing Process (Part 2)",
+              "excerpt": "Identifying customer needs. This is typically where marketing research comes in. Market research helps a company develop a detailed picture of its customers, including a clear understanding of their wants and needs. Anticipating customer needs. After analyzing the data collected, marketers can predict how products might be changed, adapte"
+            },
+            {
+              "title": "1.1 Marketing and the Marketing Process (Part 3)",
+              "excerpt": "External interested parties include those outside the company, such as customers, creditors, suppliers, distributors, and even society at large. External groups don't have a direct say in the company's decision-making process. However they are vital to the success of the company because companies can only succeed with the support of other"
+            }
+          ],
+          "correct": 5,
+          "total": 5,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 2687,
+          "questions": [
+            {
+              "id": "mkt-1-1-q1",
+              "prompt": "Coca-Cola\u2019s mission is to refresh the world, and to that end, it has ensured that you can buy a Coke product at numerous locations\u2014vending machines, convenience stores, restaurant fountains, stadiums, etc. What type of utility has marketing created through this process?",
+              "choices": [
+                "Form utility",
+                "Time utility",
+                "Place utility",
+                "Possession utility"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Place utility'.",
+              "latency_ms": 537
+            },
+            {
+              "id": "mkt-1-1-q2",
+              "prompt": "Which of the following is not an external interested party?",
+              "choices": [
+                "Employees",
+                "Customers",
+                "Suppliers",
+                "Society"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'Employees'.",
+              "latency_ms": 537
+            },
+            {
+              "id": "mkt-1-1-q3",
+              "prompt": "The total potential profits a company earns from its current and potential customers is known as ________.",
+              "choices": [
+                "customer equity",
+                "the value proposition",
+                "customer value",
+                "the marketing process"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'customer equity'.",
+              "latency_ms": 537
+            },
+            {
+              "id": "mkt-1-2-q1",
+              "prompt": "Which of the following is NOT one of the 4Ps of marketing?",
+              "choices": [
+                "Product",
+                "Price",
+                "Place",
+                "Positioning"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'Positioning'.",
+              "latency_ms": 537
+            },
+            {
+              "id": "mkt-1-2-q2",
+              "prompt": "Which of the 4Ps focuses on determining how much consumers would be willing to pay for a product or service?",
+              "choices": [
+                "Product",
+                "Price",
+                "Place",
+                "Promotion"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'Price'.",
+              "latency_ms": 537
+            }
+          ]
+        },
+        {
+          "level_index": 2,
+          "level_name": "Level 2 \u00b7 Applied Systems",
+          "chapter_range": "1.1 Marketing and the Marketing Process (Part 6) \u2192 3.1 Understanding Consumer Markets and Buying Behavior (Part 2)",
+          "card_count": 6,
+          "study_samples": [
+            {
+              "title": "1.1 Marketing and the Marketing Process (Part 6)",
+              "excerpt": "Step 3: Deliver High Customer Value Customers have myriad buying options and alternatives today. Given that, how can a company attract and\u2014even more importantly\u2014retain its customers? The answer is relatively simple: you give them value for their money. By definition, customer value is the ratio between the perceived benefits and costs inc"
+            },
+            {
+              "title": "1.2 The Marketing Mix and the 4Ps of Marketing (Part 1)",
+              "excerpt": "Learning Outcomes By the end of this section, you will be able to: Define and describe the marketing mix. List and explain the 4Ps of marketing. Marketing Mix Defined The marketing mix is commonly referred to as the tactics a company can use to promote its products or services in the market in order to influence consumers to buy. The mark"
+            },
+            {
+              "title": "1.2 The Marketing Mix and the 4Ps of Marketing (Part 2)",
+              "excerpt": "Price Price is the amount consumers pay for a product or service. There's a delicate balance here. On one hand, marketers must link the price to the product's real or perceived benefits while at the same time taking into consideration factors like production costs, seasonal and distributor discounts, and pricing product lines and differen"
+            }
+          ],
+          "correct": 6,
+          "total": 6,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 802,
+          "questions": [
+            {
+              "id": "mkt-1-2-q3",
+              "prompt": "Which of the 4Ps of marketing focuses on how and where to deliver the product to the consumer most likely to buy it?",
+              "choices": [
+                "Product",
+                "Price",
+                "Place",
+                "Promotion"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Place'.",
+              "latency_ms": 133
+            },
+            {
+              "id": "mkt-1-2-q4",
+              "prompt": "DiJuan, a marketer for a soft drink company, ensures that his company\u2019s products are available in numerous locations\u2014vending machines, convenience stores, restaurants, and supermarkets. Which element of the 4Ps is DiJuan addressing?",
+              "choices": [
+                "Product",
+                "Price",
+                "Promotion",
+                "Place"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'Place'.",
+              "latency_ms": 133
+            },
+            {
+              "id": "mkt-1-2-q5",
+              "prompt": "You\u2019re a marketer trying to determine which trade shows you might want to include in your marketing mix. Which element of the marketing mix would address this concern?",
+              "choices": [
+                "Product",
+                "Price",
+                "Place",
+                "Promotion"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'Promotion'.",
+              "latency_ms": 133
+            },
+            {
+              "id": "mkt-3-1-q1",
+              "prompt": "You\u2019re considering buying a widescreen TV. You\u2019ve researched different features, looked up and reviewed models on the Internet, and even asked a few friends for their recommendations. What type of buying behavior are you exhibiting?",
+              "choices": [
+                "Dissonance-reducing buying behavior",
+                "Variety-seeking buying behavior",
+                "Complex buying behavior",
+                "Habitual buying behavior"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Complex buying behavior'.",
+              "latency_ms": 133
+            },
+            {
+              "id": "mkt-3-1-q2",
+              "prompt": "In the buyer\u2019s black box, external stimuli that are planned and created by the producer and/or seller are known as ________ stimuli.",
+              "choices": [
+                "economic",
+                "marketing",
+                "technological",
+                "social"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'marketing'.",
+              "latency_ms": 133
+            },
+            {
+              "id": "mkt-3-1-q3",
+              "prompt": "Samantha sees a TV commercial announcing that a mattress she\u2019s been considering is on sale through the holiday weekend and makes plans to visit the store the next day in order to take advantage of the sale. In terms of the buyer\u2019s black box, how would this TV commercial be characterized?",
+              "choices": [
+                "Product choice",
+                "Brand choice",
+                "Social stimuli",
+                "Purchase timing"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'Purchase timing'.",
+              "latency_ms": 133
+            }
+          ]
+        },
+        {
+          "level_index": 3,
+          "level_name": "Level 3 \u00b7 Analytical Synthesis",
+          "chapter_range": "3.1 Understanding Consumer Markets and Buying Behavior (Part 3) \u2192 3.2 Factors That Influence Consumer Buying Behavior (Part 5)",
+          "card_count": 6,
+          "study_samples": [
+            {
+              "title": "3.1 Understanding Consumer Markets and Buying Behavior (Part 3)",
+              "excerpt": "Variety-seeking buying behavior has the lowest customer involvement because brand switching is your norm. You may not be unhappy with your last purchase of tortilla chips, but you simply want to try something new. It's a matter of brand switching for the sake of variety rather than because of dissatisfaction with your previous purchase."
+            },
+            {
+              "title": "3.2 Factors That Influence Consumer Buying Behavior (Part 1)",
+              "excerpt": "Learning Outcomes By the end of this section, you will be able to: List and describe the cultural factors that influence consumer buying behavior. Explain the social factors that impact consumer buying behavior. Discuss the personal factors that influence consumer buying behavior. Describe the psychological factors that influence consumer"
+            },
+            {
+              "title": "3.2 Factors That Influence Consumer Buying Behavior (Part 2)",
+              "excerpt": "Your social class is also an important influence on your buying behavior. Sociologists base definitions of social class on several different factors, including income, occupation, and education. Income is largely defined by disposable income (the money you have left to spend or save after taxes are deducted), but its influence goes beyond"
+            }
+          ],
+          "correct": 4,
+          "total": 6,
+          "score_pct": 67,
+          "passed": false,
+          "level_api_ms": 2022,
+          "questions": [
+            {
+              "id": "mkt-3-1-q4",
+              "prompt": "You\u2019re at the grocery store buying potato chips for a barbeque you\u2019re having this weekend. You normally buy Lay\u2019s potato chips, but you notice that Ruffles are on sale, so you pick up a few bags of Ruffles. What buying behavior have you displayed?",
+              "choices": [
+                "Dissonance-reducing buying behavior",
+                "Habitual buying behavior",
+                "Variety-seeking buying behavior",
+                "Complex buying behavior"
+              ],
+              "expected": 1,
+              "selected": 2,
+              "correct": false,
+              "explain": "The correct choice includes: 'Habitual buying behavior'.",
+              "latency_ms": 337
+            },
+            {
+              "id": "mkt-3-1-q5",
+              "prompt": "The decisions and actions people undertake to buy products or services for personal use are known as ________.",
+              "choices": [
+                "the consumer market",
+                "the buyer\u2019s black box",
+                "consumer buying behavior",
+                "complex buying behavior"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'consumer buying behavior'.",
+              "latency_ms": 337
+            },
+            {
+              "id": "mkt-3-2-q1",
+              "prompt": "You\u2019re at the shopping mall looking for a new pair of shoes when you smell the wonderful aroma of freshly baked pretzels. Before you know it, you\u2019ve bought a giant pretzel with cheese sauce. What type of factors influenced your purchase?",
+              "choices": [
+                "Psychological factors",
+                "Social factors",
+                "Situational factors",
+                "Personal factors"
+              ],
+              "expected": 2,
+              "selected": 0,
+              "correct": false,
+              "explain": "The correct choice includes: 'Situational factors'.",
+              "latency_ms": 337
+            },
+            {
+              "id": "mkt-3-2-q2",
+              "prompt": "Traditionally, in China, the bride\u2019s wedding gown is red because the color is associated with good luck, happiness, and prosperity. Which influence on consumer buying behavior does this illustrate?",
+              "choices": [
+                "Culture",
+                "Social class",
+                "Lifestyle",
+                "Personality"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'Culture'.",
+              "latency_ms": 337
+            },
+            {
+              "id": "mkt-3-2-q3",
+              "prompt": "Jazmine purchases a wireless alarm system for her apartment. According to Maslow\u2019s hierarchy of needs, which level of needs does this purchase reflect?",
+              "choices": [
+                "Physiological",
+                "Safety/security",
+                "Self-esteem",
+                "Social"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'Safety/security'.",
+              "latency_ms": 337
+            },
+            {
+              "id": "mkt-3-2-q4",
+              "prompt": "The tendency of people to interpret information in a way that supports what they already believe is known as ________.",
+              "choices": [
+                "cognitive dissonance",
+                "selective attention",
+                "selective retention",
+                "selective distortion"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'selective distortion'.",
+              "latency_ms": 337
+            }
+          ]
+        },
+        {
+          "level_index": 4,
+          "level_name": "Level 4 \u00b7 Professional Practice",
+          "chapter_range": "5.1 Market Segmentation and Consumer Markets (Part 1) \u2192 Chapter 1 Summary: Marketing and Customer Value (Part 2)",
+          "card_count": 6,
+          "study_samples": [
+            {
+              "title": "5.1 Market Segmentation and Consumer Markets (Part 1)",
+              "excerpt": "Learning Outcomes By the end of this section, you will be able to: Define market segmentation. Describe the benefits of market segmentation. Discuss methods of segmenting consumer markets. Market Segmentation Defined \"You can't be all things to all people.\" That sums up the essence and purpose of market segmentation\u2014the process of dividin"
+            },
+            {
+              "title": "5.1 Market Segmentation and Consumer Markets (Part 2)",
+              "excerpt": "Geographic Segmentation: The \"Where\" Geographic segmentation means dividing the market based on where your customers or potential customers live. There are several geographic parameters a marketer can use, including location, cultural preferences, climate, language, and population type and density. Segmenting the market on the basis of lo"
+            },
+            {
+              "title": "5.1 Market Segmentation and Consumer Markets (Part 3)",
+              "excerpt": "With gender segmentation, the market is divided into men and women. Income segmentation involves segmenting the market on the basis of monthly or yearly income. Age is another common factor used to segment consumers. Education is another means through which marketers can segment a market. Race, ethnicity, and religion can be used to segme"
+            }
+          ],
+          "correct": 5,
+          "total": 6,
+          "score_pct": 83,
+          "passed": true,
+          "level_api_ms": 953,
+          "questions": [
+            {
+              "id": "mkt-3-2-q5",
+              "prompt": "Attitudes are a composite of a consumer\u2019s beliefs, feelings about, and ________ toward a product or service.",
+              "choices": [
+                "predispositions",
+                "behavioral intentions",
+                "preconceived notions",
+                "attributions"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'behavioral intentions'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "mkt-5-1-q1",
+              "prompt": "In China, Starbucks offers tea-based drinks featuring regional ingredients. On what basis has Starbucks segmented its market?",
+              "choices": [
+                "Demographic",
+                "Behavioral",
+                "Geographic",
+                "Psychographic"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Geographic'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "mkt-5-1-q2",
+              "prompt": "A travel agency offers adventure trips like hut-to-hut camping in the mountains as well as quieter vacations in all-inclusive resorts. On what basis has the travel agency segmented its market?",
+              "choices": [
+                "Psychographic",
+                "Demographic",
+                "Behavioral",
+                "Geographic"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'Psychographic'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "mkt-5-1-q3",
+              "prompt": "Road Scholar is an American not-for-profit organization that provides educational travel programs geared primarily to older adults. On what basis has Road Scholar segmented the market?",
+              "choices": [
+                "Geographic",
+                "Psychographic",
+                "Demographic",
+                "Behavioral"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Demographic'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "mkt-5-1-q4",
+              "prompt": "Garnier offers a wide range of shampoos, including hydrating shampoo, smoothing shampoo, color-safe shampoo, volumizing shampoo, and more. On what basis has Garnier segmented the market?",
+              "choices": [
+                "Geographic",
+                "Psychographic",
+                "Behavioral",
+                "Demographic"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Behavioral'.",
+              "latency_ms": 158
+            },
+            {
+              "id": "mkt-5-1-q5",
+              "prompt": "Peloton\u2019s main products are Internet-connected stationary bikes and treadmills that enable subscribers to remotely participate in live classes via streaming media. This enables subscribers to have a \u201cspin class\u201d experience without going to the gym. On what basis has Peloton segmented the market?",
+              "choices": [
+                "Demographic",
+                "Behavioral",
+                "Geographic",
+                "Psychographic"
+              ],
+              "expected": 3,
+              "selected": 1,
+              "correct": false,
+              "explain": "The correct choice includes: 'Psychographic'.",
+              "latency_ms": 158
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revenue-cycle",
+      "name": "Healthcare Revenue Cycle & Compliance",
+      "tagline": "Learn how medical billing works and how fraud and waste get stopped.",
+      "source_curriculum": "CMS Medicare Learning Network (Public Domain)",
+      "source_raw": "CMS Medicare Learning Network \u2014 Combating Medicare Parts C and D Fraud, Waste, and Abuse; Medicare Parts C and D General Compliance Training; CMS Division of Payment Operations webinar transcripts; CMS Medicare Getting Started Workbook (https://www.cms.gov) \u2014 Public domain (U.S. federal government work)",
+      "model": "gemini-3.5-flash-lite",
+      "recorded_at_utc": "2026-12-27T16:39:15Z",
+      "actual_run_duration_ms": 23126,
+      "total_study_chapters": 49,
+      "total_questions": 18,
+      "total_correct": 17,
+      "final_score_pct": 94,
+      "passed": true,
+      "module_results": [
+        {
+          "level_index": 1,
+          "level_name": "Level 1 \u00b7 Core Foundations",
+          "chapter_range": "Introduction (Part 1) \u2192 Introduction (Part 12)",
+          "card_count": 12,
+          "study_samples": [
+            {
+              "title": "Introduction (Part 1)",
+              "excerpt": "============================================================ FWA Training Material ============================================================ Combating Medicare Parts C and D Fraud, Waste, and Abuse Web-Based Training Course December 2015 Combating Medicare Parts C and D Fraud, Waste, and Abuse Medicare Learning Network\u00ae TABLE OF CONTEN"
+            },
+            {
+              "title": "Introduction (Part 2)",
+              "excerpt": "INTRODUCTION INTRODUCTION PAGE 1 The Combating Medicare Parts C and D Fraud, Waste, and Abuse Web-Based Training course is brought to you by the Medicare Learning Network\u00ae, a registered trademark of the U.S. Department of Health & Human Services (HHS) 3 INTRODUCTION Combating Medicare Parts C and D Fraud, Waste, and Abuse Medicare Learnin"
+            },
+            {
+              "title": "Introduction (Part 3)",
+              "excerpt": "INTRODUCTION PAGE 2 This Web-Based Training (WBT) course was current at the time it was published or uploaded onto the web. Medicare policy changes frequently so links to the source documents have been provided within the WBT for your reference. This WBT course was prepared as a service to the public and is not intended to grant rights or"
+            }
+          ],
+          "correct": 4,
+          "total": 4,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 1763,
+          "questions": [
+            {
+              "id": "rev-fwa-kc-001",
+              "prompt": "Which of the following requires intent to obtain payment and the knowledge that the actions are wrong? Select the correct answer.",
+              "choices": [
+                "Fraud",
+                "Abuse",
+                "Waste"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'Fraud'.",
+              "latency_ms": 440
+            },
+            {
+              "id": "rev-fwa-kc-002",
+              "prompt": "Which of the following is NOT potentially a penalty for violation of a law or regulation prohibiting Fraud, Waste, and Abuse (FWA)? Select the correct answer.",
+              "choices": [
+                "Civil Monetary Penalties",
+                "Deportation",
+                "Exclusion from participation in all Federal health care programs"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'Deportation'.",
+              "latency_ms": 440
+            },
+            {
+              "id": "rev-fwa-kc-003",
+              "prompt": "A person comes to your pharmacy to drop off a prescription for a beneficiary who is a \"regular\" customer. The prescription is for a controlled substance with a quantity of 160. This beneficiary normally receives a quantity of 60, not 160. You review the prescription and have concerns about possible forgery. What is your next step? Select the correct answer.",
+              "choices": [
+                "Fill the prescription for 160",
+                "Fill the prescription for 60",
+                "Call the prescriber to verify the quantity",
+                "Call the Sponsor's compliance department",
+                "Call law enforcement"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Call the prescriber to verify the quantity'.",
+              "latency_ms": 440
+            },
+            {
+              "id": "rev-fwa-kc-004",
+              "prompt": "Your job is to submit a risk diagnosis to the Centers for Medicare & Medicaid Services (CMS) for the purpose of payment. As part of this job you verify, through a certain process, that the data is accurate. Your immediate supervisor tells you to ignore the Sponsor's process and to adjust/add risk diagnosis codes for certain individuals. What should you do? Select the correct answer.",
+              "choices": [
+                "Do what your immediate supervisor asked you to do and adjust/add risk diagnosis codes",
+                "Report the incident to the compliance department (via compliance hotline or other mechanism)",
+                "Discuss your concerns with your immediate supervisor",
+                "Call law enforcement"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'Report the incident to the compliance department'.",
+              "latency_ms": 440
+            }
+          ]
+        },
+        {
+          "level_index": 2,
+          "level_name": "Level 2 \u00b7 Applied Systems",
+          "chapter_range": "Introduction (Part 13) \u2192 Introduction (Part 24)",
+          "card_count": 12,
+          "study_samples": [
+            {
+              "title": "Introduction (Part 13)",
+              "excerpt": "LESSON 1 PAGE 4 Examples of FWA Examples of actions that may constitute Medicare fraud include: \u2022 Knowingly billing for services not furnished or supplies not provided, including billing Medicare for appointments that the patient failed to keep; \u2022 Billing for non-existent prescriptions; and \u2022 Knowingly altering claim forms, medical record"
+            },
+            {
+              "title": "Introduction (Part 14)",
+              "excerpt": "16 LESSON 1: What Is FWA? Combating Medicare Parts C and D Fraud, Waste, and Abuse Medicare Learning Network\u00ae LESSON 1 PAGE 6 Understanding FWA To detect FWA, you need to know the law. The following screens provide high-level information about the following laws: \u2022 Civil False Claims Act, Health Care Fraud Statute, and Criminal Fraud; \u2022 A"
+            },
+            {
+              "title": "Introduction (Part 15)",
+              "excerpt": "LESSON 1 PAGE 7 Civil False Claims Act (FCA) The civil provisions of the FCA make a person liable to pay damages to the Government if he or she Damages and Penalties knowingly: Any person who knowingly \u2022 Conspires to violate the FCA; submits false claims to the Government is liable for three \u2022 Carries out other acts to obtain property fro"
+            }
+          ],
+          "correct": 4,
+          "total": 5,
+          "score_pct": 80,
+          "passed": true,
+          "level_api_ms": 4328,
+          "questions": [
+            {
+              "id": "rev-fwa-kc-005",
+              "prompt": "You are in charge of payment of claims submitted by providers. You notice a certain diagnostic provider (\"Doe Diagnostics\") requested a substantial payment for a large number of members. Many of these claims are for a certain procedure. You review the same type of procedure for other diagnostic providers and realize that Doe Diagnostics' claims far exceed any other provider that you reviewed. What should you do? Select the correct answer.",
+              "choices": [
+                "Call Doe Diagnostics and request additional information for the claims",
+                "Consult with your immediate supervisor for next steps or contact the compliance department (via compliance hotline, Special Investigations Unit (SIU), or other mechanism)",
+                "Reject the claims",
+                "Pay the claims"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'Consult with your immediate supervisor'.",
+              "latency_ms": 865
+            },
+            {
+              "id": "rev-fwa-kc-006",
+              "prompt": "You are performing a regular inventory of the controlled substances in the pharmacy. You discover a minor inventory discrepancy. What should you do? Select the correct answer.",
+              "choices": [
+                "Call local law enforcement",
+                "Perform another review",
+                "Contact your compliance department (via compliance hotline or other mechanism)",
+                "Discuss your concerns with your supervisor",
+                "Follow your pharmacy's procedures"
+              ],
+              "expected": 4,
+              "selected": 2,
+              "correct": false,
+              "explain": "The correct choice includes: 'Follow your pharmacy's procedures'.",
+              "latency_ms": 865
+            },
+            {
+              "id": "rev-comp-kc-001",
+              "prompt": "You discover an unattended email address or fax machine in your office that receives beneficiary appeals requests. You suspect that no one is processing the appeals. What should you do? Select the correct answer.",
+              "choices": [
+                "Contact law enforcement",
+                "Nothing",
+                "Contact your compliance department (via compliance hotline or other mechanism)",
+                "Wait to confirm someone is processing the appeals before taking further action",
+                "Contact your supervisor"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'Contact your compliance department'.",
+              "latency_ms": 865
+            },
+            {
+              "id": "rev-comp-kc-002",
+              "prompt": "A sales agent, employed by the Sponsor's First-Tier or Downstream entity, submitted an application for processing and requested two things: 1) to back-date the enrollment date by one month, and 2) to waive all monthly premiums for the beneficiary. What should you do? Select the correct answer.",
+              "choices": [
+                "Refuse to change the date or waive the premiums, but decide not to mention the request to a supervisor or the compliance department",
+                "Make the requested changes because the sales agent determines the beneficiary's start date and monthly premiums",
+                "Tell the sales agent you will take care of it, but then process the application properly (without the requested revisions) - you will not file a report because you don't want the sales agent to retaliate against you",
+                "Process the application properly (without the requested revisions) - inform your supervisor and the compliance officer about the sales agent's request",
+                "Contact law enforcement and the Centers for Medicare & Medicaid Services (CMS) to report the sales agent's behavior"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'Process the application properly'.",
+              "latency_ms": 865
+            },
+            {
+              "id": "rev-comp-kc-003",
+              "prompt": "You work for a Sponsor. Last month, while reviewing a monthly report from the Centers for Medicare & Medicaid Services (CMS), you identified multiple enrollees for which the Sponsor is being paid, who are not enrolled in the plan. You spoke to your supervisor who said not to worry about it. This month, you have identified the same enrollees on the report again. What should you do? Select the correct answer.",
+              "choices": [
+                "Decide not to worry about it as your supervisor instructed - you notified him last month and now it's his responsibility",
+                "Although you have seen notices about the Sponsor's non-retaliation policy, you are still nervous about reporting - to be safe, you submit a report through your compliance department's anonymous tip line so you cannot be identified",
+                "Wait until the next month to see if the same enrollees appear on the report again, figuring it may take a few months for CMS to reconcile its records - if they are, then you will say something to your supervisor again",
+                "Contact law enforcement and CMS to report the discrepancy",
+                "Ask your supervisor about the discrepancy again"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'anonymous tip line'.",
+              "latency_ms": 865
+            }
+          ]
+        },
+        {
+          "level_index": 3,
+          "level_name": "Level 3 \u00b7 Analytical Synthesis",
+          "chapter_range": "Introduction (Part 25) \u2192 Introduction (Part 36)",
+          "card_count": 12,
+          "study_samples": [
+            {
+              "title": "Introduction (Part 25)",
+              "excerpt": "Learn more about Medicare Part C Medicare Part C, or Medicare Advantage (MA), is a health plan choice available to Medicare beneficiaries. MA is a program run by Medicare-approved private insurance companies. These companies arrange for, or directly provide, health care services to the beneficiaries who elect to enroll in an MA plan. MA p"
+            },
+            {
+              "title": "Introduction (Part 26)",
+              "excerpt": "INTRODUCTION PAGE 6 Course Content Course Cues This WBT course consists of general compliance program training, a post-assessment, and a course evaluation. This course uses cues at various times to provide additional information. The Anyone who provides health or administrative services to Medicare enrollees must cues are hyperlinks, butt"
+            },
+            {
+              "title": "Introduction (Part 27)",
+              "excerpt": "9 INTRODUCTION Medicare Parts C and D General Compliance Training Medicare Learning Network\u00ae INTRODUCTION PAGE 7 Course Objectives When you complete this course, you should be able to correctly: \u2022 Recognize how a compliance program operates; and \u2022 Recognize how compliance program violations should be reported. Click on the \u201cMAIN MENU\u201d but"
+            }
+          ],
+          "correct": 4,
+          "total": 4,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 4306,
+          "questions": [
+            {
+              "id": "rev-fwa-tf-001",
+              "prompt": "True or False: Once started, corrective actions must be continuously monitored to ensure they are effective",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'True'.",
+              "latency_ms": 1076
+            },
+            {
+              "id": "rev-fwa-tf-002",
+              "prompt": "True or False: Civil Monetary Penalties may range from $5,500 to $11,000 for each false claim",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'True'.",
+              "latency_ms": 1076
+            },
+            {
+              "id": "rev-fwa-tf-003",
+              "prompt": "True or False: Fraud is knowingly and willfully executing, or attempting to execute, a scheme or artifice to defraud any health care benefit program",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'True'.",
+              "latency_ms": 1076
+            },
+            {
+              "id": "rev-fwa-tf-004",
+              "prompt": "True or False: Waste is generally considered to be caused by criminally negligent actions",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'False'.",
+              "latency_ms": 1076
+            }
+          ]
+        },
+        {
+          "level_index": 4,
+          "level_name": "Level 4 \u00b7 Professional Practice",
+          "chapter_range": "Introduction (Part 37) \u2192 Introduction (Part 49)",
+          "card_count": 13,
+          "study_samples": [
+            {
+              "title": "Introduction (Part 37)",
+              "excerpt": "When the plan submits the Part C premium, they would include the \u2010\u2010 all the premiums for any optional benefit the member has requested in addition to the basic Part C premium if there is one for the particular PDP that the member is enrolled in. There are some edits that MARx can do, they do know something and I'll get into that later, we"
+            },
+            {
+              "title": "Introduction (Part 38)",
+              "excerpt": "So beneficiaries should see that their checks should be going up because their Part B premium is being reduced or wiped out by this plan benefit. I do want to talk a little bit about the direct billing, Medicare beneficiaries who pay their Medicare premiums direct to Medicare, this also works for them. It may take a little bit longer beca"
+            },
+            {
+              "title": "Introduction (Part 39)",
+              "excerpt": "So on the next slide, I'm going to talk a little about timing issues we have with Social Security and RRB. There are differences of timing between CMS and SSA and also RRB. Even though your premiums may be low for one month if the information isn't accepted in process for two or three months there can be a hit to a member's check. We also"
+            }
+          ],
+          "correct": 5,
+          "total": 5,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 1748,
+          "questions": [
+            {
+              "id": "rev-fwa-tf-005",
+              "prompt": "True or False: Combating Fraud, Waste, and Abuse (FWA) is everyone's responsibility",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'True'.",
+              "latency_ms": 349
+            },
+            {
+              "id": "rev-fwa-tf-006",
+              "prompt": "True or False: The Anti-Kickback Statute is one of the laws pertaining to Fraud, Waste, and Abuse",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'True'.",
+              "latency_ms": 349
+            },
+            {
+              "id": "rev-fwa-tf-007",
+              "prompt": "True or False: Exclusion from participation in all Federal health care programs is a potential penalty for violation of a law prohibiting Fraud, Waste, and Abuse",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'True'.",
+              "latency_ms": 349
+            },
+            {
+              "id": "rev-comp-tf-001",
+              "prompt": "True or False: Compliance is everyone's responsibility",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'True'.",
+              "latency_ms": 349
+            },
+            {
+              "id": "rev-comp-tf-002",
+              "prompt": "True or False: An effective compliance program must, at a minimum, include the seven core compliance program requirements",
+              "choices": [
+                "True",
+                "False"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'True'.",
+              "latency_ms": 349
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "financial-modeling",
+      "name": "Financial Investment & Corporate Valuation",
+      "tagline": "Learn how money grows over time and how stocks and bonds work.",
+      "source_curriculum": "OpenStax Principles of Finance (CC BY 4.0)",
+      "source_raw": "OpenStax Principles of Finance (https://openstax.org/books/principles-finance) \u2014 CC BY-NC-SA 4.0",
+      "model": "gemini-3.5-flash-lite",
+      "recorded_at_utc": "2026-12-27T16:39:15Z",
+      "actual_run_duration_ms": 12504,
+      "total_study_chapters": 26,
+      "total_questions": 10,
+      "total_correct": 10,
+      "final_score_pct": 100,
+      "passed": true,
+      "module_results": [
+        {
+          "level_index": 1,
+          "level_name": "Level 1 \u00b7 Core Foundations",
+          "chapter_range": "7.2 Time Value of Money (TVM) Basics (Part 1) \u2192 7.2 Time Value of Money (TVM) Basics (Part 8)",
+          "card_count": 8,
+          "study_samples": [
+            {
+              "title": "7.2 Time Value of Money (TVM) Basics (Part 1)",
+              "excerpt": "7.2 Time Value of Money (TVM) Basics - Principles of Finance | OpenStax Principles of Finance 7.2 Time Value of Money (TVM) Basics Principles of Finance 7.2 Time Value of Money (TVM) Basics 7.2 Time Value of Money (TVM) Basics Learning Outcomes By the end of this section, you will be able to: Define future value and provide examples. Expl"
+            },
+            {
+              "title": "7.2 Time Value of Money (TVM) Basics (Part 2)",
+              "excerpt": "Interest Earned = $ 1,000 \u00d7 0.04 = $ 40.00 Interest Earned = $ 1,000 \u00d7 0.04 = $ 40.00 7.1 By taking the interest earned amount of $40 and adding it to the original principal of $1,000, you will arrive at a total value of $1,040 in the bank account at the end of the year. So, the $1,040 one year from today is equal to $1,000 today when wor"
+            },
+            {
+              "title": "7.2 Time Value of Money (TVM) Basics (Part 3)",
+              "excerpt": "What would the future dollar value in their account be after a two-year period? Returning to our earlier example, assume that during the second year, your friend leaves the principal ($1,000) and the earned interest ($40) in the account, thereby reinvesting the entire account balance for another year. The quoted interest rate of 4% reflec"
+            }
+          ],
+          "correct": 3,
+          "total": 3,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 746,
+          "questions": [
+            {
+              "id": "sec-investor-quiz-001",
+              "prompt": "If you buy a company's stock,",
+              "choices": [
+                "you own a part of the company",
+                "you have lent money to the company",
+                "you are liable for the company's debts",
+                "the company will return your original investment to you with interest",
+                "don't know"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'you own a part of the company'.",
+              "latency_ms": 248
+            },
+            {
+              "id": "sec-investor-quiz-002",
+              "prompt": "If you buy a company's bond,",
+              "choices": [
+                "you own a part of the company",
+                "you have lent money to the company",
+                "you are liable for the company's debts",
+                "you can help manage the company",
+                "don't know"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'you have lent money to the company'.",
+              "latency_ms": 248
+            },
+            {
+              "id": "sec-investor-quiz-003",
+              "prompt": "Over the past 70 years, the type of investment that has earned the most money, or the highest rate of return, for investors has been",
+              "choices": [
+                "stocks",
+                "corporate bonds",
+                "savings accounts",
+                "don't know"
+              ],
+              "expected": 0,
+              "selected": 0,
+              "correct": true,
+              "explain": "The correct choice includes: 'stocks'.",
+              "latency_ms": 248
+            }
+          ]
+        },
+        {
+          "level_index": 2,
+          "level_name": "Level 2 \u00b7 Applied Systems",
+          "chapter_range": "7.2 Time Value of Money (TVM) Basics (Part 9) \u2192 7.4 Applications of TVM in Finance (Part 8)",
+          "card_count": 9,
+          "study_samples": [
+            {
+              "title": "7.2 Time Value of Money (TVM) Basics (Part 9)",
+              "excerpt": "Using the FV = PV \u00d7 1 + r n FV = PV \u00d7 1 + r n formula, we can complete the following calculations for him: 5%: FV = $ 100 \u00d7 ( 1 + 0.05 ) 5 = $ 127.63 6%: FV = $ 100 \u00d7 ( 1 + 0.06 ) 5 = $ 133.82 7%: FV = $ 100 \u00d7 ( 1 + 0.07 ) 5 = $ 140.26 10%: FV = $ 100 \u00d7 ( 1 + 0.10 ) 5 = $ 161.05 12%: FV = $ 100 \u00d7 ( 1 + 0.12 ) 5 = $ 176.23 5%: FV = $ 100 \u00d7"
+            },
+            {
+              "title": "7.4 Applications of TVM in Finance (Part 1)",
+              "excerpt": "7.4 Applications of TVM in Finance - Principles of Finance | OpenStax Principles of Finance 7.4 Applications of TVM in Finance Principles of Finance 7.4 Applications of TVM in Finance 7.4 Applications of TVM in Finance Learning Outcomes By the end of this section, you will be able to: Explain how the time value of money can impact your pe"
+            },
+            {
+              "title": "7.4 Applications of TVM in Finance (Part 2)",
+              "excerpt": "The PVIF is simply the reciprocal of the FVIF, which makes sense because these factors are doing exactly opposite things. Therefore, the amount you need to deposit today to earn $20,000 in one year ( n = 1 ) ( n = 1 ) at 5% interest is $ 20,000 \u00d7 1 ( 1.05 ) 1 = $ 20,000 \u00d7 0.95238 = $ 19,047.62 $ 20,000 \u00d7 1 ( 1.05 ) 1 = $ 20,000 \u00d7 0.95238 "
+            }
+          ],
+          "correct": 3,
+          "total": 3,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 3383,
+          "questions": [
+            {
+              "id": "sec-investor-quiz-004",
+              "prompt": "If you buy the stock of a new company,",
+              "choices": [
+                "you cannot lose money",
+                "you can lose all the money you used to buy the stock",
+                "you can lose only a portion of the money you used to buy the stock",
+                "don't know"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'you can lose all the money you used to buy the stock'.",
+              "latency_ms": 1127
+            },
+            {
+              "id": "sec-investor-quiz-005",
+              "prompt": "Monique owns a wide variety of stocks, bonds, and mutual funds to lessen her risk of losing money. This is called",
+              "choices": [
+                "saving",
+                "compounding",
+                "diversifying",
+                "don't know"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'diversifying'.",
+              "latency_ms": 1127
+            },
+            {
+              "id": "sec-investor-quiz-006",
+              "prompt": "Carlos has saved some cash and faces these choices. What would be the best thing for him to do?",
+              "choices": [
+                "put it in his savings account",
+                "invest in a mutual fund",
+                "buy a U.S. Savings bond",
+                "pay off the balance on his credit card that charges 18% interest",
+                "don't know"
+              ],
+              "expected": 3,
+              "selected": 3,
+              "correct": true,
+              "explain": "The correct choice includes: 'pay off the balance on his credit card that charges 18% interest'.",
+              "latency_ms": 1127
+            }
+          ]
+        },
+        {
+          "level_index": 3,
+          "level_name": "Level 3 \u00b7 Analytical Synthesis",
+          "chapter_range": "7.4 Applications of TVM in Finance (Part 9) \u2192 7.4 Applications of TVM in Finance (Part 17)",
+          "card_count": 9,
+          "study_samples": [
+            {
+              "title": "7.4 Applications of TVM in Finance (Part 9)",
+              "excerpt": "It is therefore extremely important that we understand how TVM and government fiscal policy can affect our savings, investments, purchasing behavior, and our overall personal financial health. Compounding Interest As we discussed earlier, compound interest can be defined as interest that is being earned on interest. In cases of compoundin"
+            },
+            {
+              "title": "7.4 Applications of TVM in Finance (Part 10)",
+              "excerpt": "In some cases, interest can be compounded quarterly, monthly, daily, or even continuously. The general rule to apply is that the more frequent the compounding period, the greater the future value of a savings amount, a bond, or any other financial instrument. This is, of course, assuming that all other variables are constant. The math for"
+            },
+            {
+              "title": "7.4 Applications of TVM in Finance (Part 11)",
+              "excerpt": "The total differences in future values among annual, monthly, and quarterly compounding in these examples are insignificant, amounting to less than $1.70 in total. However, when working with larger amounts, higher interest rates, more frequent compounding periods, and longer terms, compounding periods and frequency become far more importa"
+            }
+          ],
+          "correct": 4,
+          "total": 4,
+          "score_pct": 100,
+          "passed": true,
+          "level_api_ms": 4766,
+          "questions": [
+            {
+              "id": "sec-investor-quiz-007",
+              "prompt": "Maria wants to have $100,000 in 20 years. The sooner she starts to save, the less she'll need to save because",
+              "choices": [
+                "the stock market will go up",
+                "interest rates will go up",
+                "interest on her savings will start compounding",
+                "don't know"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'interest on her savings will start compounding'.",
+              "latency_ms": 1191
+            },
+            {
+              "id": "sec-investor-quiz-008",
+              "prompt": "Jennifer wants to take some of her savings and invest in a mutual fund because mutual funds are",
+              "choices": [
+                "guaranteed to earn more than savings accounts",
+                "risk free",
+                "managed by experts at picking investments",
+                "don't know"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'managed by experts at picking investments'.",
+              "latency_ms": 1191
+            },
+            {
+              "id": "sec-investor-quiz-009",
+              "prompt": "Bob is 22 years old and wants to start saving now for his retirement in 43 years. Of these choices, where should Bob put most of his money now for this long-term goal?",
+              "choices": [
+                "a savings account at the bank",
+                "a checking account at the bank",
+                "a mutual fund that invests in stocks",
+                "the stock of one company",
+                "don't know"
+              ],
+              "expected": 2,
+              "selected": 2,
+              "correct": true,
+              "explain": "The correct choice includes: 'a mutual fund that invests in stocks'.",
+              "latency_ms": 1191
+            },
+            {
+              "id": "sec-investor-quiz-010",
+              "prompt": "Federal and state laws protect investors by requiring companies to",
+              "choices": [
+                "show profits before they can sell stock",
+                "give investors important information",
+                "pay dividends",
+                "repay investors who have lost money",
+                "don't know"
+              ],
+              "expected": 1,
+              "selected": 1,
+              "correct": true,
+              "explain": "The correct choice includes: 'give investors important information'.",
+              "latency_ms": 1191
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
