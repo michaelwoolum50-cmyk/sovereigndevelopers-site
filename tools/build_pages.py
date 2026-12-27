@@ -238,7 +238,7 @@ def build_app_page(app, all_apps):
 
 def main():
   apps = json.loads(DATA.read_text(encoding="utf-8"))
-  urls = [f"{SITE}/", f"{SITE}/apps/"]
+  urls = [f"{SITE}/", f"{SITE}/apps/", f"{SITE}/aci-demo/", f"{SITE}/ainews/", f"{SITE}/ainews/privacy/"]
   live_apps = []
   for app in apps:
     s, page, live = build_app_page(app, apps)

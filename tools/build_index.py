@@ -1477,6 +1477,7 @@ HTML_TEMPLATE = r'''<!doctype html>
             <a href="#coming-soon" class="btn btn-glass">Sweat: Sector Zero</a>
             <a href="https://play.google.com/store/apps/details?id=com.base6a110c4a0e2c0b52f6e01e32.app" target="_blank" rel="noopener" class="btn btn-outline-cyan">iBot Social</a>
             <a href="/aci-demo/" class="btn btn-glass-gold">ACI Benchmark</a>
+            <a href="/ainews/" class="btn btn-glass">AI News Masthead</a>
             <a href="https://whop.com/sovereigndevelopers" target="_blank" rel="noopener" class="btn btn-whop">Whop Store</a>
             <a href="https://pump.fun/coin/5nCAk8Hv2Kburi58gemitNykTEVDE2Qj6nTz2mk6pump" target="_blank" rel="noopener" class="btn btn-hope">Buy $HOPE</a>
           </div>

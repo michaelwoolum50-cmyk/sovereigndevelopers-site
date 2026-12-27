@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sovereigndevelopers.org/</loc></url>
   <url><loc>https://sovereigndevelopers.org/apps/</loc></url>
+  <url><loc>https://sovereigndevelopers.org/aci-demo/</loc></url>
+  <url><loc>https://sovereigndevelopers.org/ainews/</loc></url>
+  <url><loc>https://sovereigndevelopers.org/ainews/privacy/</loc></url>
   <url><loc>https://sovereigndevelopers.org/apps/apology-autopsy/</loc></url>
   <url><loc>https://sovereigndevelopers.org/apps/midnight-confession/</loc></url>
   <url><loc>https://sovereigndevelopers.org/apps/third-wheel/</loc></url>

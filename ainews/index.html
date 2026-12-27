@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="canonical" href="https://sovereigndevelopers.org/ainews/" />
+  <title>AI News: Verified Daily — Sovereign Developers</title>
+  <meta name="description" content="AI News is a reader, not a newsroom. Every story is checked against at least two independent sources and links straight to the original publishers." />
+  <meta name="theme-color" content="#03050a" />
+  <style>
+    :root { --paper:#FAF8F4; --surface:#FFFFFF; --ink:#14161A; --muted:#374151; --emerald:#0B5D56; --crimson:#8C1515; --rule:#E4DFD5; }
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:Inter,system-ui,-apple-system,sans-serif; line-height:1.6; overflow-x:clip; }
+    main { max-width:760px; margin:0 auto; padding:36px 20px 64px; }
+    h1 { font-family:Georgia,serif; font-size:clamp(1.75rem, 4.5vw, 2.2rem); margin:0 0 8px; letter-spacing:-0.02em; }
+    .rule { border:0; border-top:2px solid var(--ink); margin:16px 0 24px; }
+    .card { background:var(--surface); border:1px solid var(--rule); border-radius:12px; padding:20px 22px; margin:18px 0; }
+    .card.primary { border:1.5px solid var(--ink); }
+    .kicker { font-size:0.78rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--crimson); margin:0 0 8px; }
+    .kicker.emerald { color:var(--emerald); }
+    main a { color:var(--emerald); font-weight:600; overflow-wrap:anywhere; }
+    footer { margin-top:32px; font-size:0.88rem; color:var(--muted); border-top:1px solid var(--rule); padding-top:16px; }
+    code { overflow-wrap:anywhere; }
+    /* F-4 SHARED CSS */
+    .sd-header{position:sticky;top:0;z-index:120;background:rgba(3,5,10,0.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,0.09);font-family:Inter,system-ui,-apple-system,sans-serif}
+    .sd-header-inner{max-width:1380px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .sd-brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;padding:5px 10px 5px 5px;border-radius:11px;border:1px solid rgba(0,240,216,0.24);background:rgba(0,240,216,0.05);color:#fff;font-weight:800;letter-spacing:0.08em;font-size:0.88rem;flex-shrink:0}
+    .sd-brand-mark{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#091326,#0f253d);border:1px solid rgba(0,240,216,0.5);display:grid;place-items:center}
+    .sd-flagships{display:flex;align-items:center;gap:7px}
+    .sd-door{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 13px;border-radius:10px;font-size:0.78rem;font-weight:700;letter-spacing:0.04em;text-decoration:none;border:1px solid rgba(255,255,255,0.16);white-space:nowrap}
+    .sd-door-sweat{background:rgba(255,77,46,0.16);border-color:rgba(255,77,46,0.5);color:#ffc1b3}
+    .sd-door-ibot{background:rgba(0,240,216,0.14);border-color:rgba(0,240,216,0.48);color:#9bfef3}
+    .sd-door-yt{background:rgba(255,30,86,0.18);border-color:rgba(255,30,86,0.52);color:#ffb5c7}
+    .sd-door-aci{background:rgba(245,197,66,0.16);border-color:rgba(245,197,66,0.5);color:#fde68a}
+    .sd-actions{display:flex;align-items:center;gap:7px;flex-shrink:0}
+    .sd-btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 14px;border-radius:10px;font-size:0.78rem;font-weight:800;text-decoration:none;white-space:nowrap}
+    .sd-btn-whop{background:linear-gradient(135deg,#0ea5e9,#00f0d8);color:#030712}
+    .sd-btn-hope{background:linear-gradient(135deg,#f5c542,#ff9a2e);color:#090602}
+    @media(max-width:900px){.sd-header-inner{padding:8px 12px}.sd-flagships{order:3;width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.sd-door{padding:6px 4px;font-size:0.74rem;min-height:34px}}
+  </style>
+</head>
+<body>
+  <!-- F-4 SHARED FLAGSHIP HEADER -->
+  <header class="sd-header">
+    <div class="sd-header-inner">
+      <a href="/" class="sd-brand" aria-label="Sovereign Developers Home">
+        <span class="sd-brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z" stroke="#00f0d8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span>SOVEREIGN</span>
+      </a>
+      <nav class="sd-flagships" aria-label="Flagship doors">
+        <a href="/#coming-soon" class="sd-door sd-door-sweat">SWEAT</a>
+        <a href="https://play.google.com/store/apps/details?id=com.base6a110c4a0e2c0b52f6e01e32.app" target="_blank" rel="noopener" class="sd-door sd-door-ibot">iBOT</a>
+        <a href="https://www.youtube.com/@sovereignibot" target="_blank" rel="noopener" class="sd-door sd-door-yt">YouTube</a>
+        <a href="/aci-demo/" class="sd-door sd-door-aci">ACI</a>
+      </nav>
+      <div class="sd-actions" role="group" aria-label="Whop and HOPE doors">
+        <a href="https://whop.com/sovereigndevelopers" target="_blank" rel="noopener" class="sd-btn sd-btn-whop">WHOP</a>
+        <a href="https://pump.fun/coin/5nCAk8Hv2Kburi58gemitNykTEVDE2Qj6nTz2mk6pump" target="_blank" rel="noopener" class="sd-btn sd-btn-hope">$HOPE</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1>AI News: Verified Daily</h1>
+    <p style="color:var(--muted);margin:0;">Daily Android Broadsheet · Published by Sovereign Developers (Google Play Developer: DiGiTalSoul)</p>
+    <hr class="rule" />
+
+    <section class="card primary" id="ai-news-disclaimer" aria-label="How AI News works">
+      <p class="kicker">How AI News Works</p>
+      <p>AI News is a reader, not a newsroom. Every story here was reported by the outlet named on it, and every story links straight to the original. Before a story runs, we check it against at least two independent sources reporting the same facts. If we can't prove it, we hold it — and the app tells you how many stories it held today. Summaries are written by us from the published facts; the reporting and the full articles belong to the publishers.</p>
+    </section>
+
+    <section class="card">
+      <p class="kicker emerald">The 5-Gate Screener &amp; Publisher Rights Standard</p>
+      <ul>
+        <li><strong>Two independent sources minimum:</strong> No single-source exemptions; syndicated wire copy and sister brands under one owner count once.</li>
+        <li><strong>Direct links to publishers:</strong> Every confirming source is named and links straight to the original <code>https://</code> article or official record.</li>
+        <li><strong>Facts only:</strong> Opinion, commentary, rumor, social/video channels, and paid PR wires count as zero sources.</li>
+        <li><strong>Numbers must agree:</strong> Conflicting figures hold a story rather than averaging it.</li>
+        <li><strong>Visible daily held count:</strong> Every edition footer publishes how many unproven stories were held out that day.</li>
+        <li><strong>Source rights check:</strong> Any source whose terms or <code>robots.txt</code> disallow aggregation or automated access is removed from our registry and logged.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <p class="kicker">Publisher Masthead, Corrections &amp; Contact</p>
+      <p><strong>Publisher:</strong> Sovereign Developers (Google Play Developer: DiGiTalSoul)<br />
+      <strong>Package ID:</strong> <code>com.sovereigndevelopers.ainews</code><br />
+      <strong>Editorial &amp; Corrections Contact:</strong> <a href="mailto:support@sovereigndevelopers.org">support@sovereigndevelopers.org</a><br />
+      <strong>Privacy Policy:</strong> <a href="/ainews/privacy/">https://sovereigndevelopers.org/ainews/privacy</a></p>
+      <p style="color:var(--muted);font-size:0.92rem;">Readers can report any factual discrepancy, number mismatch, broken link, or harmful content directly inside the app using the Report button on every story.</p>
+    </section>
+
+    <footer>
+      Event discovery attribution: <a href="https://www.gdeltproject.org/">GDELT 2.0 Project</a> · <a href="/">Sovereign Developers Home</a>
+    </footer>
+  </main>
+</body>
+</html>
