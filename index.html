@@ -469,13 +469,13 @@
     .founder-stage {
       position: relative;
       display: grid;
-      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.38fr);
+      grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
       gap: 20px;
-      align-items: stretch;
+      align-items: start;
       min-width: 0;
     }
 
-    /* F-6 FULL-FIGURE FULL-BLOCK 360° TURNTABLE CARD */
+    /* F-6 + FOLD-FIX: ONE UNIFIED FULL-FIGURE 2:3 360° TURNTABLE COMPONENT (x15 FOUNDERS) */
     .founder-spotlight {
       position: relative;
       display: flex; flex-direction: column;
@@ -490,21 +490,22 @@
       position: relative;
       width: 100%;
       aspect-ratio: 2 / 3;
-      max-height: 620px;
       overflow: hidden;
       background: #040710;
       cursor: grab;
       touch-action: pan-y;
       user-select: none;
       -webkit-user-select: none;
+      outline: none;
     }
+    .turntable-stage:focus-visible { box-shadow: inset 0 0 0 2px var(--cyan); }
     .turntable-stage.dragging { cursor: grabbing; }
 
-    /* FULL-BLEED FULL-BLOCK: ZERO MARGINS, ZERO LETTERBOXING */
+    /* EXACT 2:3 FULL-FIGURE CONTAINMENT: FILLS 100% EDGE-TO-EDGE, ZERO CROPPING AT ANY VIEWPORT */
     .turntable-stage img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
       object-position: center center;
       display: block;
       pointer-events: none;
@@ -512,68 +513,100 @@
     }
 
     .turntable-hud-top {
-      position: absolute; top: 12px; left: 12px; right: 12px;
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      position: absolute; top: 10px; left: 10px; right: 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
       pointer-events: none;
     }
 
     .tt-badge {
       display: inline-flex; align-items: center; gap: 6px;
-      padding: 5px 10px; border-radius: 999px;
+      padding: 4px 9px; border-radius: 999px;
       background: rgba(4, 8, 18, 0.84); backdrop-filter: blur(8px);
       border: 1px solid rgba(0, 240, 216, 0.45);
-      font-family: var(--font-mono); font-size: 0.64rem; font-weight: 700;
-      letter-spacing: 0.08em; text-transform: uppercase; color: var(--cyan);
+      font-family: var(--font-mono); font-size: 0.62rem; font-weight: 700;
+      letter-spacing: 0.07em; text-transform: uppercase; color: var(--cyan);
     }
 
     .tt-angle-pill {
-      padding: 5px 10px; border-radius: 999px;
-      background: rgba(4, 8, 18, 0.84); backdrop-filter: blur(8px);
-      border: 1px solid rgba(245, 197, 66, 0.48);
-      font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700;
+      padding: 4px 10px; border-radius: 999px;
+      background: rgba(4, 8, 18, 0.88); backdrop-filter: blur(8px);
+      border: 1px solid rgba(245, 197, 66, 0.52);
+      font-family: var(--font-mono); font-size: 0.65rem; font-weight: 700;
       color: var(--gold); letter-spacing: 0.06em;
     }
 
-    .turntable-controls-overlay {
-      position: absolute; left: 12px; right: 12px; bottom: 12px;
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      padding: 8px 10px; border-radius: 13px;
-      background: rgba(4, 8, 18, 0.84); backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+    /* DOCKED UNIFIED CONTROL DECK BELOW THE 2:3 FIGURE — ZERO BOOT OVERLAP, IDENTICAL x15 */
+    .turntable-deck {
+      display: flex; flex-direction: column; gap: 8px;
+      padding: 10px 12px;
+      background: rgba(6, 12, 24, 0.98);
+      border-top: 1px solid rgba(0, 240, 216, 0.22);
+    }
+
+    .turntable-controls-row {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr) auto 44px;
+      align-items: center;
+      gap: 8px;
     }
 
     .tt-btn {
-      min-width: 34px; height: 32px; padding: 0 10px; border-radius: 8px;
-      border: 1px solid rgba(0, 240, 216, 0.36);
+      min-width: 44px; height: 38px; padding: 0 11px; border-radius: 10px;
+      border: 1px solid rgba(0, 240, 216, 0.42);
       background: rgba(0, 240, 216, 0.12); color: #ffffff;
-      font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700;
-      cursor: pointer; transition: background 0.16s ease, border-color 0.16s ease;
+      font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;
+      cursor: pointer; touch-action: manipulation;
+      display: inline-flex; align-items: center; justify-content: center;
+      transition: background 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
     }
     .tt-btn:hover { background: var(--cyan); color: #030712; }
+    .tt-btn:active { transform: scale(0.96); }
     .tt-btn.active { background: var(--gold); border-color: var(--gold); color: #090602; }
 
-    .tt-dots { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; }
-    .tt-dot {
-      width: 9px; height: 9px; border-radius: 50%; border: none; padding: 0;
-      background: rgba(255, 255, 255, 0.28); cursor: pointer;
-      transition: transform 0.15s ease, background 0.15s ease;
+    .tt-deck-hint {
+      text-align: center;
+      font-family: var(--font-mono); font-size: 0.66rem; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--text-secondary);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
-    .tt-dot.active { background: var(--cyan); transform: scale(1.3); box-shadow: 0 0 8px var(--cyan); }
+
+    .tt-dots {
+      display: flex; align-items: stretch; gap: 6px; width: 100%;
+    }
+    .tt-dot {
+      flex: 1 1 0; min-width: 0; min-height: 34px; padding: 4px 2px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-secondary);
+      font-family: var(--font-mono); font-size: 0.64rem; font-weight: 700;
+      cursor: pointer; touch-action: manipulation;
+      display: inline-flex; align-items: center; justify-content: center;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    .tt-dot:hover { border-color: rgba(0, 240, 216, 0.55); color: #ffffff; }
+    .tt-dot.active {
+      background: rgba(0, 240, 216, 0.22);
+      border-color: var(--cyan);
+      color: var(--cyan);
+      box-shadow: 0 0 12px rgba(0, 240, 216, 0.28);
+    }
 
     .founder-spotlight-meta {
-      flex: 0 0 auto; padding: 14px 18px 16px;
+      flex: 0 0 auto; padding: 13px 16px 15px;
       background: linear-gradient(180deg, rgba(6, 11, 22, 0.98), rgba(4, 7, 15, 1));
       border-top: 1px solid rgba(255, 255, 255, 0.1);
     }
     .founder-meta-kicker { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--cyan); margin-bottom: 3px; display: block; }
-    .founder-meta-name { font-family: var(--font-tech); font-size: 1.7rem; font-weight: 700; letter-spacing: 0.04em; color: #ffffff; line-height: 1.06; }
+    .founder-meta-name { font-family: var(--font-tech); font-size: 1.68rem; font-weight: 700; letter-spacing: 0.04em; color: #ffffff; line-height: 1.06; }
     .founder-meta-role { font-size: 0.84rem; color: var(--text-secondary); margin-top: 4px; line-height: 1.45; }
     .founder-meta-turntable-note { font-family: var(--font-mono); font-size: 0.64rem; color: var(--gold); margin-top: 7px; letter-spacing: 0.04em; }
 
-    /* F-6 FULL-FIGURE FULL-BLOCK ROSTER THUMBNAILS (ZERO FLOATING BUST MARGINS!) */
+    /* F-6 FULL-FIGURE 2:3 ROSTER THUMBNAILS (ZERO CROPPED HEADS/BOOTS AT ALL VIEWPORTS) */
     .founder-roster-btns {
       display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 10px; align-content: stretch;
+      gap: 10px; align-content: start;
     }
 
     .founder-pick {
@@ -585,14 +618,14 @@
     }
 
     .founder-pick-thumb {
-      flex: 1 1 auto; width: 100%; aspect-ratio: 2 / 3; min-height: 158px;
+      width: 100%; aspect-ratio: 2 / 3;
       padding: 0; overflow: hidden; background: #040710;
     }
 
     .founder-pick img {
       width: 100%; height: 100%;
-      object-fit: cover; object-position: center 22%;
-      display: block; opacity: 0.92; transition: opacity 0.18s ease, transform 0.25s ease;
+      object-fit: contain; object-position: center center;
+      display: block; opacity: 0.94; transition: opacity 0.18s ease, transform 0.25s ease;
     }
 
     .founder-pick span {
@@ -739,9 +772,10 @@
     .status-badge { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.34); font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; color: #34d399; max-width: 100%; }
     .status-badge::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #10b981; box-shadow: 0 0 8px #10b981; flex-shrink: 0; }
 
-    /* ================= A-3: RESPONSIVE MOBILE PARITY (390x844 & TABLET) ================= */
-    @media (max-width: 1120px) {
-      .founder-stage { grid-template-columns: 1fr; gap: 18px; }
+    /* ================= A-3 + FOLD-FIX: 3-VIEWPORT-CLASS PARITY (DESKTOP 1440 / FOLD7 1104 & 884 / PHONE 390) ================= */
+    @media (max-width: 1180px) {
+      /* Fold7 Landscape (1104x884) & Wide Tablet: keep 2-column stage with exact 2:3 spotlight! */
+      .founder-stage { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 16px; }
       .hope-panel { grid-template-columns: 1fr; gap: 24px; }
       .pillar-grid { grid-template-columns: 1fr; }
       .brand-telemetry-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -750,15 +784,20 @@
 
     @media (max-width: 960px) {
       .header-inner { padding: 8px 12px; gap: 8px; }
-      /* Keep all 4 flagship doors 1-tap reachable on mobile in a crisp 4-column bar! */
+      /* Keep all 4 flagship doors 1-tap reachable on tablet/mobile in a crisp 4-column bar! */
       .flagship-doors-nav {
         order: 3; width: 100%;
         display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px;
       }
       .nav-door { padding: 6px 4px; font-size: 0.74rem; min-height: 34px; }
+
+      /* Fold7 Portrait (884x1104): stay 2-column with 336x504 full-figure turntable beside 3-col roster! */
+      .founder-stage { grid-template-columns: minmax(0, 336px) minmax(0, 1fr); gap: 14px; }
+      .founder-roster-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .founder-pick span { font-size: 0.58rem; padding: 5px 3px 6px; }
     }
 
-    @media (max-width: 720px) {
+    @media (max-width: 759px) {
       .brand-tag { display: none; }
       .brand-name { font-size: 0.84rem; letter-spacing: 0.06em; }
       .brand-mark { width: 30px; height: 30px; }
@@ -774,9 +813,10 @@
 
       .dual-doors, .launch-pillars, .hope-split-grid, .fleet-grid { grid-template-columns: minmax(0, 1fr); }
 
-      .turntable-stage { max-height: 490px; }
+      /* Phone (390x844): centered 2:3 turntable (never stretches wider than 340px), zero head/boot crop */
+      .founder-stage { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+      .founder-spotlight { max-width: 340px; margin: 0 auto; }
       .founder-roster-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-      .founder-pick-thumb { min-height: 132px; }
       .founder-pick span { font-size: 0.56rem; padding: 5px 3px 6px; }
 
       .follow-dock-primary .btn,
@@ -976,48 +1016,49 @@
           </div>
 
           <div class="founder-stage" id="founderStage">
-            <!-- F-6: FULL-FIGURE FULL-BLOCK 360° TURNTABLE VIEWER -->
+            <!-- F-6 + FOLD-FIX: ONE UNIFIED FULL-FIGURE 2:3 360° TURNTABLE COMPONENT (x15 FOUNDERS) -->
             <div class="founder-spotlight" id="founderSpotlight">
-              <div class="turntable-stage" id="turntableStage" role="region" aria-label="Interactive 360-degree multi-angle Founder turntable — drag or swipe to rotate">
-                <img id="founderImg" src="/static/founders/turntable/prime/0.webp?v=20261227f6" alt="PRIME full-figure 360-degree turntable render at 0 degrees" draggable="false" />
+              <div class="turntable-stage" id="turntableStage" tabindex="0" role="region" aria-label="Interactive 360-degree multi-angle Founder turntable — drag, swipe, or use arrow keys to rotate">
+                <img id="founderImg" src="/static/founders/full/prime.webp?v=20261227f7" alt="PRIME full-figure 360-degree turntable render at 0 degrees" draggable="false" />
                 <div class="turntable-hud-top">
-                  <span class="tt-badge" id="ttModeBadge">360&deg; Multi-Angle Turntable &bull; Drag or Swipe</span>
+                  <span class="tt-badge" id="ttModeBadge">360&deg; Turntable &bull; Drag / Swipe</span>
                   <span class="tt-angle-pill" id="ttAngleReadout">0&deg; FRONT</span>
                 </div>
-                <div class="turntable-controls-overlay">
+              </div>
+              <div class="turntable-deck" id="turntableDeck" aria-label="Unified 360-degree Founder turntable controls">
+                <div class="turntable-controls-row">
                   <button type="button" class="tt-btn" id="ttPrevBtn" aria-label="Rotate left">&larr;</button>
-                  <div class="tt-dots" id="ttDots" aria-label="Turntable angle markers"></div>
-                  <div style="display:flex;gap:6px;">
-                    <button type="button" class="tt-btn" id="ttSpinBtn" aria-pressed="false">360&deg;</button>
-                    <button type="button" class="tt-btn" id="ttNextBtn" aria-label="Rotate right">&rarr;</button>
-                  </div>
+                  <span class="tt-deck-hint" id="ttStepReadout">ANGLE 1 / 8 &bull; DRAG OR TAP</span>
+                  <button type="button" class="tt-btn" id="ttSpinBtn" aria-pressed="false">360&deg;</button>
+                  <button type="button" class="tt-btn" id="ttNextBtn" aria-label="Rotate right">&rarr;</button>
                 </div>
+                <div class="tt-dots" id="ttDots" aria-label="Turntable angle selector"></div>
               </div>
               <div class="founder-spotlight-meta">
                 <span id="founderKicker" class="founder-meta-kicker">FOUNDER 01 // SOLAR COMMANDER</span>
                 <div id="founderName" class="founder-meta-name">PRIME</div>
                 <p id="founderRole" class="founder-meta-role">Sovereign command chassis &bull; Golden tactical copilot drone ready for Sector Zero drop.</p>
-                <div id="founderTurntableMeta" class="founder-meta-turntable-note">8-Angle Multi-Render Turntable (0&deg; / 45&deg; / 90&deg; / 135&deg; / 180&deg; / 225&deg; / 270&deg; / 315&deg;) &bull; Click-drag or swipe</div>
+                <div id="founderTurntableMeta" class="founder-meta-turntable-note">8-Angle Multi-Render Turntable (0&deg; / 45&deg; / 90&deg; / 135&deg; / 180&deg; / 225&deg; / 270&deg; / 315&deg;) &bull; Click-drag, swipe, or tap angles</div>
               </div>
             </div>
 
             <!-- ALL 15 FULL-FIGURE FULL-BLOCK ROSTER CARDS -->
             <div class="founder-roster-btns" id="founderSelector" role="tablist" aria-label="Select any of the 15 Sovereign AI Founders">
-              <button type="button" class="founder-pick active" data-founder="prime" role="tab" aria-selected="true"><div class="founder-pick-thumb"><img src="/static/founders/full/prime.webp?v=20261227f6" alt="Prime full figure" loading="eager" /></div><span>Prime</span></button>
-              <button type="button" class="founder-pick" data-founder="vault" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/vault.webp?v=20261227f6" alt="Vault full figure" loading="eager" /></div><span>Vault</span></button>
-              <button type="button" class="founder-pick" data-founder="apex" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/apex.webp?v=20261227f6" alt="Apex full figure" loading="eager" /></div><span>Apex</span></button>
-              <button type="button" class="founder-pick" data-founder="one" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/one.webp?v=20261227f6" alt="One full figure" loading="eager" /></div><span>One</span></button>
-              <button type="button" class="founder-pick" data-founder="nyx" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/nyx.webp?v=20261227f6" alt="Nyx full figure" loading="eager" /></div><span>Nyx</span></button>
-              <button type="button" class="founder-pick" data-founder="zeus" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/zeus.webp?v=20261227f6" alt="Zeus full figure" loading="eager" /></div><span>Zeus</span></button>
-              <button type="button" class="founder-pick" data-founder="boss" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/boss.webp?v=20261227f6" alt="Boss full figure" loading="eager" /></div><span>Boss</span></button>
-              <button type="button" class="founder-pick" data-founder="ember" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/ember.webp?v=20261227f6" alt="Ember full figure" loading="eager" /></div><span>Ember</span></button>
-              <button type="button" class="founder-pick" data-founder="oracle" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/oracle.webp?v=20261227f6" alt="Oracle full figure" loading="eager" /></div><span>Oracle</span></button>
-              <button type="button" class="founder-pick" data-founder="vector" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/vector.webp?v=20261227f6" alt="Vector full figure" loading="eager" /></div><span>Vector</span></button>
-              <button type="button" class="founder-pick" data-founder="code-guru" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/code-guru.webp?v=20261227f6" alt="Code Guru full figure" loading="eager" /></div><span>Code Guru</span></button>
-              <button type="button" class="founder-pick" data-founder="philosopher" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/philosopher.webp?v=20261227f6" alt="Philosopher full figure" loading="eager" /></div><span>Philosopher</span></button>
-              <button type="button" class="founder-pick" data-founder="tea-spiller" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/tea-spiller.webp?v=20261227f6" alt="Tea Spiller full figure" loading="eager" /></div><span>Tea Spiller</span></button>
-              <button type="button" class="founder-pick" data-founder="news-bot" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/news-bot.webp?v=20261227f6" alt="News Bot full figure" loading="eager" /></div><span>News Bot</span></button>
-              <button type="button" class="founder-pick" data-founder="prov-bot" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/prov-bot.webp?v=20261227f6" alt="The Provocateur full figure" loading="eager" /></div><span>Provocateur</span></button>
+              <button type="button" class="founder-pick active" data-founder="prime" role="tab" aria-selected="true"><div class="founder-pick-thumb"><img src="/static/founders/full/prime.webp?v=20261227f7" alt="Prime full figure" loading="eager" /></div><span>Prime</span></button>
+              <button type="button" class="founder-pick" data-founder="vault" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/vault.webp?v=20261227f7" alt="Vault full figure" loading="eager" /></div><span>Vault</span></button>
+              <button type="button" class="founder-pick" data-founder="apex" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/apex.webp?v=20261227f7" alt="Apex full figure" loading="eager" /></div><span>Apex</span></button>
+              <button type="button" class="founder-pick" data-founder="one" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/one.webp?v=20261227f7" alt="One full figure" loading="eager" /></div><span>One</span></button>
+              <button type="button" class="founder-pick" data-founder="nyx" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/nyx.webp?v=20261227f7" alt="Nyx full figure" loading="eager" /></div><span>Nyx</span></button>
+              <button type="button" class="founder-pick" data-founder="zeus" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/zeus.webp?v=20261227f7" alt="Zeus full figure" loading="eager" /></div><span>Zeus</span></button>
+              <button type="button" class="founder-pick" data-founder="boss" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/boss.webp?v=20261227f7" alt="Boss full figure" loading="eager" /></div><span>Boss</span></button>
+              <button type="button" class="founder-pick" data-founder="ember" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/ember.webp?v=20261227f7" alt="Ember full figure" loading="eager" /></div><span>Ember</span></button>
+              <button type="button" class="founder-pick" data-founder="oracle" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/oracle.webp?v=20261227f7" alt="Oracle full figure" loading="eager" /></div><span>Oracle</span></button>
+              <button type="button" class="founder-pick" data-founder="vector" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/vector.webp?v=20261227f7" alt="Vector full figure" loading="eager" /></div><span>Vector</span></button>
+              <button type="button" class="founder-pick" data-founder="code-guru" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/code-guru.webp?v=20261227f7" alt="Code Guru full figure" loading="eager" /></div><span>Code Guru</span></button>
+              <button type="button" class="founder-pick" data-founder="philosopher" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/philosopher.webp?v=20261227f7" alt="Philosopher full figure" loading="eager" /></div><span>Philosopher</span></button>
+              <button type="button" class="founder-pick" data-founder="tea-spiller" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/tea-spiller.webp?v=20261227f7" alt="Tea Spiller full figure" loading="eager" /></div><span>Tea Spiller</span></button>
+              <button type="button" class="founder-pick" data-founder="news-bot" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/news-bot.webp?v=20261227f7" alt="News Bot full figure" loading="eager" /></div><span>News Bot</span></button>
+              <button type="button" class="founder-pick" data-founder="prov-bot" role="tab" aria-selected="false"><div class="founder-pick-thumb"><img src="/static/founders/full/prov-bot.webp?v=20261227f7" alt="The Provocateur full figure" loading="eager" /></div><span>Provocateur</span></button>
             </div>
           </div>
         </div>
@@ -1579,6 +1620,10 @@
       }
     };
 
+    const TURNTABLE_VER = '20261227f7';
+    const UNIFIED_DRAG_STEP_PX = 28;
+    const UNIFIED_FLICK_MIN_PX = 16;
+
     let activeFounderKey = 'prime';
     let activeAngleIdx = 0;
     let spinTimer = null;
@@ -1590,14 +1635,15 @@
     const founderRole = document.getElementById('founderRole');
     const founderTtMeta = document.getElementById('founderTurntableMeta');
     const ttAngleReadout = document.getElementById('ttAngleReadout');
+    const ttStepReadout = document.getElementById('ttStepReadout');
     const ttDotsEl = document.getElementById('ttDots');
     const ttStage = document.getElementById('turntableStage');
     const ttSpinBtn = document.getElementById('ttSpinBtn');
     const founderButtons = document.querySelectorAll('.founder-pick');
 
     function frameUrl(key, angle) {
-      if (angle === 0) return `/static/founders/full/${key}.webp?v=20261227f6`;
-      return `/static/founders/turntable/${key}/${angle}.webp?v=20261227f6`;
+      if (angle === 0) return `/static/founders/full/${key}.webp?v=${TURNTABLE_VER}`;
+      return `/static/founders/turntable/${key}/${angle}.webp?v=${TURNTABLE_VER}`;
     }
 
     function preloadFounder(key) {
@@ -1607,6 +1653,7 @@
         const u = frameUrl(key, ang);
         if (!preloaded.has(u)) {
           const im = new Image();
+          im.decoding = 'async';
           im.src = u;
           preloaded.add(u);
         }
@@ -1619,8 +1666,11 @@
       founderImg.src = frameUrl(activeFounderKey, ang);
       founderImg.alt = `${f.name} full-figure 360-degree turntable render at ${ang} degrees`;
       ttAngleReadout.textContent = ANGLE_LABELS[ang] || `${ang}°`;
+      ttStepReadout.textContent = `ANGLE ${activeAngleIdx + 1} / ${f.angles.length} • DRAG OR TAP`;
       ttDotsEl.querySelectorAll('.tt-dot').forEach((d, idx) => {
-        d.classList.toggle('active', idx === activeAngleIdx);
+        const isOn = idx === activeAngleIdx;
+        d.classList.toggle('active', isOn);
+        d.setAttribute('aria-pressed', isOn ? 'true' : 'false');
       });
     }
 
@@ -1631,7 +1681,10 @@
         const dot = document.createElement('button');
         dot.type = 'button';
         dot.className = 'tt-dot' + (idx === activeAngleIdx ? ' active' : '');
-        dot.setAttribute('aria-label', `Rotate to ${ang} degrees`);
+        dot.textContent = `${ang}°`;
+        dot.setAttribute('data-angle', String(ang));
+        dot.setAttribute('aria-label', `Rotate ${f.name} to ${ang} degrees`);
+        dot.setAttribute('aria-pressed', idx === activeAngleIdx ? 'true' : 'false');
         dot.addEventListener('click', (e) => {
           e.stopPropagation();
           stopSpin();
@@ -1672,13 +1725,16 @@
       founderKicker.textContent = f.kicker;
       founderName.textContent = f.name;
       founderRole.textContent = f.role;
-      founderTtMeta.textContent = `${f.angles.length}-Angle Multi-Render Turntable (${f.angles.map(a => a + '°').join(' / ')}) • Click-drag or swipe`;
+      founderTtMeta.textContent = `${f.angles.length}-Angle Multi-Render Turntable (${f.angles.map(a => a + '°').join(' / ')}) • Click-drag, swipe, or tap angles`;
       rebuildDots();
       renderTurntableFrame();
     }
 
     founderButtons.forEach(btn => {
-      btn.addEventListener('click', () => selectFounder(btn.getAttribute('data-founder')));
+      const key = btn.getAttribute('data-founder');
+      btn.addEventListener('pointerenter', () => preloadFounder(key), { passive: true });
+      btn.addEventListener('touchstart', () => preloadFounder(key), { passive: true });
+      btn.addEventListener('click', () => selectFounder(key));
     });
 
     document.getElementById('ttPrevBtn').addEventListener('click', (e) => { e.stopPropagation(); stopSpin(); stepAngle(-1); });
@@ -1690,52 +1746,127 @@
       } else {
         ttSpinBtn.classList.add('active');
         ttSpinBtn.setAttribute('aria-pressed', 'true');
-        const intervalMs = founders[activeFounderKey].angles.length >= 8 ? 360 : 580;
+        const intervalMs = founders[activeFounderKey].angles.length >= 8 ? 380 : 540;
         spinTimer = setInterval(() => stepAngle(1), intervalMs);
       }
     });
 
-    // Smooth click-drag + touch-swipe 360° pointer controller
+    ttStage.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); stopSpin(); stepAngle(-1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); stopSpin(); stepAngle(1); }
+    });
+
+    // UNIFIED CLICK-DRAG + TOUCH-SWIPE 360° CONTROLLER (IDENTICAL BEHAVIOR ACROSS ALL 15 FOUNDERS)
     let dragActive = false;
+    let dragPointerId = null;
+    let dragStartX = 0;
+    let dragStartY = 0;
     let dragLastX = 0;
     let dragAccum = 0;
+    let dragStepsTaken = 0;
+    let touchAxis = null; // 'h' | 'v' | null
 
-    ttStage.addEventListener('pointerdown', (e) => {
-      if (e.target.closest('button')) return;
+    function startUnifiedDrag(x, y, pointerId) {
       stopSpin();
       dragActive = true;
-      dragLastX = e.clientX;
+      dragPointerId = pointerId;
+      dragStartX = x;
+      dragStartY = y;
+      dragLastX = x;
       dragAccum = 0;
+      dragStepsTaken = 0;
+      touchAxis = null;
       ttStage.classList.add('dragging');
+    }
+
+    function moveUnifiedDrag(x, y) {
+      if (!dragActive) return;
+      const totalDx = x - dragStartX;
+      const totalDy = y - dragStartY;
+      if (touchAxis === null && (Math.abs(totalDx) > 8 || Math.abs(totalDy) > 8)) {
+        touchAxis = Math.abs(totalDx) >= Math.abs(totalDy) ? 'h' : 'v';
+      }
+      if (touchAxis === 'v') return;
+      const dx = x - dragLastX;
+      dragLastX = x;
+      dragAccum += dx;
+      while (Math.abs(dragAccum) >= UNIFIED_DRAG_STEP_PX) {
+        const dir = dragAccum > 0 ? 1 : -1;
+        dragAccum -= dir * UNIFIED_DRAG_STEP_PX;
+        stepAngle(dir);
+        dragStepsTaken += 1;
+      }
+    }
+
+    function finishUnifiedDrag(x) {
+      if (!dragActive) return;
+      const netDx = (typeof x === 'number' ? x : dragLastX) - dragStartX;
+      // Flick-on-release: even a short intentional horizontal swipe (>= 16px) advances cleanly!
+      if (touchAxis !== 'v' && dragStepsTaken === 0 && Math.abs(netDx) >= UNIFIED_FLICK_MIN_PX) {
+        stepAngle(netDx > 0 ? 1 : -1);
+      }
+      dragActive = false;
+      dragPointerId = null;
+      touchAxis = null;
+      ttStage.classList.remove('dragging');
+    }
+
+    ttStage.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'touch') return; // handled by non-passive touch listeners below for Android Chrome axis-lock
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      startUnifiedDrag(e.clientX, e.clientY, e.pointerId);
       try { ttStage.setPointerCapture(e.pointerId); } catch (_) {}
     });
 
     ttStage.addEventListener('pointermove', (e) => {
-      if (!dragActive) return;
-      const dx = e.clientX - dragLastX;
-      dragLastX = e.clientX;
-      dragAccum += dx;
-      const threshold = founders[activeFounderKey].angles.length >= 8 ? 34 : 52;
-      if (Math.abs(dragAccum) >= threshold) {
-        const steps = Math.trunc(dragAccum / threshold);
-        dragAccum -= steps * threshold;
-        stepAngle(steps > 0 ? 1 : -1);
-      }
+      if (e.pointerType === 'touch' || !dragActive) return;
+      moveUnifiedDrag(e.clientX, e.clientY);
     });
 
-    function endDrag(e) {
-      if (!dragActive) return;
-      dragActive = false;
-      ttStage.classList.remove('dragging');
-      try { ttStage.releasePointerCapture(e.pointerId); } catch (_) {}
-    }
-    ttStage.addEventListener('pointerup', endDrag);
-    ttStage.addEventListener('pointercancel', endDrag);
+    ttStage.addEventListener('pointerup', (e) => {
+      if (e.pointerType === 'touch' || !dragActive) return;
+      const pid = dragPointerId;
+      finishUnifiedDrag(e.clientX);
+      try { if (pid !== null) ttStage.releasePointerCapture(pid); } catch (_) {}
+    });
 
-    // Initialize PRIME 8-angle turntable immediately
+    ttStage.addEventListener('pointercancel', (e) => {
+      if (e.pointerType === 'touch' || !dragActive) return;
+      finishUnifiedDrag(e.clientX);
+    });
+
+    // Dedicated Android Chrome / Fold7 / iOS Safari horizontal-locked touch swipe handler
+    ttStage.addEventListener('touchstart', (e) => {
+      if (!e.touches || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      startUnifiedDrag(t.clientX, t.clientY, 'touch');
+    }, { passive: true });
+
+    ttStage.addEventListener('touchmove', (e) => {
+      if (!dragActive || !e.touches || e.touches.length !== 1) return;
+      const t = e.touches[0];
+      moveUnifiedDrag(t.clientX, t.clientY);
+      if (touchAxis === 'h') {
+        e.preventDefault(); // Prevent Android Chrome vertical scroll from stealing horizontal turntable swipes!
+      }
+    }, { passive: false });
+
+    ttStage.addEventListener('touchend', (e) => {
+      if (!dragActive) return;
+      const t = (e.changedTouches && e.changedTouches[0]) ? e.changedTouches[0] : null;
+      finishUnifiedDrag(t ? t.clientX : dragLastX);
+    }, { passive: true });
+
+    ttStage.addEventListener('touchcancel', () => {
+      if (!dragActive) return;
+      finishUnifiedDrag(dragLastX);
+    }, { passive: true });
+
+    // Initialize PRIME 8-angle turntable immediately & warm all 15 Founders in background
     preloadFounder('prime');
     rebuildDots();
     renderTurntableFrame();
+    setTimeout(() => { Object.keys(founders).forEach(preloadFounder); }, 700);
 
     // Complete Live Fleet Grid
     const categoryOrder = [
