@@ -853,6 +853,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     }
 
     @media (max-width: 960px) {
+      html { scroll-padding-top: 116px; }
       .header-inner { padding: 8px 12px; gap: 8px; }
       /* Keep all 4 flagship doors 1-tap reachable on tablet/mobile in a crisp 4-column bar! */
       .flagship-doors-nav {
@@ -1098,7 +1099,7 @@ HTML_TEMPLATE = r'''<!doctype html>
               <div class="turntable-deck" id="turntableDeck" aria-label="Unified 360-degree Founder turntable controls">
                 <div class="turntable-controls-row">
                   <button type="button" class="tt-btn" id="ttPrevBtn" aria-label="Rotate left">&larr;</button>
-                  <span class="tt-deck-hint" id="ttStepReadout">ANGLE 1 / 8 &bull; DRAG OR TAP</span>
+                  <span class="tt-deck-hint" id="ttStepReadout">1 / 8 &bull; SWIPE</span>
                   <button type="button" class="tt-btn" id="ttSpinBtn" aria-pressed="false">360&deg;</button>
                   <button type="button" class="tt-btn" id="ttNextBtn" aria-label="Rotate right">&rarr;</button>
                 </div>
@@ -1736,7 +1737,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       founderImg.src = frameUrl(activeFounderKey, ang);
       founderImg.alt = `${f.name} full-figure 360-degree turntable render at ${ang} degrees`;
       ttAngleReadout.textContent = ANGLE_LABELS[ang] || `${ang}°`;
-      ttStepReadout.textContent = `ANGLE ${activeAngleIdx + 1} / ${f.angles.length} • DRAG OR TAP`;
+      ttStepReadout.textContent = `${activeAngleIdx + 1} / ${f.angles.length} • SWIPE`;
       ttDotsEl.querySelectorAll('.tt-dot').forEach((d, idx) => {
         const isOn = idx === activeAngleIdx;
         d.classList.toggle('active', isOn);

@@ -1,13 +1,13 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-27T21:41:52Z",
+  "generated_at_utc": "2026-12-27T21:49:29Z",
   "date_label": "Dec 27, 2026",
   "generator": "tools/sync_play_counts.py",
   "source_key_email": "app-machine-uploader@digitalsoul-play-api.iam.gserviceaccount.com",
   "api_sync_live": true,
   "counts": {
     "live_in_production": {
-      "value": 78,
+      "value": 76,
       "basis": "Google Play Android Publisher v3 API production track active AND public Play Store HTTP 200 verified live",
       "as_of": "Dec 27, 2026",
       "source": "Play Developer API v3 + Play Store public listing verification"
@@ -19,7 +19,7 @@
       "source": "Play Developer API v3 + Play Store public listing verification"
     },
     "api_production_registered": {
-      "value": 163,
+      "value": 161,
       "basis": "Total packages accessible on Google Play Android Publisher v3 API production track (live + in review)",
       "as_of": "Dec 27, 2026",
       "source": "Play Developer API v3 edits/tracks"
@@ -39,16 +39,28 @@
   },
   "api_diagnostics": {
     "total_manifest_packages_queried": 165,
-    "api_200_accessible": 163,
-    "api_errors_count": 2,
-    "api_production_active": 163,
+    "api_200_accessible": 161,
+    "api_errors_count": 4,
+    "api_production_active": 161,
     "api_production_draft_only": 0,
     "api_production_halted_only": 0,
     "api_non_production_tracks_only": 0,
-    "store_http_200_live": 78,
+    "store_http_200_live": 76,
     "store_http_404_pending": 85,
     "store_http_other": {},
     "api_errors": [
+      {
+        "package": "com.sovereigndev.nightreel",
+        "api_ok": false,
+        "api_status": 503,
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"The service is currently unavailable.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
+      {
+        "package": "com.sovereigndevelopers.aiforge",
+        "api_ok": false,
+        "api_status": 503,
+        "error": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"The service is currently unavailable.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      },
       {
         "package": "com.sovereigndevelopers.subcheck",
         "api_ok": false,
@@ -99,9 +111,7 @@
     "com.sovereigndev.fidget",
     "com.sovereigndev.lastcall",
     "com.sovereigndev.medcabinet",
-    "com.sovereigndev.nightreel",
     "com.sovereigndevelopers.aci",
-    "com.sovereigndevelopers.aiforge",
     "com.sovereigndevelopers.apologyautopsy",
     "com.sovereigndevelopers.arrowout",
     "com.sovereigndevelopers.blockforge",
