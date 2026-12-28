@@ -134,6 +134,14 @@
     .btn-glass-gold:hover { background: rgba(245, 197, 66, 0.22); border-color: var(--gold); color: #fff; }
     .btn-outline-cyan { background: rgba(0, 240, 216, 0.075); border-color: rgba(0, 240, 216, 0.4); color: var(--cyan); }
     .btn-outline-cyan:hover { background: var(--cyan); color: #030712; }
+    .btn-ios-soon {
+      background: linear-gradient(135deg, rgba(226, 232, 240, 0.11), rgba(148, 163, 184, 0.06));
+      border: 1px dashed rgba(226, 232, 240, 0.36);
+      color: #e2e8f0;
+      cursor: default;
+    }
+    .btn-ios-soon:hover { transform: none; border-color: rgba(226, 232, 240, 0.5); }
+    .btn-ios-soon:active { transform: none; }
     .btn-sm { min-height: 38px; padding: 8px 13px; font-size: 0.78rem; border-radius: 10px; }
     .btn-lg { min-height: 50px; padding: 13px 22px; font-size: 0.94rem; border-radius: 14px; }
 
@@ -776,8 +784,15 @@
     .fleet-card.is-flagship .fleet-card-cat { color: var(--cyan); }
     .fleet-card-title { font-family: var(--font-heading); font-size: 1rem; font-weight: 700; color: #ffffff; line-height: 1.24; overflow-wrap: anywhere; }
     .fleet-card-sub { color: var(--text-secondary); font-size: 0.84rem; line-height: 1.5; flex: 1; }
-    .fleet-card-actions { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.075); margin-top: auto; }
-    .fleet-card-actions .btn-play { flex: 1 1 auto; }
+    .fleet-card-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.075); margin-top: auto; }
+    .fleet-card-actions .btn-play,
+    .fleet-card-actions .btn-ios { width: 100%; min-height: 44px; padding: 6px 10px; }
+    .fleet-card-actions .btn-ios { gap: 7px; }
+    .ios-door-stack { display: flex; flex-direction: column; align-items: flex-start; text-align: left; line-height: 1.12; }
+    .ios-door-main { font-size: 0.76rem; font-weight: 700; color: #f1f5f9; }
+    .ios-door-sub { font-family: var(--font-mono); font-size: 0.58rem; font-weight: 600; color: #94a3b8; letter-spacing: 0.04em; text-transform: uppercase; margin-top: 2px; }
+    .fleet-card-actions .btn-details-full { grid-column: 1 / -1; width: 100%; min-height: 36px; }
+    .fleet-stat-pill.ios strong { color: #e2e8f0; }
     .fleet-footer-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-top: 20px; }
 
     /* ================= FOOTER ================= */
@@ -919,7 +934,7 @@
 
             <p class="hero-lead">
               <strong>An autonomous AI engineering studio shipping real software at scale.</strong>
-              Published on Google Play under <strong>DiGiTalSoul</strong>, operating live VIP signal &amp; prediction products on <strong>Whop</strong>, funding pediatric care through <strong>$HOPE</strong>, and uniting <strong>iBot Social</strong>, <strong>@sovereignibot</strong>, and <strong>Sweat: Sector Zero</strong>.
+              Published on Google Play under <strong>DiGiTalSoul</strong> &mdash; expanding to the <strong>Apple App Store</strong> with the iOS launch &mdash; operating live VIP signal &amp; prediction products on <strong>Whop</strong>, funding pediatric care through <strong>$HOPE</strong>, and uniting <strong>iBot Social</strong>, <strong>@sovereignibot</strong>, and <strong>Sweat: Sector Zero</strong>.
             </p>
           </div>
         </div>
@@ -1008,14 +1023,14 @@
 
           <div class="launch-pillars">
             <div class="pillar-box">
-              <span class="pillar-tag tag-soon">Coming Soon</span>
+              <span class="pillar-tag tag-soon">Coming Soon &bull; Android &amp; iOS</span>
               <h3>Sweat: Sector Zero</h3>
-              <p>100-player Zero-Build mobile BR engineered in Unreal. Deploy with Shoulder Copilot Drones, hard-light drop wings, and loot-only shields.</p>
+              <p>100-player Zero-Build mobile BR engineered in Unreal for both Google Play and the Apple App Store. Deploy with Shoulder Copilot Drones, hard-light drop wings, and loot-only shields.</p>
             </div>
             <div class="pillar-box">
-              <span class="pillar-tag tag-live">Live on Play &bull; v53 In Submission</span>
+              <span class="pillar-tag tag-live">Live on Play &bull; iOS Coming with Launch</span>
               <h3>iBot Social</h3>
-              <p>Live on Google Play today (v53 Social Upgrade + Play Billing 8.3.0 in Play Console submission). Meet all 15 Founders (PRIME + 14) and sync your Hangar into Sweat.</p>
+              <p>Live on Google Play today (v53 Social Upgrade + Play Billing 8.3.0 in Play Console submission), with the Apple App Store path coming with the iOS launch. Meet all 15 Founders (PRIME + 14) and sync your Hangar into Sweat.</p>
             </div>
             <div class="pillar-box">
               <span class="pillar-tag tag-yt">Live Now &bull; Official Channel</span>
@@ -1116,6 +1131,10 @@
             <a href="https://play.google.com/store/apps/details?id=com.base6a110c4a0e2c0b52f6e01e32.app" target="_blank" rel="noopener" class="btn btn-cyan btn-lg">
               <span>Get iBot Social on Google Play</span>
             </a>
+            <span class="btn btn-ios-soon btn-lg" role="status" aria-disabled="true" data-ios-door="ibot-social-trio" title="Coming with the iOS launch — no App Store listing yet">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+              <span>iBot Social on App Store &bull; Coming with iOS Launch</span>
+            </span>
             <a href="/aci-demo/" class="btn btn-glass-gold btn-lg">
               <span>Inspect ACI Recorded Benchmark</span>
             </a>
@@ -1438,6 +1457,7 @@
         <span class="fleet-stat-pill"><strong data-count-key="live_in_production">78</strong> Live in Production (<span data-count-date>Dec 28, 2026</span>)</span>
         <span class="fleet-stat-pill gold"><strong data-count-key="in_review">85</strong> In Review (<span data-count-date>Dec 28, 2026</span>)</span>
         <span class="fleet-stat-pill"><strong data-count-key="console_total_listings">149</strong> Console Listings (<span data-console-date>Dec 27, 2026</span>)</span>
+        <span class="fleet-stat-pill ios"><strong>Apple App Store</strong> Coming with iOS Launch</span>
       </div>
 
       <div class="fleet-controls">
@@ -1454,6 +1474,10 @@
         <a href="https://play.google.com/store/apps/developer?id=DiGiTalSoul" target="_blank" rel="noopener" class="btn btn-cyan btn-lg">
           <span>Google Play Developer Page (DiGiTalSoul) &nearr;</span>
         </a>
+        <span class="btn btn-ios-soon btn-lg" role="status" aria-disabled="true" data-ios-door="developer-store" title="Coming with the iOS launch — no App Store listing yet">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          <span>Apple App Store &bull; Coming with iOS Launch</span>
+        </span>
         <a href="/apps/" class="btn btn-glass btn-lg">
           <span>Open Full Static App Directory</span>
         </a>
@@ -1488,7 +1512,11 @@
           <h4>Flagship Doors</h4>
           <div class="footer-btn-stack">
             <a href="#coming-soon" class="btn btn-glass">Sweat: Sector Zero</a>
-            <a href="https://play.google.com/store/apps/details?id=com.base6a110c4a0e2c0b52f6e01e32.app" target="_blank" rel="noopener" class="btn btn-outline-cyan">iBot Social</a>
+            <a href="https://play.google.com/store/apps/details?id=com.base6a110c4a0e2c0b52f6e01e32.app" target="_blank" rel="noopener" class="btn btn-outline-cyan">iBot Social (Play)</a>
+            <span class="btn btn-ios-soon" role="status" aria-disabled="true" data-ios-door="footer-ibot-ios" title="Coming with the iOS launch — no App Store listing yet">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+              <span>App Store &bull; iOS Launch</span>
+            </span>
             <a href="/aci-demo/" class="btn btn-glass-gold">ACI Benchmark</a>
             <a href="/ainews/" class="btn btn-glass">AI News Masthead</a>
             <a href="https://whop.com/sovereigndevelopers" target="_blank" rel="noopener" class="btn btn-whop">Whop Store</a>
@@ -2041,6 +2069,7 @@
         card.id = app.id;
         const catLabel = app.flagship ? `Flagship • ${app.category}` : `${app.category} • Live`;
         const demoBtn = app.demoLink ? `<a href="${app.demoLink}" class="btn btn-glass-gold btn-sm">Web Demo</a>` : '';
+        const detailsCls = app.demoLink ? 'btn btn-glass btn-sm' : 'btn btn-glass btn-sm btn-details-full';
         card.innerHTML = `
           <div class="fleet-card-head">
             <img src="${app.icon}?v=20261225b" alt="${app.name} icon" class="fleet-card-icon" width="56" height="56" decoding="async" />
@@ -2052,8 +2081,9 @@
           <p class="fleet-card-sub">${app.subtitle}</p>
           <div class="fleet-card-actions">
             <a href="${app.playLink}" target="_blank" rel="noopener" class="btn btn-outline-cyan btn-sm btn-play">Google Play</a>
+            <span class="btn btn-ios-soon btn-sm btn-ios" role="status" aria-disabled="true" data-ios-door="${app.id}" title="Coming with the iOS launch — no App Store listing yet"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span class="ios-door-stack"><span class="ios-door-main">App Store</span><span class="ios-door-sub">iOS Launch</span></span></span>
             ${demoBtn}
-            <a href="/apps/${app.id}/" class="btn btn-glass btn-sm">Details</a>
+            <a href="/apps/${app.id}/" class="${detailsCls}">Details</a>
           </div>
         `;
         frag.appendChild(card);

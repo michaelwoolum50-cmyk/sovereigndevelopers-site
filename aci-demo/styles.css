@@ -245,6 +245,9 @@ body {
 .btn-cyan { background: linear-gradient(135deg, #00f0d8, #38bdf8); color: #030712; }
 .btn-gold { background: linear-gradient(135deg, #f5c542, #ff9a2e); color: #090602; }
 .btn-glass { background: rgba(255, 255, 255, 0.07); border-color: rgba(255, 255, 255, 0.18); color: #fff; }
+.btn-ios-soon { background: linear-gradient(135deg, rgba(226, 232, 240, 0.11), rgba(148, 163, 184, 0.06)); border: 1px dashed rgba(226, 232, 240, 0.38); color: #e2e8f0; cursor: default; }
+.btn-ios-soon:hover { transform: none; }
+.store-doors-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .btn-danger { background: rgba(255, 30, 86, 0.15); border-color: rgba(255, 30, 86, 0.45); color: #ff9cb3; }
 
 .play-callout {

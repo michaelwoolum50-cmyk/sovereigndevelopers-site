@@ -76,8 +76,8 @@ html_txt = re.sub(
     html_txt, count=1
 )
 html_txt = re.sub(
-    r'<p class="page-desc">.*?</p>',
-    f'<p class="page-desc" id="fleetDesc"><strong><span data-count-key="live_in_production">{LIVE_PROD}</span> Android apps live in production</strong> on Google Play under DiGiTalSoul as of <span data-count-date>{DATE_LABEL}</span> (<span data-count-key="site_catalog_profiled">{SITE_PROFILED}</span> profiled below, <span data-count-key="in_review">{IN_REVIEW}</span> in review, <span data-count-key="console_total_listings">{CONSOLE_TOTAL}</span> Console listings).</p>',
+    r'<p class="page-desc"[^>]*>.*?</p>',
+    f'<p class="page-desc" id="fleetDesc"><strong><span data-count-key="live_in_production">{LIVE_PROD}</span> Android apps live in production</strong> on Google Play under DiGiTalSoul as of <span data-count-date>{DATE_LABEL}</span> (<span data-count-key="site_catalog_profiled">{SITE_PROFILED}</span> profiled below, <span data-count-key="in_review">{IN_REVIEW}</span> in review, <span data-count-key="console_total_listings">{CONSOLE_TOTAL}</span> Console listings) &mdash; with the <strong>Apple App Store</strong> dual path coming with the iOS launch.</p>',
     html_txt, count=1, flags=re.S
 )
 if "fetch('/static/counts.json" not in html_txt:

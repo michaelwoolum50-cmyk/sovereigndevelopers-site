@@ -20,6 +20,7 @@ import datetime
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -81,18 +82,30 @@ def collect_known_packages():
     return sorted(pkgs), catalog_count
 
 
-def api_req(method, url, token, body=None):
+def api_req(method, url, token, body=None, retries=4):
     headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
     data = json.dumps(body).encode("utf-8") if body is not None else None
-    req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=15) as r:
-            raw = r.read().decode("utf-8", errors="replace")
-            return r.status, (json.loads(raw) if raw.strip() else {})
-    except urllib.error.HTTPError as e:
-        return e.code, e.read().decode("utf-8", errors="replace")
-    except Exception as e:
-        return 0, str(e)
+    last = (0, "unknown")
+    for attempt in range(retries):
+        req = urllib.request.Request(url, data=data, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                raw = r.read().decode("utf-8", errors="replace")
+                return r.status, (json.loads(raw) if raw.strip() else {})
+        except urllib.error.HTTPError as e:
+            body_txt = e.read().decode("utf-8", errors="replace")
+            last = (e.code, body_txt)
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
+                time.sleep(0.8 * (2 ** attempt))
+                continue
+            return last
+        except Exception as e:
+            last = (0, str(e))
+            if attempt < retries - 1:
+                time.sleep(0.8 * (2 ** attempt))
+                continue
+            return last
+    return last
 
 
 def inspect_play_api_package(pkg, token):
@@ -144,7 +157,7 @@ def main():
     print(f"AUTH OK ({email}) | Querying {len(pkgs)} packages via Android Publisher v3 API...")
 
     api_results = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
         futs = [ex.submit(inspect_play_api_package, p, token) for p in pkgs]
         for f in concurrent.futures.as_completed(futs):
             api_results.append(f.result())

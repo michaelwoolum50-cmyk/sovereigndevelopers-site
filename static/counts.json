@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-28T05:15:48Z",
+  "generated_at_utc": "2026-12-28T18:35:15Z",
   "date_label": "Dec 28, 2026",
   "generator": "tools/sync_play_counts.py",
   "source_key_email": "app-machine-uploader@digitalsoul-play-api.iam.gserviceaccount.com",

@@ -101,8 +101,10 @@ main{{max-width:860px;margin:0 auto;padding:40px 20px 64px}}
 .hero img{{width:112px;height:112px;border-radius:24px;background:#0a1f3a}}
 h1{{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2}}
 .sub{{color:#7a9cc0;font-size:1.1rem;margin-top:6px}}
-.cta{{display:inline-block;margin-top:22px;background:#00d4ff;color:#020818;font-weight:700;padding:14px 26px;border-radius:10px;text-decoration:none}}
+.store-doors{{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}}
+.cta{{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#00d4ff;color:#020818;font-weight:700;padding:14px 26px;border-radius:10px;text-decoration:none;min-height:48px}}
 .cta:hover{{background:#00ff88}}
+.cta-ios-soon{{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,rgba(226,232,240,0.12),rgba(148,163,184,0.06));border:1px dashed rgba(226,232,240,0.4);color:#e2e8f0;font-weight:700;padding:13px 22px;border-radius:10px;min-height:48px;cursor:default}}
 .soon{{display:inline-block;margin-top:22px;border:1px solid #7a9cc0;color:#7a9cc0;padding:12px 22px;border-radius:10px}}
 section{{margin-top:40px}}
 h2{{font-size:1.25rem;margin-bottom:12px;color:#fff}}
@@ -161,7 +163,7 @@ p,h1{{overflow-wrap:anywhere}}
 <section><h2>About {name}</h2><p>{description}</p></section>
 {tags_block}
 <section><h2>Details</h2>
-<p>Category: {category}<br>Platform: Android<br>Developer: {brand} (DiGiTalSoul)</p></section>
+<p>Category: {category}<br>Platforms: Android (Live on Google Play) &middot; iOS (Apple App Store &mdash; Coming with iOS Launch)<br>Developer: {brand} (DiGiTalSoul)</p></section>
 {community_block}
 {related_block}
 </main>
@@ -200,11 +202,26 @@ def build_app_page(app, all_apps):
     ld["installUrl"] = app["playLink"]
     ld["sameAs"] = [app["playLink"]]
 
+  APPLE_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>'
   if live:
     play = app["playLink"] + ("&" if "?" in app["playLink"] else "?") + "referrer=utm_source%3Dsovereigndevelopers.org%26utm_medium%3Dapp_page"
-    cta = f'<a class="cta" href="{E(play)}" rel="noopener">Get it on Google Play</a>'
+    cta = (
+        '<div class="store-doors" aria-label="Store availability">'
+        f'<a class="cta" href="{E(play)}" rel="noopener">Get it on Google Play</a>'
+        f'<span class="cta-ios-soon" role="status" aria-disabled="true" data-ios-door="{E(s)}" '
+        'title="Coming with the iOS launch — no App Store listing yet">'
+        f'{APPLE_SVG}<span>Apple App Store &mdash; Coming with iOS Launch</span></span>'
+        '</div>'
+    )
   else:
-    cta = f'<span class="soon">{E(app.get("badge") or "Coming soon")}</span>'
+    cta = (
+        '<div class="store-doors" aria-label="Store availability">'
+        f'<span class="soon">{E(app.get("badge") or "Coming soon")}</span>'
+        f'<span class="cta-ios-soon" role="status" aria-disabled="true" data-ios-door="{E(s)}" '
+        'title="Coming with the iOS launch — no App Store listing yet">'
+        f'{APPLE_SVG}<span>Apple App Store &mdash; Coming with iOS Launch</span></span>'
+        '</div>'
+    )
 
   tags = app.get("tags") or []
   tags_block = ""
@@ -283,7 +300,96 @@ def main():
   (ROOT / "feed.xml").write_text(rss, encoding="utf-8", newline="\n")
 
   print(f"pages: {len(apps)} (indexable: {len(live_apps)}), sitemap urls: {len(urls)}")
+  rebuild_apps_directory(apps)
   inject_links(live_apps)
+  upgrade_legacy_root_app_pages(apps)
+
+
+def rebuild_apps_directory(apps):
+  idx = ROOT / "apps" / "index.html"
+  if not idx.exists():
+    return
+  src = idx.read_text(encoding="utf-8")
+  # Ensure dual-path door CSS exists in apps/index.html
+  ios_css = """
+/* DUAL-PATH STORE DOORS (GOOGLE PLAY + APPLE APP STORE IOS LAUNCH) */
+.app-doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%;margin-top:auto}
+.app-door-play{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:7px 10px;border-radius:8px;background:rgba(0,212,255,0.12);border:1px solid rgba(0,212,255,0.5);color:#00d4ff;font-family:'Orbitron',monospace;font-size:0.64rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;text-decoration:none}
+.app-door-play:hover{background:#00d4ff;color:#020818}
+.app-door-ios{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:6px 10px;border-radius:8px;background:linear-gradient(135deg,rgba(226,232,240,0.11),rgba(148,163,184,0.06));border:1px dashed rgba(226,232,240,0.38);color:#e2e8f0;font-size:0.72rem;font-weight:700;cursor:default;line-height:1.12;text-align:left}
+.app-door-ios small{display:block;font-family:'JetBrains Mono',monospace;font-size:0.56rem;color:#94a3b8;text-transform:uppercase;letter-spacing:0.04em}
+.app-door-details{grid-column:1 / -1;display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 12px;border-radius:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.16);color:#e0eaff;font-size:0.74rem;font-weight:600;text-decoration:none}
+.app-door-details:hover{border-color:#00d4ff;color:#fff}
+"""
+  if "/* DUAL-PATH STORE DOORS" in src:
+    src = re.sub(r"/\* DUAL-PATH STORE DOORS.*?(?=</style>)", ios_css + "\n", src, count=1, flags=re.S)
+  else:
+    src = src.replace("</style>", ios_css + "\n</style>", 1)
+
+  apple_svg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>'
+  cards = []
+  for a in apps:
+    s = slug(a)
+    icon = a.get("icon") or "/favicon.svg"
+    if "/apps/icons/" in icon and "/thumbs/" not in icon:
+      pkg_stem = Path(icon).stem
+      thumb = ROOT / "apps" / "icons" / "thumbs" / f"{pkg_stem}.webp"
+      if thumb.exists():
+        icon = f"/apps/icons/thumbs/{pkg_stem}.webp?v=20261225b"
+    play = a.get("playLink") or ""
+    play_btn = f'<a href="{E(play)}" target="_blank" rel="noopener" class="app-door-play">Google Play</a>' if play else '<span class="app-door-details">Coming Soon</span>'
+    ios_btn = (
+        f'<span class="app-door-ios" role="status" aria-disabled="true" data-ios-door="{E(s)}" '
+        f'title="Coming with the iOS launch — no App Store listing yet">{apple_svg}<span>App Store<small>iOS Launch</small></span></span>'
+    )
+    cards.append(
+        f'      <article class="app-card" id="{E(s)}">\n'
+        f'        <img class="app-icon" src="{E(icon)}" alt="{E(a["name"])} icon" loading="lazy" />\n'
+        f'        <div class="app-name">{E(a["name"])}</div>\n'
+        f'        <div class="app-desc">{E(a.get("subtitle") or a.get("description") or "")}</div>\n'
+        f'        <div class="app-doors">\n'
+        f'          {play_btn}\n'
+        f'          {ios_btn}\n'
+        f'          <a href="/apps/{E(s)}/" class="app-door-details">Details</a>\n'
+        f'        </div>\n'
+        f'      </article>'
+    )
+  grid_html = '<div class="apps-grid">\n\n' + "\n\n".join(cards) + "\n\n    </div>"
+  new_src = re.sub(r'<div class="apps-grid">.*?(?=\s*<!-- APP-PAGES:START -->)', grid_html + "\n    ", src, count=1, flags=re.S)
+  idx.write_text(new_src, encoding="utf-8", newline="\n")
+  print(f"Rebuilt apps/index.html with {len(cards)} dual-path cards (Google Play + Apple App Store iOS Launch)")
+
+
+def upgrade_legacy_root_app_pages(apps):
+  """Ensure every legacy root-level /<slug>/index.html app page also carries the Apple dual-path door beside Google Play."""
+  apple_svg = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>'
+  css_add = ".store-doors{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}.store-doors .cta{margin-top:0;display:inline-flex;align-items:center;justify-content:center;min-height:48px}.cta-ios-soon{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,rgba(226,232,240,0.12),rgba(148,163,184,0.06));border:1px dashed rgba(226,232,240,0.4);color:#e2e8f0;font-weight:700;padding:13px 22px;border-radius:10px;min-height:48px;cursor:default}"
+  updated = 0
+  for a in apps:
+    s = slug(a)
+    p = ROOT / s / "index.html"
+    if not p.exists():
+      continue
+    t = p.read_text(encoding="utf-8", errors="ignore")
+    if 'data-ios-door="' in t:
+      continue
+    if ".cta-ios-soon" not in t and "</style>" in t:
+      t = t.replace("</style>", "\n" + css_add + "\n</style>", 1)
+    m = re.search(r'<a class="cta" href="https://play\.google\.com/store/apps/details\?[^"]+"[^>]*>Get it on Google Play</a>', t)
+    if m:
+      repl = (
+          '<div class="store-doors" aria-label="Store availability">'
+          + m.group(0)
+          + f'<span class="cta-ios-soon" role="status" aria-disabled="true" data-ios-door="{E(s)}" '
+          + 'title="Coming with the iOS launch — no App Store listing yet">'
+          + f'{apple_svg}<span>Apple App Store &mdash; Coming with iOS Launch</span></span>'
+          + '</div>'
+      )
+      t = t[:m.start()] + repl + t[m.end():]
+      t = t.replace("Platform: Android<br>", "Platforms: Android (Live on Google Play) &middot; iOS (Apple App Store &mdash; Coming with iOS Launch)<br>")
+      p.write_text(t, encoding="utf-8", newline="\n")
+      updated += 1
+  print(f"Upgraded {updated} legacy root-level app pages with Apple dual-path doors")
 
 
 def inject_links(live_apps):
