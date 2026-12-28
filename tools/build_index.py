@@ -1772,7 +1772,7 @@ HTML_TEMPLATE = r'''<!doctype html>
 
     function preloadFounder(key) {
       const f = founders[key];
-      if (!f) return;
+      if (!f || f.glb) return;
       f.angles.forEach(ang => {
         const u = frameUrl(key, ang);
         if (!preloaded.has(u)) {
