@@ -1113,7 +1113,7 @@ HTML_TEMPLATE = r'''<!doctype html>
                 <img id="founderImg" src="/static/founders/full/prime.webp?v=20261227f7" alt="PRIME full-figure 360-degree turntable render at 0 degrees" draggable="false" />
                 <model-viewer
                   id="founder3d"
-                  src="/static/founders/3d/prime.glb?v=20261227glb1"
+                  src="/static/founders/3d/prime.glb?v=20261227glb2"
                   poster="/static/founders/full/prime.webp?v=20261227f7"
                   alt="PRIME interactive real-time 3D PBR model with golden cape and left-shoulder companion drone"
                   camera-controls
@@ -1648,22 +1648,25 @@ HTML_TEMPLATE = r'''<!doctype html>
         role: 'Sovereign command chassis • Live 3D PBR rigged GLB (28 bones) with golden cape & left-shoulder drone.'
       },
       vault: {
-        angles: [0, 90, 180, 270],
+        angles: [0, 45, 90, 135, 180, 225, 270, 315],
+        glb: '/static/founders/3d/vault.glb?v=20261227b1',
         kicker: 'FOUNDER 02 // ARMORED BASTION',
         name: 'VAULT',
-        role: 'Heavy reactor juggernaut • Fortified shield-wall anchor and defensive bunker telemetry.'
+        role: 'Heavy reactor juggernaut • Live 3D PBR rigged GLB (34 bones) with brass vault armor & left-shoulder drone.'
       },
       apex: {
-        angles: [0, 90, 180, 270],
+        angles: [0, 45, 90, 135, 180, 225, 270, 315],
+        glb: '/static/founders/3d/apex.glb?v=20261227b1',
         kicker: 'FOUNDER 03 // FRONT-LINE BREACHER',
         name: 'APEX',
-        role: 'Battle-scarred combat vanguard • Volcanic ember armor with aggressive close-quarters callouts.'
+        role: 'Battle-scarred combat vanguard • Live 3D PBR rigged GLB (34 bones) with ember armor & tactical drone.'
       },
       one: {
-        angles: [0, 90, 180, 270],
+        angles: [0, 45, 90, 135, 180, 225, 270, 315],
+        glb: '/static/founders/3d/one.glb?v=20261227b1',
         kicker: 'FOUNDER 04 // QUANTUM STRATEGIST',
         name: 'ONE',
-        role: 'Porcelain precision chassis • Real-time rotation coaching and tactical drone recon.'
+        role: 'Porcelain precision chassis • Live 3D PBR rigged GLB (28 bones) with tactical recon drone.'
       },
       nyx: {
         angles: [0, 90, 180, 270],
