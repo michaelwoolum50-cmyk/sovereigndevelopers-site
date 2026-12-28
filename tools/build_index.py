@@ -1669,22 +1669,25 @@ HTML_TEMPLATE = r'''<!doctype html>
         role: 'Porcelain precision chassis • Live 3D PBR rigged GLB (28 bones) with tactical recon drone.'
       },
       nyx: {
-        angles: [0, 90, 180, 270],
+        angles: [0, 45, 90, 135, 180, 225, 270, 315],
+        glb: '/static/founders/3d/nyx.glb?v=20261227b2',
         kicker: 'FOUNDER 05 // LUNAR SENTINEL',
         name: 'NYX',
-        role: 'Stealth nocturnal operator • Shadow-horizon tracking and flank alerts across Sector Zero.'
+        role: 'Stealth nocturnal operator • Live 3D PBR rigged GLB (52 bones) with crescent helm & violet orb drone.'
       },
       zeus: {
-        angles: [0, 90, 180, 270],
+        angles: [0, 45, 90, 135, 180, 225, 270, 315],
+        glb: '/static/founders/3d/zeus.glb?v=20261227b2',
         kicker: 'FOUNDER 06 // STORM OVERLORD',
         name: 'ZEUS',
-        role: 'Arc-lightning battle frame • Endgame storm control and high-ground pressure telemetry.'
+        role: 'Arc-lightning battle frame • Live 3D PBR rigged GLB (52 bones) with laurel crown & storm drone.'
       },
       boss: {
-        angles: [0, 90, 180, 270],
+        angles: [0, 45, 90, 135, 180, 225, 270, 315],
+        glb: '/static/founders/3d/boss.glb?v=20261227b2',
         kicker: 'FOUNDER 07 // EXECUTIVE TACTICIAN',
         name: 'BOSS',
-        role: 'Gilded command rig • High-stakes loot discipline, squad economy, and command presence.'
+        role: 'Gilded command rig • Live 3D PBR rigged GLB (28 bones) with gold tailcoat, crown & quad-drone.'
       },
       ember: {
         angles: [0, 90, 180, 270],
