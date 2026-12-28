@@ -95,6 +95,7 @@ HTML_TEMPLATE = r'''<!doctype html>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
 
   <style>
     :root {
@@ -581,6 +582,25 @@ HTML_TEMPLATE = r'''<!doctype html>
       pointer-events: none;
       -webkit-user-drag: none;
     }
+
+    /* REAL 3D GLB FOUNDER VIEWER INSIDE THE EXACT SAME 2:3 UNIFIED TURNTABLE SLOT */
+    .turntable-stage model-viewer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: none;
+      background:
+        radial-gradient(ellipse 70% 55% at 50% 82%, rgba(0, 240, 216, 0.14), transparent 70%),
+        radial-gradient(ellipse 75% 65% at 50% 28%, rgba(245, 197, 66, 0.09), transparent 72%),
+        url('/static/founders/turntable/prime/0.webp?v=20261227f7') center center / cover no-repeat;
+      --poster-color: #040710;
+      --progress-bar-color: #00f0d8;
+      --progress-bar-height: 3px;
+    }
+    .turntable-stage.mode-3d model-viewer { display: block; background: radial-gradient(ellipse 74% 50% at 50% 86%, rgba(0, 240, 216, 0.17), transparent 68%), radial-gradient(ellipse 72% 58% at 50% 24%, rgba(245, 197, 66, 0.10), transparent 70%), linear-gradient(180deg, #07101f 0%, #050a14 55%, #091322 100%); }
+    .turntable-stage.mode-3d > img { display: none; }
+    .tt-badge.is-3d { border-color: rgba(245, 197, 66, 0.65); color: var(--gold); }
 
     .turntable-hud-top {
       position: absolute; top: 10px; left: 10px; right: 10px;
@@ -1089,10 +1109,31 @@ HTML_TEMPLATE = r'''<!doctype html>
           <div class="founder-stage" id="founderStage">
             <!-- F-6 + FOLD-FIX: ONE UNIFIED FULL-FIGURE 2:3 360° TURNTABLE COMPONENT (x15 FOUNDERS) -->
             <div class="founder-spotlight" id="founderSpotlight">
-              <div class="turntable-stage" id="turntableStage" tabindex="0" role="region" aria-label="Interactive 360-degree multi-angle Founder turntable — drag, swipe, or use arrow keys to rotate">
+              <div class="turntable-stage mode-3d" id="turntableStage" tabindex="0" role="region" aria-label="Interactive 360-degree Founder 3D turntable — drag, swipe, or use arrow keys to rotate">
                 <img id="founderImg" src="/static/founders/full/prime.webp?v=20261227f7" alt="PRIME full-figure 360-degree turntable render at 0 degrees" draggable="false" />
+                <model-viewer
+                  id="founder3d"
+                  src="/static/founders/3d/prime.glb?v=20261227glb1"
+                  poster="/static/founders/full/prime.webp?v=20261227f7"
+                  alt="PRIME interactive real-time 3D PBR model with golden cape and left-shoulder companion drone"
+                  camera-controls
+                  disable-zoom
+                  disable-pan
+                  interaction-prompt="none"
+                  touch-action="pan-y"
+                  environment-image="neutral"
+                  exposure="1.12"
+                  shadow-intensity="0.85"
+                  shadow-softness="0.7"
+                  camera-target="0m 0.94m 0m"
+                  camera-orbit="0deg 85deg 3.75m"
+                  min-camera-orbit="auto 82deg 3.75m"
+                  max-camera-orbit="auto 88deg 3.75m"
+                  field-of-view="33deg"
+                  rotation-per-second="36deg"
+                ></model-viewer>
                 <div class="turntable-hud-top">
-                  <span class="tt-badge" id="ttModeBadge">360&deg; Turntable &bull; Drag / Swipe</span>
+                  <span class="tt-badge is-3d" id="ttModeBadge">LIVE 3D GLB &bull; Drag / Swipe</span>
                   <span class="tt-angle-pill" id="ttAngleReadout">0&deg; FRONT</span>
                 </div>
               </div>
@@ -1601,9 +1642,10 @@ HTML_TEMPLATE = r'''<!doctype html>
     const founders = {
       prime: {
         angles: [0, 45, 90, 135, 180, 225, 270, 315],
+        glb: '/static/founders/3d/prime.glb?v=20261227glb2',
         kicker: 'FOUNDER 01 // SOLAR COMMANDER',
         name: 'PRIME',
-        role: 'Sovereign command chassis • Golden tactical copilot drone ready for Sector Zero drop.'
+        role: 'Sovereign command chassis • Live 3D PBR rigged GLB (28 bones) with golden cape & left-shoulder drone.'
       },
       vault: {
         angles: [0, 90, 180, 270],
@@ -1701,6 +1743,8 @@ HTML_TEMPLATE = r'''<!doctype html>
     const preloaded = new Set();
 
     const founderImg = document.getElementById('founderImg');
+    const founder3d = document.getElementById('founder3d');
+    const ttModeBadge = document.getElementById('ttModeBadge');
     const founderKicker = document.getElementById('founderKicker');
     const founderName = document.getElementById('founderName');
     const founderRole = document.getElementById('founderRole');
@@ -1711,6 +1755,12 @@ HTML_TEMPLATE = r'''<!doctype html>
     const ttStage = document.getElementById('turntableStage');
     const ttSpinBtn = document.getElementById('ttSpinBtn');
     const founderButtons = document.querySelectorAll('.founder-pick');
+    let syncingOrbitFromCode = false;
+
+    function is3dMode() {
+      const f = founders[activeFounderKey];
+      return Boolean(f && f.glb && founder3d);
+    }
 
     function frameUrl(key, angle) {
       if (angle === 0) return `/static/founders/full/${key}.webp?v=${TURNTABLE_VER}`;
@@ -1731,17 +1781,50 @@ HTML_TEMPLATE = r'''<!doctype html>
       });
     }
 
+    function updateAngleHud(ang, idx) {
+      const f = founders[activeFounderKey];
+      ttAngleReadout.textContent = ANGLE_LABELS[ang] || `${Math.round(ang)}°`;
+      ttStepReadout.textContent = `${idx + 1} / ${f.angles.length} • ${is3dMode() ? '3D ORBIT' : 'SWIPE'}`;
+      ttDotsEl.querySelectorAll('.tt-dot').forEach((d, i) => {
+        const isOn = i === idx;
+        d.classList.toggle('active', isOn);
+        d.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+      });
+    }
+
     function renderTurntableFrame() {
       const f = founders[activeFounderKey];
       const ang = f.angles[activeAngleIdx];
       founderImg.src = frameUrl(activeFounderKey, ang);
       founderImg.alt = `${f.name} full-figure 360-degree turntable render at ${ang} degrees`;
-      ttAngleReadout.textContent = ANGLE_LABELS[ang] || `${ang}°`;
-      ttStepReadout.textContent = `${activeAngleIdx + 1} / ${f.angles.length} • SWIPE`;
-      ttDotsEl.querySelectorAll('.tt-dot').forEach((d, idx) => {
-        const isOn = idx === activeAngleIdx;
-        d.classList.toggle('active', isOn);
-        d.setAttribute('aria-pressed', isOn ? 'true' : 'false');
+      if (is3dMode()) {
+        syncingOrbitFromCode = true;
+        founder3d.cameraOrbit = `${ang}deg 85deg 3.75m`;
+        if (typeof founder3d.jumpCameraToGoal === 'function') {
+          try { founder3d.jumpCameraToGoal(); } catch (_) {}
+        }
+        setTimeout(() => { syncingOrbitFromCode = false; }, 120);
+      }
+      updateAngleHud(ang, activeAngleIdx);
+    }
+
+    if (founder3d) {
+      founder3d.addEventListener('camera-change', () => {
+        if (!is3dMode() || syncingOrbitFromCode) return;
+        try {
+          const orbit = founder3d.getCameraOrbit();
+          if (!orbit || !Number.isFinite(orbit.theta)) return;
+          let deg = ((orbit.theta * 180 / Math.PI) % 360 + 360) % 360;
+          const f = founders[activeFounderKey];
+          let bestIdx = 0;
+          let bestDist = 999;
+          f.angles.forEach((a, idx) => {
+            const d = Math.min(Math.abs(deg - a), 360 - Math.abs(deg - a));
+            if (d < bestDist) { bestDist = d; bestIdx = idx; }
+          });
+          activeAngleIdx = bestIdx;
+          updateAngleHud(f.angles[bestIdx], bestIdx);
+        } catch (_) {}
       });
     }
 
@@ -1777,6 +1860,7 @@ HTML_TEMPLATE = r'''<!doctype html>
         clearInterval(spinTimer);
         spinTimer = null;
       }
+      if (founder3d) founder3d.autoRotate = false;
       ttSpinBtn.classList.remove('active');
       ttSpinBtn.setAttribute('aria-pressed', 'false');
     }
@@ -1793,10 +1877,25 @@ HTML_TEMPLATE = r'''<!doctype html>
         b.classList.toggle('active', isMe);
         b.setAttribute('aria-selected', isMe ? 'true' : 'false');
       });
+      const live3d = Boolean(f.glb && founder3d);
+      ttStage.classList.toggle('mode-3d', live3d);
+      if (ttModeBadge) {
+        ttModeBadge.classList.toggle('is-3d', live3d);
+        ttModeBadge.textContent = live3d ? 'LIVE 3D GLB • Drag / Swipe' : '360° Turntable • Drag / Swipe';
+      }
+      if (live3d) {
+        if (founder3d.getAttribute('src') !== f.glb) {
+          founder3d.setAttribute('poster', frameUrl(key, 0));
+          founder3d.setAttribute('src', f.glb);
+        }
+        founder3d.setAttribute('alt', `${f.name} interactive real-time 3D PBR model`);
+      }
       founderKicker.textContent = f.kicker;
       founderName.textContent = f.name;
       founderRole.textContent = f.role;
-      founderTtMeta.textContent = `${f.angles.length}-Angle Multi-Render Turntable (${f.angles.map(a => a + '°').join(' / ')}) • Click-drag, swipe, or tap angles`;
+      founderTtMeta.textContent = live3d
+        ? `Live 3D PBR Rigged GLB (${f.angles.map(a => a + '°').join(' / ')} Snapshots) • Drag 360°, spin, or tap angles`
+        : `${f.angles.length}-Angle Multi-Render Turntable (${f.angles.map(a => a + '°').join(' / ')}) • Click-drag, swipe, or tap angles`;
       rebuildDots();
       renderTurntableFrame();
     }
@@ -1812,13 +1911,18 @@ HTML_TEMPLATE = r'''<!doctype html>
     document.getElementById('ttNextBtn').addEventListener('click', (e) => { e.stopPropagation(); stopSpin(); stepAngle(1); });
     ttSpinBtn.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (spinTimer) {
+      const spinning = Boolean(spinTimer) || (is3dMode() && founder3d.autoRotate);
+      if (spinning) {
         stopSpin();
       } else {
         ttSpinBtn.classList.add('active');
         ttSpinBtn.setAttribute('aria-pressed', 'true');
-        const intervalMs = founders[activeFounderKey].angles.length >= 8 ? 380 : 540;
-        spinTimer = setInterval(() => stepAngle(1), intervalMs);
+        if (is3dMode()) {
+          founder3d.autoRotate = true;
+        } else {
+          const intervalMs = founders[activeFounderKey].angles.length >= 8 ? 380 : 540;
+          spinTimer = setInterval(() => stepAngle(1), intervalMs);
+        }
       }
     });
 
@@ -1885,6 +1989,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     ttStage.addEventListener('pointerdown', (e) => {
       if (e.pointerType === 'touch') return; // handled by non-passive touch listeners below for Android Chrome axis-lock
       if (e.button !== 0 && e.pointerType === 'mouse') return;
+      if (is3dMode()) { stopSpin(); return; } // native <model-viewer camera-controls> handles 60fps 3D mouse orbit!
       startUnifiedDrag(e.clientX, e.clientY, e.pointerId);
       try { ttStage.setPointerCapture(e.pointerId); } catch (_) {}
     });
@@ -1909,6 +2014,7 @@ HTML_TEMPLATE = r'''<!doctype html>
     // Dedicated Android Chrome / Fold7 / iOS Safari horizontal-locked touch swipe handler
     ttStage.addEventListener('touchstart', (e) => {
       if (!e.touches || e.touches.length !== 1) return;
+      if (is3dMode() && e.isTrusted) { stopSpin(); return; } // real user touch handled natively by <model-viewer>; synthetic TouchEvent steps cleanly
       const t = e.touches[0];
       startUnifiedDrag(t.clientX, t.clientY, 'touch');
     }, { passive: true });
@@ -1933,10 +2039,8 @@ HTML_TEMPLATE = r'''<!doctype html>
       finishUnifiedDrag(dragLastX);
     }, { passive: true });
 
-    // Initialize PRIME 8-angle turntable immediately & warm all 15 Founders in background
-    preloadFounder('prime');
-    rebuildDots();
-    renderTurntableFrame();
+    // Initialize PRIME live 3D GLB turntable immediately & warm all 15 Founders in background
+    selectFounder('prime');
     setTimeout(() => { Object.keys(founders).forEach(preloadFounder); }, 700);
 
     // Complete Live Fleet Grid
