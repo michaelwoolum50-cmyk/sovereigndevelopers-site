@@ -163,7 +163,7 @@ p,h1{{overflow-wrap:anywhere}}
 <section><h2>About {name}</h2><p>{description}</p></section>
 {tags_block}
 <section><h2>Details</h2>
-<p>Category: {category}<br>Platforms: Android (Live on Google Play) &middot; iOS (Apple App Store &mdash; Coming with iOS Launch)<br>Developer: {brand} (DiGiTalSoul)</p></section>
+<p>Category: {category}<br>Platforms: Android (Live on Google Play) &middot; iOS (Apple &mdash; Coming Soon)<br>Developer: {brand} (DiGiTalSoul)</p></section>
 {community_block}
 {related_block}
 </main>
@@ -210,7 +210,7 @@ def build_app_page(app, all_apps):
         f'<a class="cta" href="{E(play)}" rel="noopener">Get it on Google Play</a>'
         f'<span class="cta-ios-soon" role="status" aria-disabled="true" data-ios-door="{E(s)}" '
         'title="Coming with the iOS launch — no App Store listing yet">'
-        f'{APPLE_SVG}<span>Apple App Store &mdash; Coming with iOS Launch</span></span>'
+        f'{APPLE_SVG}<span>Apple &mdash; Coming Soon</span></span>'
         '</div>'
     )
   else:
@@ -219,7 +219,7 @@ def build_app_page(app, all_apps):
         f'<span class="soon">{E(app.get("badge") or "Coming soon")}</span>'
         f'<span class="cta-ios-soon" role="status" aria-disabled="true" data-ios-door="{E(s)}" '
         'title="Coming with the iOS launch — no App Store listing yet">'
-        f'{APPLE_SVG}<span>Apple App Store &mdash; Coming with iOS Launch</span></span>'
+        f'{APPLE_SVG}<span>Apple &mdash; Coming Soon</span></span>'
         '</div>'
     )
 
@@ -340,7 +340,7 @@ def rebuild_apps_directory(apps):
     play_btn = f'<a href="{E(play)}" target="_blank" rel="noopener" class="app-door-play">Google Play</a>' if play else '<span class="app-door-details">Coming Soon</span>'
     ios_btn = (
         f'<span class="app-door-ios" role="status" aria-disabled="true" data-ios-door="{E(s)}" '
-        f'title="Coming with the iOS launch — no App Store listing yet">{apple_svg}<span>App Store<small>iOS Launch</small></span></span>'
+        f'title="Coming with the iOS launch — no App Store listing yet">{apple_svg}<span>Apple<small>Coming Soon</small></span></span>'
     )
     cards.append(
         f'      <article class="app-card" id="{E(s)}">\n'
@@ -382,11 +382,11 @@ def upgrade_legacy_root_app_pages(apps):
           + m.group(0)
           + f'<span class="cta-ios-soon" role="status" aria-disabled="true" data-ios-door="{E(s)}" '
           + 'title="Coming with the iOS launch — no App Store listing yet">'
-          + f'{apple_svg}<span>Apple App Store &mdash; Coming with iOS Launch</span></span>'
+          + f'{apple_svg}<span>Apple &mdash; Coming Soon</span></span>'
           + '</div>'
       )
       t = t[:m.start()] + repl + t[m.end():]
-      t = t.replace("Platform: Android<br>", "Platforms: Android (Live on Google Play) &middot; iOS (Apple App Store &mdash; Coming with iOS Launch)<br>")
+      t = t.replace("Platform: Android<br>", "Platforms: Android (Live on Google Play) &middot; iOS (Apple &mdash; Coming Soon)<br>")
       p.write_text(t, encoding="utf-8", newline="\n")
       updated += 1
   print(f"Upgraded {updated} legacy root-level app pages with Apple dual-path doors")

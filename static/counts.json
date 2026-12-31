@@ -25,9 +25,9 @@
       "source": "Play Developer API v3 edits/tracks"
     },
     "site_catalog_profiled": {
-      "value": 74,
+      "value": 163,
       "basis": "Apps with full detail cards profiled in apps/apps_data.json on sovereigndevelopers.org",
-      "as_of": "Dec 28, 2026",
+      "as_of": "Dec 31, 2026",
       "source": "apps/apps_data.json"
     },
     "console_total_listings": {

@@ -1479,5 +1479,1607 @@
       "Multi-Carrier"
     ],
     "featured": false
+  },
+  {
+    "id": "aqua-idle",
+    "name": "Aqua Idle: Reef Tycoon",
+    "packageName": "com.sovereigndevelopers.aquaidle",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Reef Tycoon — live on Google Play from Sovereign Developers.",
+    "description": "Reef Tycoon — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.aquaidle.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.aquaidle",
+    "tags": [
+      "Reef Tycoon",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.aquaidle.webp"
+  },
+  {
+    "id": "audiopolish",
+    "name": "AudioPolish: Loudness Check",
+    "packageName": "com.sovereigndevelopers.audiopolish",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Loudness Check — live on Google Play from Sovereign Developers.",
+    "description": "Loudness Check — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.audiopolish.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.audiopolish",
+    "tags": [
+      "Loudness Check",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.audiopolish.webp"
+  },
+  {
+    "id": "autolog",
+    "name": "AutoLog: Car Care Tracker",
+    "packageName": "com.sovereign.autolog",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Car Care Tracker — live on Google Play from Sovereign Developers.",
+    "description": "Car Care Tracker — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.autolog.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.autolog",
+    "tags": [
+      "Car Care Tracker",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.autolog.webp"
+  },
+  {
+    "id": "awesome",
+    "name": "Awesome: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.awesome",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.awesome.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.awesome",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.awesome.webp"
+  },
+  {
+    "id": "backgammon-club",
+    "name": "Backgammon Club: Board Dice",
+    "packageName": "com.sovereigndevelopers.backgammonclub",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Board Dice — live on Google Play from Sovereign Developers.",
+    "description": "Board Dice — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.backgammonclub.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.backgammonclub",
+    "tags": [
+      "Board Dice",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.backgammonclub.webp"
+  },
+  {
+    "id": "beatboard",
+    "name": "BeatBoard: Sound Pad Board",
+    "packageName": "com.sovereigndevelopers.beatboard",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Sound Pad Board — live on Google Play from Sovereign Developers.",
+    "description": "Sound Pad Board — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.beatboard.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.beatboard",
+    "tags": [
+      "Sound Pad Board",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.beatboard.webp"
+  },
+  {
+    "id": "blocknest",
+    "name": "BlockNest: Block Puzzle Stack",
+    "packageName": "com.sovereigndevelopers.blocknest",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Block Puzzle Stack — live on Google Play from Sovereign Developers.",
+    "description": "Block Puzzle Stack — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.blocknest.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.blocknest",
+    "tags": [
+      "Block Puzzle Stack",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.blocknest.webp"
+  },
+  {
+    "id": "bot-league-rivals",
+    "name": "Bot League Rivals",
+    "packageName": "com.sovereigndevelopers.botleaguerivals",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Bot League Rivals — live on Google Play from Sovereign Developers.",
+    "description": "Bot League Rivals — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.botleaguerivals.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.botleaguerivals",
+    "tags": [
+      "Bot League Rivals",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.botleaguerivals.webp"
+  },
+  {
+    "id": "brandkit",
+    "name": "BrandKit: Color & Font Guide",
+    "packageName": "com.sovereigndevelopers.brandkit",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Color & Font Guide — live on Google Play from Sovereign Developers.",
+    "description": "Color & Font Guide — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.brandkit.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.brandkit",
+    "tags": [
+      "Color & Font Guide",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.brandkit.webp"
+  },
+  {
+    "id": "bubble-cove",
+    "name": "Bubble Cove",
+    "packageName": "com.sovereigndevelopers.bubblecove",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Bubble Cove — live on Google Play from Sovereign Developers.",
+    "description": "Bubble Cove — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.bubblecove.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.bubblecove",
+    "tags": [
+      "Bubble Cove",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.bubblecove.webp"
+  },
+  {
+    "id": "calm-minis",
+    "name": "Calm Minis: Cozy Relief",
+    "packageName": "com.sovereigndevelopers.calmminis",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Cozy Relief — live on Google Play from Sovereign Developers.",
+    "description": "Cozy Relief — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.calmminis.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.calmminis",
+    "tags": [
+      "Cozy Relief",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.calmminis.webp"
+  },
+  {
+    "id": "captionforge",
+    "name": "CaptionForge: Video Captions",
+    "packageName": "com.sovereigndevelopers.captionforge",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Video Captions — live on Google Play from Sovereign Developers.",
+    "description": "Video Captions — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.captionforge.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.captionforge",
+    "tags": [
+      "Video Captions",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.captionforge.webp"
+  },
+  {
+    "id": "castle-bloom",
+    "name": "Castle Bloom: Garden Merge",
+    "packageName": "com.sovereigndevelopers.castlebloom",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Garden Merge — live on Google Play from Sovereign Developers.",
+    "description": "Garden Merge — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.castlebloom.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.castlebloom",
+    "tags": [
+      "Garden Merge",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.castlebloom.webp"
+  },
+  {
+    "id": "chess-tactics-dojo",
+    "name": "Chess Tactics Dojo",
+    "packageName": "com.sovereigndevelopers.chesstacticsdojo",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Chess Tactics Dojo — live on Google Play from Sovereign Developers.",
+    "description": "Chess Tactics Dojo — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.chesstacticsdojo.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.chesstacticsdojo",
+    "tags": [
+      "Chess Tactics Dojo",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.chesstacticsdojo.webp"
+  },
+  {
+    "id": "cipher",
+    "name": "Cipher: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.cipher",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.cipher.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.cipher",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.cipher.webp"
+  },
+  {
+    "id": "clipfinder",
+    "name": "ClipFinder: Video Markers",
+    "packageName": "com.sovereigndevelopers.clipfinder",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Video Markers — live on Google Play from Sovereign Developers.",
+    "description": "Video Markers — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.clipfinder.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.clipfinder",
+    "tags": [
+      "Video Markers",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.clipfinder.webp"
+  },
+  {
+    "id": "clipstack",
+    "name": "ClipStack: Clipboard Keeper",
+    "packageName": "com.sovereign.clipstack",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Clipboard Keeper — live on Google Play from Sovereign Developers.",
+    "description": "Clipboard Keeper — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.clipstack.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.clipstack",
+    "tags": [
+      "Clipboard Keeper",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.clipstack.webp"
+  },
+  {
+    "id": "command-codex",
+    "name": "Command Codex",
+    "packageName": "org.sovereigndevelopers.commandcodex",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Command Codex — live on Google Play from Sovereign Developers.",
+    "description": "Command Codex — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.commandcodex.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.commandcodex",
+    "tags": [
+      "Command Codex",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.commandcodex.webp"
+  },
+  {
+    "id": "cozy-fix-it",
+    "name": "Cozy Fix-It",
+    "packageName": "com.sovereigndevelopers.cozyfixit",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Cozy Fix-It — live on Google Play from Sovereign Developers.",
+    "description": "Cozy Fix-It — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.cozyfixit.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.cozyfixit",
+    "tags": [
+      "Cozy Fix-It",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.cozyfixit.webp"
+  },
+  {
+    "id": "crossword-harbor",
+    "name": "Crossword Harbor",
+    "packageName": "com.sovereigndevelopers.crosswordharbor",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Crossword Harbor — live on Google Play from Sovereign Developers.",
+    "description": "Crossword Harbor — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.crosswordharbor.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.crosswordharbor",
+    "tags": [
+      "Crossword Harbor",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.crosswordharbor.webp"
+  },
+  {
+    "id": "daycount",
+    "name": "DayCount: Countdown Calendar",
+    "packageName": "com.sovereign.daycount",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Countdown Calendar — live on Google Play from Sovereign Developers.",
+    "description": "Countdown Calendar — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.daycount.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.daycount",
+    "tags": [
+      "Countdown Calendar",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.daycount.webp"
+  },
+  {
+    "id": "dealflow",
+    "name": "DealFlow: Brand Deal Tracker",
+    "packageName": "com.sovereigndevelopers.dealflow",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Brand Deal Tracker — live on Google Play from Sovereign Developers.",
+    "description": "Brand Deal Tracker — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.dealflow.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dealflow",
+    "tags": [
+      "Brand Deal Tracker",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.dealflow.webp"
+  },
+  {
+    "id": "dice-manor",
+    "name": "Dice Manor",
+    "packageName": "com.sovereigndevelopers.dicemanor",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Dice Manor — live on Google Play from Sovereign Developers.",
+    "description": "Dice Manor — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.dicemanor.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dicemanor",
+    "tags": [
+      "Dice Manor",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.dicemanor.webp"
+  },
+  {
+    "id": "doclens",
+    "name": "DocLens: PDF Scanner",
+    "packageName": "com.sovereign.doclens",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "PDF Scanner — live on Google Play from Sovereign Developers.",
+    "description": "PDF Scanner — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.doclens.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.doclens",
+    "tags": [
+      "PDF Scanner",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.doclens.webp"
+  },
+  {
+    "id": "domino-drop",
+    "name": "Domino Drop: Chain Puzzles",
+    "packageName": "com.sovereigndevelopers.dominodrop",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Chain Puzzles — live on Google Play from Sovereign Developers.",
+    "description": "Chain Puzzles — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.dominodrop.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dominodrop",
+    "tags": [
+      "Chain Puzzles",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.dominodrop.webp"
+  },
+  {
+    "id": "domino-royale",
+    "name": "Domino Royale",
+    "packageName": "com.sovereigndevelopers.dominoroyale",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Domino Royale — live on Google Play from Sovereign Developers.",
+    "description": "Domino Royale — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.dominoroyale.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dominoroyale",
+    "tags": [
+      "Domino Royale",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.dominoroyale.webp"
+  },
+  {
+    "id": "dream",
+    "name": "Dream: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.dream",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.dream.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.dream",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.dream.webp"
+  },
+  {
+    "id": "fishing-frenzy-idle",
+    "name": "Fishing Frenzy Idle",
+    "packageName": "com.sovereigndevelopers.fishingfrenzyidle",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Fishing Frenzy Idle — live on Google Play from Sovereign Developers.",
+    "description": "Fishing Frenzy Idle — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.fishingfrenzyidle.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.fishingfrenzyidle",
+    "tags": [
+      "Fishing Frenzy Idle",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.fishingfrenzyidle.webp"
+  },
+  {
+    "id": "focus-garden",
+    "name": "Focus Garden",
+    "packageName": "com.sovereigndevelopers.focusgarden",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Focus Garden — live on Google Play from Sovereign Developers.",
+    "description": "Focus Garden — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.focusgarden.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.focusgarden",
+    "tags": [
+      "Focus Garden",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.focusgarden.webp"
+  },
+  {
+    "id": "force",
+    "name": "Force: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.force",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.force.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.force",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.force.webp"
+  },
+  {
+    "id": "giftkeeper",
+    "name": "GiftKeeper: Gift Idea Tracker",
+    "packageName": "com.sovereigndevelopers.giftkeeper",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Gift Idea Tracker — live on Google Play from Sovereign Developers.",
+    "description": "Gift Idea Tracker — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.giftkeeper.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.giftkeeper",
+    "tags": [
+      "Gift Idea Tracker",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.giftkeeper.webp"
+  },
+  {
+    "id": "gobble-city",
+    "name": "Gobble City: Hole Run",
+    "packageName": "com.sovereigndevelopers.gobblecity",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Hole Run — live on Google Play from Sovereign Developers.",
+    "description": "Hole Run — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.gobblecity.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.gobblecity",
+    "tags": [
+      "Hole Run",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.gobblecity.webp"
+  },
+  {
+    "id": "goose",
+    "name": "Goose: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.goose",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.goose.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.goose",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.goose.webp"
+  },
+  {
+    "id": "guestlist",
+    "name": "GuestList: Podcast Pipeline",
+    "packageName": "com.sovereigndevelopers.guestlist",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Podcast Pipeline — live on Google Play from Sovereign Developers.",
+    "description": "Podcast Pipeline — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.guestlist.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.guestlist",
+    "tags": [
+      "Podcast Pipeline",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.guestlist.webp"
+  },
+  {
+    "id": "headcount",
+    "name": "Headcount: Workshop Sign-Ups",
+    "packageName": "com.sovereigndevelopers.headcount",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Workshop Sign-Ups — live on Google Play from Sovereign Developers.",
+    "description": "Workshop Sign-Ups — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.headcount.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.headcount",
+    "tags": [
+      "Workshop Sign-Ups",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.headcount.webp"
+  },
+  {
+    "id": "hive-queens-logic-puzzle",
+    "name": "Hive Queens Logic Puzzle",
+    "packageName": "com.sovereigndevelopers.hivequeens",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Hive Queens Logic Puzzle — live on Google Play from Sovereign Developers.",
+    "description": "Hive Queens Logic Puzzle — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.hivequeens.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hivequeens",
+    "tags": [
+      "Hive Queens Logic Puzzle",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.hivequeens.webp"
+  },
+  {
+    "id": "hookboard",
+    "name": "HookBoard: Video Hook Library",
+    "packageName": "com.sovereigndevelopers.hookboard",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Video Hook Library — live on Google Play from Sovereign Developers.",
+    "description": "Video Hook Library — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.hookboard.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.hookboard",
+    "tags": [
+      "Video Hook Library",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.hookboard.webp"
+  },
+  {
+    "id": "hydroday",
+    "name": "HydroDay: Water Tracker",
+    "packageName": "com.sovereign.hydroday",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Water Tracker — live on Google Play from Sovereign Developers.",
+    "description": "Water Tracker — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.hydroday.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.hydroday",
+    "tags": [
+      "Water Tracker",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.hydroday.webp"
+  },
+  {
+    "id": "invoiceink",
+    "name": "InvoiceInk: Simple Invoices",
+    "packageName": "com.sovereigndevelopers.invoiceink",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Simple Invoices — live on Google Play from Sovereign Developers.",
+    "description": "Simple Invoices — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.invoiceink.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.invoiceink",
+    "tags": [
+      "Simple Invoices",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.invoiceink.webp"
+  },
+  {
+    "id": "linknest",
+    "name": "LinkNest: Saved Link Finder",
+    "packageName": "com.sovereign.linknest",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Saved Link Finder — live on Google Play from Sovereign Developers.",
+    "description": "Saved Link Finder — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.linknest.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.linknest",
+    "tags": [
+      "Saved Link Finder",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.linknest.webp"
+  },
+  {
+    "id": "lock-it-in",
+    "name": "Lock It In: Group Hangouts",
+    "packageName": "com.sovereigndevelopers.lockitin",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Group Hangouts — live on Google Play from Sovereign Developers.",
+    "description": "Group Hangouts — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.lockitin.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.lockitin",
+    "tags": [
+      "Group Hangouts",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.lockitin.webp"
+  },
+  {
+    "id": "lucky-one",
+    "name": "Lucky One: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.luckyone",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.luckyone.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.luckyone",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.luckyone.webp"
+  },
+  {
+    "id": "ludo-legends",
+    "name": "Ludo Legends: Dice Race",
+    "packageName": "com.sovereigndevelopers.ludolegends",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Dice Race — live on Google Play from Sovereign Developers.",
+    "description": "Dice Race — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.ludolegends.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ludolegends",
+    "tags": [
+      "Dice Race",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.ludolegends.webp"
+  },
+  {
+    "id": "marvel",
+    "name": "Marvel: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.marvel",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.marvel.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.marvel",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.marvel.webp"
+  },
+  {
+    "id": "mazemint",
+    "name": "MazeMint: Daily Maze Puzzles",
+    "packageName": "com.sovereigndevelopers.mazemint",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Daily Maze Puzzles — live on Google Play from Sovereign Developers.",
+    "description": "Daily Maze Puzzles — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.mazemint.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mazemint",
+    "tags": [
+      "Daily Maze Puzzles",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.mazemint.webp"
+  },
+  {
+    "id": "moodpath",
+    "name": "MoodPath: Daily Mood Journal",
+    "packageName": "com.sovereign.moodpath",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Daily Mood Journal — live on Google Play from Sovereign Developers.",
+    "description": "Daily Mood Journal — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.moodpath.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.moodpath",
+    "tags": [
+      "Daily Mood Journal",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.moodpath.webp"
+  },
+  {
+    "id": "movecrate",
+    "name": "MoveCrate: Moving Box Log",
+    "packageName": "com.sovereign.movecrate",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Moving Box Log — live on Google Play from Sovereign Developers.",
+    "description": "Moving Box Log — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.movecrate.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.movecrate",
+    "tags": [
+      "Moving Box Log",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.movecrate.webp"
+  },
+  {
+    "id": "next-chapter",
+    "name": "Next Chapter: Book Club Kit",
+    "packageName": "com.sovereigndevelopers.nextchapter",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Book Club Kit — live on Google Play from Sovereign Developers.",
+    "description": "Book Club Kit — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.nextchapter.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.nextchapter",
+    "tags": [
+      "Book Club Kit",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.nextchapter.webp"
+  },
+  {
+    "id": "numbernest",
+    "name": "NumberNest: 2048 Puzzle",
+    "packageName": "com.sovereigndevelopers.numbernest",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "2048 Puzzle — live on Google Play from Sovereign Developers.",
+    "description": "2048 Puzzle — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.numbernest.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.numbernest",
+    "tags": [
+      "2048 Puzzle",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.numbernest.webp"
+  },
+  {
+    "id": "one",
+    "name": "One: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.one",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.one.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.one",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.one.webp"
+  },
+  {
+    "id": "pantry-pilot",
+    "name": "Pantry Pilot",
+    "packageName": "com.sovereigndevelopers.pantrypilot",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Pantry Pilot — live on Google Play from Sovereign Developers.",
+    "description": "Pantry Pilot — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.pantrypilot.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.pantrypilot",
+    "tags": [
+      "Pantry Pilot",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.pantrypilot.webp"
+  },
+  {
+    "id": "petplanner",
+    "name": "PetPlanner: Pet Care Schedule",
+    "packageName": "com.sovereign.petplanner",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Pet Care Schedule — live on Google Play from Sovereign Developers.",
+    "description": "Pet Care Schedule — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.petplanner.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.petplanner",
+    "tags": [
+      "Pet Care Schedule",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.petplanner.webp"
+  },
+  {
+    "id": "pinball-vault",
+    "name": "Pinball Vault",
+    "packageName": "com.sovereigndevelopers.pinballvault",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Pinball Vault — live on Google Play from Sovereign Developers.",
+    "description": "Pinball Vault — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.pinballvault.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.pinballvault",
+    "tags": [
+      "Pinball Vault",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.pinballvault.webp"
+  },
+  {
+    "id": "pizza-rush",
+    "name": "Pizza Rush: Pizza Tycoon",
+    "packageName": "com.sovereigndevelopers.pizzarush",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Pizza Tycoon — live on Google Play from Sovereign Developers.",
+    "description": "Pizza Tycoon — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.pizzarush.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.pizzarush",
+    "tags": [
+      "Pizza Tycoon",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.pizzarush.webp"
+  },
+  {
+    "id": "postqueue",
+    "name": "PostQueue: Content Planner",
+    "packageName": "com.sovereigndevelopers.postqueue",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Content Planner — live on Google Play from Sovereign Developers.",
+    "description": "Content Planner — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.postqueue.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.postqueue",
+    "tags": [
+      "Content Planner",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.postqueue.webp"
+  },
+  {
+    "id": "promptlens",
+    "name": "PromptLens: Teleprompter",
+    "packageName": "com.sovereigndevelopers.promptlens",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Teleprompter — live on Google Play from Sovereign Developers.",
+    "description": "Teleprompter — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.promptlens.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.promptlens",
+    "tags": [
+      "Teleprompter",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.promptlens.webp"
+  },
+  {
+    "id": "qrcard",
+    "name": "QRCard: Digital Business Card",
+    "packageName": "com.sovereigndevelopers.qrcard",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Digital Business Card — live on Google Play from Sovereign Developers.",
+    "description": "Digital Business Card — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.qrcard.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.qrcard",
+    "tags": [
+      "Digital Business Card",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.qrcard.webp"
+  },
+  {
+    "id": "rainwindow",
+    "name": "RainWindow: Rain Alerts",
+    "packageName": "com.sovereign.rainwindow",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Rain Alerts — live on Google Play from Sovereign Developers.",
+    "description": "Rain Alerts — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.rainwindow.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.rainwindow",
+    "tags": [
+      "Rain Alerts",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.rainwindow.webp"
+  },
+  {
+    "id": "renewal-radar",
+    "name": "Renewal Radar: Sub Tracker",
+    "packageName": "com.sovereign.renewalradar",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Sub Tracker — live on Google Play from Sovereign Developers.",
+    "description": "Sub Tracker — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.renewalradar.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.renewalradar",
+    "tags": [
+      "Sub Tracker",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.renewalradar.webp"
+  },
+  {
+    "id": "riddle-riot",
+    "name": "Riddle Riot: Trick Puzzles",
+    "packageName": "com.sovereigndevelopers.riddleriot",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Trick Puzzles — live on Google Play from Sovereign Developers.",
+    "description": "Trick Puzzles — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.riddleriot.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.riddleriot",
+    "tags": [
+      "Trick Puzzles",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.riddleriot.webp"
+  },
+  {
+    "id": "riff-duel",
+    "name": "Riff Duel: Stage Showdown",
+    "packageName": "com.sovereigndevelopers.riffduelarena",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Stage Showdown — live on Google Play from Sovereign Developers.",
+    "description": "Stage Showdown — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.riffduelarena.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.riffduelarena",
+    "tags": [
+      "Stage Showdown",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.riffduelarena.webp"
+  },
+  {
+    "id": "ringrotate",
+    "name": "RingRotate: Ring Puzzle",
+    "packageName": "com.sovereigndevelopers.ringrotate",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Ring Puzzle — live on Google Play from Sovereign Developers.",
+    "description": "Ring Puzzle — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.ringrotate.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ringrotate",
+    "tags": [
+      "Ring Puzzle",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.ringrotate.webp"
+  },
+  {
+    "id": "roomsketch",
+    "name": "RoomSketch: Room Planner",
+    "packageName": "com.sovereign.roomsketch",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Room Planner — live on Google Play from Sovereign Developers.",
+    "description": "Room Planner — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.roomsketch.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.roomsketch",
+    "tags": [
+      "Room Planner",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.roomsketch.webp"
+  },
+  {
+    "id": "runway-glam",
+    "name": "Runway Glam: Style Studio",
+    "packageName": "com.sovereigndevelopers.runwayglam",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Style Studio — live on Google Play from Sovereign Developers.",
+    "description": "Style Studio — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.runwayglam.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.runwayglam",
+    "tags": [
+      "Style Studio",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.runwayglam.webp"
+  },
+  {
+    "id": "sandsmith",
+    "name": "Sandsmith: Sand Bridge Puzzle",
+    "packageName": "com.sovereigndevelopers.sandsmith",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Sand Bridge Puzzle — live on Google Play from Sovereign Developers.",
+    "description": "Sand Bridge Puzzle — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.sandsmith.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.sandsmith",
+    "tags": [
+      "Sand Bridge Puzzle",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.sandsmith.webp"
+  },
+  {
+    "id": "scrollcast",
+    "name": "ScrollCast: Teleprompter",
+    "packageName": "com.sovereigndevelopers.scrollcast",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Teleprompter — live on Google Play from Sovereign Developers.",
+    "description": "Teleprompter — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.scrollcast.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.scrollcast",
+    "tags": [
+      "Teleprompter",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.scrollcast.webp"
+  },
+  {
+    "id": "shiftsync",
+    "name": "ShiftSync: Shift Planner",
+    "packageName": "com.sovereign.shiftsync",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Shift Planner — live on Google Play from Sovereign Developers.",
+    "description": "Shift Planner — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.shiftsync.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.shiftsync",
+    "tags": [
+      "Shift Planner",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.shiftsync.webp"
+  },
+  {
+    "id": "shotsort",
+    "name": "ShotSort: Screenshot Vault",
+    "packageName": "com.sovereign.shotsort",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Screenshot Vault — live on Google Play from Sovereign Developers.",
+    "description": "Screenshot Vault — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.shotsort.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.shotsort",
+    "tags": [
+      "Screenshot Vault",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.shotsort.webp"
+  },
+  {
+    "id": "skyhop",
+    "name": "SkyHop: Platform Hopper",
+    "packageName": "com.sovereigndevelopers.skyhop",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Platform Hopper — live on Google Play from Sovereign Developers.",
+    "description": "Platform Hopper — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.skyhop.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.skyhop",
+    "tags": [
+      "Platform Hopper",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.skyhop.webp"
+  },
+  {
+    "id": "speakerclean",
+    "name": "SpeakerClean: Water Eject",
+    "packageName": "com.sovereign.speakerclean",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Water Eject — live on Google Play from Sovereign Developers.",
+    "description": "Water Eject — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.speakerclean.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.speakerclean",
+    "tags": [
+      "Water Eject",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.speakerclean.webp"
+  },
+  {
+    "id": "splitfair-bill-splitter",
+    "name": "SplitFair Bill Splitter",
+    "packageName": "com.sovereigndevelopers.splitfair",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "SplitFair Bill Splitter — live on Google Play from Sovereign Developers.",
+    "description": "SplitFair Bill Splitter — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.splitfair.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.splitfair",
+    "tags": [
+      "SplitFair Bill Splitter",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.splitfair.webp"
+  },
+  {
+    "id": "streamplan",
+    "name": "StreamPlan: Run of Show",
+    "packageName": "com.sovereigndevelopers.streamplan",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Run of Show — live on Google Play from Sovereign Developers.",
+    "description": "Run of Show — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.streamplan.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.streamplan",
+    "tags": [
+      "Run of Show",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.streamplan.webp"
+  },
+  {
+    "id": "studydeck",
+    "name": "StudyDeck: Flashcard Maker",
+    "packageName": "com.sovereign.studydeck",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Flashcard Maker — live on Google Play from Sovereign Developers.",
+    "description": "Flashcard Maker — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.studydeck.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.studydeck",
+    "tags": [
+      "Flashcard Maker",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.studydeck.webp"
+  },
+  {
+    "id": "sudoku-sanctuary",
+    "name": "Sudoku Sanctuary",
+    "packageName": "com.sovereigndevelopers.sudokusanctuary",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Sudoku Sanctuary — live on Google Play from Sovereign Developers.",
+    "description": "Sudoku Sanctuary — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.sudokusanctuary.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.sudokusanctuary",
+    "tags": [
+      "Sudoku Sanctuary",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.sudokusanctuary.webp"
+  },
+  {
+    "id": "sweet-treats",
+    "name": "Sweet Treats: Match 3",
+    "packageName": "com.sovereigndevelopers.mergemarket",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Match 3 — live on Google Play from Sovereign Developers.",
+    "description": "Match 3 — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.mergemarket.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mergemarket",
+    "tags": [
+      "Match 3",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.mergemarket.webp"
+  },
+  {
+    "id": "thumblab",
+    "name": "ThumbLab: Thumbnail Tester",
+    "packageName": "com.sovereigndevelopers.thumblab",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Thumbnail Tester — live on Google Play from Sovereign Developers.",
+    "description": "Thumbnail Tester — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.thumblab.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.thumblab",
+    "tags": [
+      "Thumbnail Tester",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.thumblab.webp"
+  },
+  {
+    "id": "titan-golden",
+    "name": "Titan Golden: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.titangolden",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.titangolden.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.titangolden",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.titangolden.webp"
+  },
+  {
+    "id": "titan-three",
+    "name": "Titan Three: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.titanthree",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.titanthree.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.titanthree",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.titanthree.webp"
+  },
+  {
+    "id": "tower-siege-idle",
+    "name": "Tower Siege Idle",
+    "packageName": "com.sovereigndevelopers.towersiegeidle",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Tower Siege Idle — live on Google Play from Sovereign Developers.",
+    "description": "Tower Siege Idle — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.towersiegeidle.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.towersiegeidle",
+    "tags": [
+      "Tower Siege Idle",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.towersiegeidle.webp"
+  },
+  {
+    "id": "trailmark",
+    "name": "TrailMark: Offline Trails",
+    "packageName": "com.sovereign.trailmark",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Offline Trails — live on Google Play from Sovereign Developers.",
+    "description": "Offline Trails — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.trailmark.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.trailmark",
+    "tags": [
+      "Offline Trails",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.trailmark.webp"
+  },
+  {
+    "id": "turf-claim",
+    "name": "Turf Claim: Paper Trails",
+    "packageName": "com.sovereigndevelopers.turfclaim",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Paper Trails — live on Google Play from Sovereign Developers.",
+    "description": "Paper Trails — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.turfclaim.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.turfclaim",
+    "tags": [
+      "Paper Trails",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.turfclaim.webp"
+  },
+  {
+    "id": "vector",
+    "name": "Vector: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.vector",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.vector.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.vector",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.vector.webp"
+  },
+  {
+    "id": "vesper",
+    "name": "Vesper: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.vesper",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.vesper.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.vesper",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.vesper.webp"
+  },
+  {
+    "id": "voicepost",
+    "name": "VoicePost: Solo Narration",
+    "packageName": "com.sovereigndevelopers.voicepost",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Solo Narration — live on Google Play from Sovereign Developers.",
+    "description": "Solo Narration — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.voicepost.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.voicepost",
+    "tags": [
+      "Solo Narration",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.voicepost.webp"
+  },
+  {
+    "id": "warranty-watch",
+    "name": "Warranty Watch: Expiry Log",
+    "packageName": "com.sovereign.warrantywatch",
+    "category": "Productivity & Tools",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Expiry Log — live on Google Play from Sovereign Developers.",
+    "description": "Expiry Log — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.warrantywatch.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.warrantywatch",
+    "tags": [
+      "Expiry Log",
+      "Productivity & Tools"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.warrantywatch.webp"
+  },
+  {
+    "id": "yang",
+    "name": "Yang: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.yang",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.yang.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.yang",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.yang.webp"
+  },
+  {
+    "id": "yarnstash",
+    "name": "YarnStash: Crochet Tracker",
+    "packageName": "com.sovereign.yarnstash",
+    "category": "Family & Lifestyle",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Crochet Tracker — live on Google Play from Sovereign Developers.",
+    "description": "Crochet Tracker — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereign.yarnstash.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereign.yarnstash",
+    "tags": [
+      "Crochet Tracker",
+      "Family & Lifestyle"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereign.yarnstash.webp"
+  },
+  {
+    "id": "yen",
+    "name": "Yen: Agent Workspace",
+    "packageName": "org.sovereigndevelopers.yen",
+    "category": "AI & Social",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "description": "Agent Workspace — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/org.sovereigndevelopers.yen.png",
+    "playLink": "https://play.google.com/store/apps/details?id=org.sovereigndevelopers.yen",
+    "tags": [
+      "Agent Workspace",
+      "AI & Social"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/org.sovereigndevelopers.yen.webp"
+  },
+  {
+    "id": "zombie-lane-defense",
+    "name": "Zombie Lane Defense",
+    "packageName": "com.sovereigndevelopers.zombielanedefense",
+    "category": "Games & Puzzles",
+    "badge": "LIVE ON GOOGLE PLAY",
+    "badgeColor": "#00e5c0",
+    "subtitle": "Zombie Lane Defense — live on Google Play from Sovereign Developers.",
+    "description": "Zombie Lane Defense — live on Google Play from Sovereign Developers.",
+    "icon": "/apps/icons/com.sovereigndevelopers.zombielanedefense.png",
+    "playLink": "https://play.google.com/store/apps/details?id=com.sovereigndevelopers.zombielanedefense",
+    "tags": [
+      "Zombie Lane Defense",
+      "Games & Puzzles"
+    ],
+    "featured": false,
+    "thumb": "/apps/icons/thumbs/com.sovereigndevelopers.zombielanedefense.webp"
   }
 ]
