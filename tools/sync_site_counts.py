@@ -27,9 +27,11 @@ WHAT IT DOES (stdlib only, runs anywhere, NO credential needed):
      when a fresher Console read exists, update that one small file).
   5. Regenerates index.html (tools/build_index.py) and the app pages,
      sitemap, llms.txt and feed.xml (tools/build_pages.py).
-  6. With --publish: commits the changed files locally and pushes them to
-     GitHub main through the Git Data API (ghj helper), verifying the API
-     tree hash against the local commit tree before moving the ref.
+  6. With --publish: pushes the change set (computed against the last
+     published tree, kept in refs/site-sync/published) onto the CURRENT
+     GitHub main through the Git Data API (ghj helper) — unrelated paths
+     from other lanes' commits are preserved — verifying every changed
+     file's blob SHA inside the new tree before moving the ref.
      Without --publish it leaves the changes in the working tree.
 
 EXIT CODES: 0 = synced (changed or already current), 2 = probe anomaly

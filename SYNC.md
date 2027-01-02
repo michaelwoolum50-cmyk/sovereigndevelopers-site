@@ -26,9 +26,12 @@ once on Dec 28, 2026 and never re-run. The homepage kept showing
    republishes it.
 4. Regenerates `index.html` (`tools/build_index.py`) and the app pages,
    sitemap, llms.txt and feed.xml (`tools/build_pages.py`).
-5. With `--publish`: commits the changed files and pushes to GitHub main
-   via the Git Data API (ghj), verifying the API tree hash against the
-   local commit before moving the ref.
+5. With `--publish`: pushes the change set (computed against the last
+   published tree, tracked in `refs/site-sync/published`) onto the current
+   GitHub main via the Git Data API (ghj), preserving unrelated paths from
+   other lanes' commits (the SEO regenerator also lands on main), and
+   verifying every changed file's blob SHA in the new tree before moving
+   the ref.
 
 **Cadence:** the scheduled job `site-fleet-sync-daily` (app-pipeline goal)
 runs it with `--publish` every morning ~06:15 America/New_York and verifies
