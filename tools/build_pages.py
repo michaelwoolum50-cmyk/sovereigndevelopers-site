@@ -163,7 +163,7 @@ p,h1{{overflow-wrap:anywhere}}
 <section><h2>About {name}</h2><p>{description}</p></section>
 {tags_block}
 <section><h2>Details</h2>
-<p>Category: {category}<br>Platforms: Android (Live on Google Play) &middot; iOS (Apple &mdash; Coming Soon)<br>Developer: {brand} (DiGiTalSoul)</p></section>
+<p>Category: {category}<br>Platforms: Android ({platform_state}) &middot; iOS (Apple &mdash; Coming Soon)<br>Developer: {brand} (DiGiTalSoul)</p></section>
 {community_block}
 {related_block}
 </main>
@@ -242,6 +242,7 @@ def build_app_page(app, all_apps):
   return s, PAGE.format(
       title=E(title), meta_desc=E(meta_desc), url=url, brand=BRAND,
       robots="index,follow" if live else "noindex,follow",
+      platform_state="Live on Google Play" if live else "In Review on Google Play",
       og_title=E(f"{name} — {subtitle}" if subtitle else name),
       image=E(image), icon=E(icon), name=E(name), subtitle=E(subtitle),
       jsonld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"),
