@@ -101,30 +101,44 @@ def ghj(method, path, body=None):
     return json.loads(out.stdout) if out.stdout.strip() else {}
 
 
-def publish(date_label, live_n, pend_n):
+def publish(date_label, live_n, pend_n, changed):
+    """Push `changed` (paths, working-tree state) onto the CURRENT remote main.
+
+    Divergence-tolerant by design: another lane (e.g. the SEO regenerator)
+    may land commits on main between syncs, and this clone's local commits
+    are siblings of the API commits, not ancestors. So the delta is applied
+    onto whatever tree remote main has NOW (unrelated paths are preserved),
+    and verification is per-file: every changed path's blob SHA in the new
+    tree must equal the blob SHA of the bytes uploaded.
+    """
     import base64
     ref = ghj("GET", f"{REPO_API}/git/ref/heads/main")
     base = ref["object"]["sha"]
-    head = git("rev-parse", "HEAD")
-    names = git("diff", "--name-only", base, head).split("\n")
-    names = [n for n in names if n]
-    if not names:
-        print("PUBLISH: local HEAD already equals remote main; nothing to push")
-        return
     base_tree = ghj("GET", f"{REPO_API}/git/commits/{base}")["tree"]["sha"]
     entries = []
-    for i, path in enumerate(names, 1):
-        raw = subprocess.run(["git", "-C", str(ROOT), "cat-file", "blob", f"{head}:{path}"],
-                             capture_output=True, check=True).stdout
+    blob_sha = {}
+    for i, path in enumerate(changed, 1):
+        f = ROOT / path
+        if not f.exists():
+            entries.append({"path": path, "mode": "100644", "type": "blob", "sha": None})
+            continue
         blob = ghj("POST", f"{REPO_API}/git/blobs",
-                   {"content": base64.b64encode(raw).decode(), "encoding": "base64"})
+                   {"content": base64.b64encode(f.read_bytes()).decode(),
+                    "encoding": "base64"})
+        blob_sha[path] = blob["sha"]
         entries.append({"path": path, "mode": "100644", "type": "blob", "sha": blob["sha"]})
         if i % 25 == 0:
-            print(f"  blobs {i}/{len(names)}")
+            print(f"  blobs {i}/{len(changed)}")
     new_tree = ghj("POST", f"{REPO_API}/git/trees", {"base_tree": base_tree, "tree": entries})
-    local_tree = git("rev-parse", f"{head}^{{tree}}")
-    if new_tree["sha"] != local_tree:
-        raise RuntimeError(f"TREE MISMATCH api={new_tree['sha']} local={local_tree} — ref NOT moved")
+    listing = ghj("GET", f"{REPO_API}/git/trees/{new_tree['sha']}?recursive=1")
+    if listing.get("truncated"):
+        raise RuntimeError("tree listing truncated — cannot verify; ref NOT moved")
+    by_path = {t["path"]: t["sha"] for t in listing["tree"] if t["type"] == "blob"}
+    bad = [p for p, s in blob_sha.items() if by_path.get(p) != s]
+    leaked = [p for p in changed if p not in blob_sha and p in by_path]
+    if bad or leaked:
+        raise RuntimeError(f"tree verification failed: mismatched={bad} "
+                           f"should-be-deleted-but-present={leaked} — ref NOT moved")
     msg = (f"Site sync {date_label}: {live_n} live / {pend_n} in review on Google Play "
            f"(public store probe verified; counts + badges + pages regenerated)")
     commit = ghj("POST", f"{REPO_API}/git/commits",
@@ -132,7 +146,7 @@ def publish(date_label, live_n, pend_n):
     ghj("PATCH", f"{REPO_API}/git/refs/heads/main", {"sha": commit["sha"]})
     ref2 = ghj("GET", f"{REPO_API}/git/ref/heads/main")
     assert ref2["object"]["sha"] == commit["sha"], "ref verification failed"
-    print(f"PUBLISHED commit {commit['sha']} ({len(names)} files)")
+    print(f"PUBLISHED commit {commit['sha']} ({len(changed)} files onto {base[:10]})")
 
 
 def main():
@@ -179,10 +193,33 @@ def main():
         a["badge"], a["badgeColor"] = (LIVE_BADGE, LIVE_COLOR) if is_live \
             else (REVIEW_BADGE, REVIEW_COLOR)
         changed_badges.append(a["id"])
+    # 1b) boilerplate copy: apps whose subtitle AND description are both the
+    # exact boilerplate "<Name> — live on Google Play from Sovereign
+    # Developers." carry a state claim in their copy. Swap ONLY that exact
+    # boilerplate's state phrase to match the probe (reversible both ways);
+    # hand-written subtitles/descriptions are editorial copy, never touched.
+    import re
+    boiler = re.compile(r"^(.*) — (live|in review) on Google Play from "
+                        r"Sovereign Developers\.$")
+    changed_copy = []
+    for a in apps:
+        sub, desc = a.get("subtitle") or "", a.get("description") or ""
+        if sub != desc:
+            continue
+        m = boiler.match(sub)
+        if not m:
+            continue
+        want = "live" if a["packageName"] in live_set else "in review"
+        if m.group(2) != want:
+            fixed = f"{m.group(1)} — {want} on Google Play from Sovereign Developers."
+            a["subtitle"] = a["description"] = fixed
+            changed_copy.append(a["id"])
     APPS_DATA.write_text(json.dumps(apps, indent=2, ensure_ascii=False) + "\n",
                          encoding="utf-8", newline="\n")
     if changed_badges:
         print(f"BADGES: {len(changed_badges)} flipped -> {changed_badges}")
+    if changed_copy:
+        print(f"BOILERPLATE COPY: {len(changed_copy)} state-swapped -> {changed_copy}")
 
     # 2) counts.json
     cref = json.loads(CONSOLE_REF_PATH.read_text(encoding="utf-8"))
@@ -268,11 +305,23 @@ def main():
             print(f"ABORT: {script} failed")
             return 3
 
-    # 4) change set + optional publish (porcelain -z: no quoting/whitespace traps)
+    # 4) change set vs the LAST PUBLISHED tree (refs/site-sync/published).
+    # Local commits are siblings of the API commits, so HEAD is not a valid
+    # baseline; the ref is. It is seeded to HEAD on the first run in a clone
+    # (valid when every publish went through this script) and advanced to
+    # the published tree after every successful publish.
+    PUBLISHED_REF = "refs/site-sync/published"
+    has_ref = subprocess.run(
+        ["git", "-C", str(ROOT), "rev-parse", "-q", "--verify", PUBLISHED_REF],
+        capture_output=True, text=True).returncode == 0
+    if not has_ref:
+        git("update-ref", PUBLISHED_REF, "HEAD")
+        has_ref = True
+        print(f"SEEDED {PUBLISHED_REF} at HEAD (first sync run in this clone)")
     raw = subprocess.run(["git", "-C", str(ROOT), "status", "--porcelain", "-z"],
                          capture_output=True, text=True, check=True).stdout
     fields = raw.split("\0")
-    changed = []
+    untracked = []
     i = 0
     while i < len(fields):
         entry = fields[i]
@@ -282,10 +331,12 @@ def main():
         xy, path = entry[:2], entry[3:]
         if "R" in xy or "C" in xy:
             i += 1  # rename/copy: the next field is the source path
-        if "__pycache__" in path or path.endswith(".pyc"):
-            continue
-        if path not in NEVER_STAGE:
-            changed.append(path)
+        if xy == "??":
+            untracked.append(path)
+    tracked_delta = git("diff", "--name-only", PUBLISHED_REF).split("\n")
+    changed = sorted({p for p in tracked_delta + untracked
+                      if p and "__pycache__" not in p and not p.endswith(".pyc")
+                      and p not in NEVER_STAGE})
     if not changed:
         print("NO CHANGE: site already matches verified store state")
         return 0
@@ -294,14 +345,18 @@ def main():
         print("Working tree updated; re-run with --publish to commit + push.")
         return 0
     git("add", "--", *changed)
-    git("commit", "-m",
-        f"Site sync {date_label}: {len(live)} live / {len(pend)} in review "
-        f"(store-probe verified)")
+    staged = subprocess.run(["git", "-C", str(ROOT), "diff", "--cached", "--quiet"],
+                            capture_output=True).returncode != 0
+    if staged:
+        git("commit", "-m",
+            f"Site sync {date_label}: {len(live)} live / {len(pend)} in review "
+            f"(store-probe verified)")
     try:
-        publish(date_label, len(live), len(pend))
+        publish(date_label, len(live), len(pend), changed)
     except Exception as e:
         print(f"PUBLISH FAILED: {e}")
         return 3
+    git("update-ref", PUBLISHED_REF, "HEAD")
     return 0
 
 

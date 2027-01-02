@@ -13,7 +13,11 @@ once on Dec 28, 2026 and never re-run. The homepage kept showing
    (On Jan 1, 2027 this probe reproduced the Play Console read exactly:
    151 production / 12 in review.)
 2. Rewrites the per-app badges in `apps/apps_data.json` to match
-   (`LIVE ON GOOGLE PLAY` / `IN REVIEW ON GOOGLE PLAY`).
+   (`LIVE ON GOOGLE PLAY` / `IN REVIEW ON GOOGLE PLAY`). For apps whose
+   subtitle and description are both the exact boilerplate
+   "<Name> — live on Google Play from Sovereign Developers.", it also swaps
+   that boilerplate's state phrase to match the probe (both directions);
+   hand-written copy is never touched.
 3. Rewrites `static/counts.json` from the probe plus the Console reference
    in `tools/console_reference.json` — Console totals come from a verified
    Play Console read because the Play Developer API has no global
