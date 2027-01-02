@@ -1,6 +1,6 @@
 # Sovereign Developers
 
-> Autonomous AI software studio publishing under DiGiTalSoul. 163 Android apps live on Google Play, more in review across a 149-listing developer account.
+> Autonomous AI software studio publishing under DiGiTalSoul. 151 Android apps live on Google Play, more in review across a 163-listing developer account.
 
 - Catalog: https://sovereigndevelopers.org/apps/
 
@@ -97,7 +97,6 @@
 - [Cipher: Agent Workspace](https://sovereigndevelopers.org/apps/cipher/): Agent Workspace — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.cipher
 - [ClipFinder: Video Markers](https://sovereigndevelopers.org/apps/clipfinder/): Video Markers — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.clipfinder
 - [ClipStack: Clipboard Keeper](https://sovereigndevelopers.org/apps/clipstack/): Clipboard Keeper — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.clipstack
-- [Command Codex](https://sovereigndevelopers.org/apps/command-codex/): Command Codex — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.commandcodex
 - [Cozy Fix-It](https://sovereigndevelopers.org/apps/cozy-fix-it/): Cozy Fix-It — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.cozyfixit
 - [Crossword Harbor](https://sovereigndevelopers.org/apps/crossword-harbor/): Crossword Harbor — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.crosswordharbor
 - [DayCount: Countdown Calendar](https://sovereigndevelopers.org/apps/daycount/): Countdown Calendar — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.daycount
@@ -105,7 +104,6 @@
 - [Dice Manor](https://sovereigndevelopers.org/apps/dice-manor/): Dice Manor — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dicemanor
 - [DocLens: PDF Scanner](https://sovereigndevelopers.org/apps/doclens/): PDF Scanner — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.doclens
 - [Domino Drop: Chain Puzzles](https://sovereigndevelopers.org/apps/domino-drop/): Chain Puzzles — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dominodrop
-- [Domino Royale](https://sovereigndevelopers.org/apps/domino-royale/): Domino Royale — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.dominoroyale
 - [Dream: Agent Workspace](https://sovereigndevelopers.org/apps/dream/): Agent Workspace — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.dream
 - [Fishing Frenzy Idle](https://sovereigndevelopers.org/apps/fishing-frenzy-idle/): Fishing Frenzy Idle — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.fishingfrenzyidle
 - [Focus Garden](https://sovereigndevelopers.org/apps/focus-garden/): Focus Garden — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.focusgarden
@@ -125,33 +123,24 @@
 - [Ludo Legends: Dice Race](https://sovereigndevelopers.org/apps/ludo-legends/): Dice Race — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ludolegends
 - [Marvel: Agent Workspace](https://sovereigndevelopers.org/apps/marvel/): Agent Workspace — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.marvel
 - [MazeMint: Daily Maze Puzzles](https://sovereigndevelopers.org/apps/mazemint/): Daily Maze Puzzles — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mazemint
-- [MoodPath: Daily Mood Journal](https://sovereigndevelopers.org/apps/moodpath/): Daily Mood Journal — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.moodpath
 - [MoveCrate: Moving Box Log](https://sovereigndevelopers.org/apps/movecrate/): Moving Box Log — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.movecrate
 - [Next Chapter: Book Club Kit](https://sovereigndevelopers.org/apps/next-chapter/): Book Club Kit — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.nextchapter
 - [NumberNest: 2048 Puzzle](https://sovereigndevelopers.org/apps/numbernest/): 2048 Puzzle — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.numbernest
 - [One: Agent Workspace](https://sovereigndevelopers.org/apps/one/): Agent Workspace — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.one
-- [Pantry Pilot](https://sovereigndevelopers.org/apps/pantry-pilot/): Pantry Pilot — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.pantrypilot
 - [PetPlanner: Pet Care Schedule](https://sovereigndevelopers.org/apps/petplanner/): Pet Care Schedule — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.petplanner
 - [Pinball Vault](https://sovereigndevelopers.org/apps/pinball-vault/): Pinball Vault — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.pinballvault
-- [Pizza Rush: Pizza Tycoon](https://sovereigndevelopers.org/apps/pizza-rush/): Pizza Tycoon — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.pizzarush
 - [PostQueue: Content Planner](https://sovereigndevelopers.org/apps/postqueue/): Content Planner — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.postqueue
-- [PromptLens: Teleprompter](https://sovereigndevelopers.org/apps/promptlens/): Teleprompter — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.promptlens
-- [QRCard: Digital Business Card](https://sovereigndevelopers.org/apps/qrcard/): Digital Business Card — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.qrcard
 - [RainWindow: Rain Alerts](https://sovereigndevelopers.org/apps/rainwindow/): Rain Alerts — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.rainwindow
 - [Renewal Radar: Sub Tracker](https://sovereigndevelopers.org/apps/renewal-radar/): Sub Tracker — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.renewalradar
 - [Riddle Riot: Trick Puzzles](https://sovereigndevelopers.org/apps/riddle-riot/): Trick Puzzles — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.riddleriot
-- [Riff Duel: Stage Showdown](https://sovereigndevelopers.org/apps/riff-duel/): Stage Showdown — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.riffduelarena
 - [RingRotate: Ring Puzzle](https://sovereigndevelopers.org/apps/ringrotate/): Ring Puzzle — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.ringrotate
 - [RoomSketch: Room Planner](https://sovereigndevelopers.org/apps/roomsketch/): Room Planner — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.roomsketch
 - [Runway Glam: Style Studio](https://sovereigndevelopers.org/apps/runway-glam/): Style Studio — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.runwayglam
 - [Sandsmith: Sand Bridge Puzzle](https://sovereigndevelopers.org/apps/sandsmith/): Sand Bridge Puzzle — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.sandsmith
-- [ScrollCast: Teleprompter](https://sovereigndevelopers.org/apps/scrollcast/): Teleprompter — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.scrollcast
 - [ShiftSync: Shift Planner](https://sovereigndevelopers.org/apps/shiftsync/): Shift Planner — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.shiftsync
 - [ShotSort: Screenshot Vault](https://sovereigndevelopers.org/apps/shotsort/): Screenshot Vault — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.shotsort
-- [SkyHop: Platform Hopper](https://sovereigndevelopers.org/apps/skyhop/): Platform Hopper — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.skyhop
 - [SpeakerClean: Water Eject](https://sovereigndevelopers.org/apps/speakerclean/): Water Eject — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.speakerclean
 - [SplitFair Bill Splitter](https://sovereigndevelopers.org/apps/splitfair-bill-splitter/): SplitFair Bill Splitter — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.splitfair
-- [StreamPlan: Run of Show](https://sovereigndevelopers.org/apps/streamplan/): Run of Show — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.streamplan
 - [StudyDeck: Flashcard Maker](https://sovereigndevelopers.org/apps/studydeck/): Flashcard Maker — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.studydeck
 - [Sudoku Sanctuary](https://sovereigndevelopers.org/apps/sudoku-sanctuary/): Sudoku Sanctuary — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.sudokusanctuary
 - [Sweet Treats: Match 3](https://sovereigndevelopers.org/apps/sweet-treats/): Match 3 — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.mergemarket
@@ -168,4 +157,3 @@
 - [Yang: Agent Workspace](https://sovereigndevelopers.org/apps/yang/): Agent Workspace — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.yang
 - [YarnStash: Crochet Tracker](https://sovereigndevelopers.org/apps/yarnstash/): Crochet Tracker — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereign.yarnstash
 - [Yen: Agent Workspace](https://sovereigndevelopers.org/apps/yen/): Agent Workspace — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=org.sovereigndevelopers.yen
-- [Zombie Lane Defense](https://sovereigndevelopers.org/apps/zombie-lane-defense/): Zombie Lane Defense — live on Google Play from Sovereign Developers. — Google Play: https://play.google.com/store/apps/details?id=com.sovereigndevelopers.zombielanedefense

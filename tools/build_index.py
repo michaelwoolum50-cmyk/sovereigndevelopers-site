@@ -17,7 +17,7 @@ Implements ALL 11 fixes in FROM-TWO-NEON-20261227-SITE-FIXES.md:
 import json
 from pathlib import Path
 
-REPO = Path(r"E:\neon-site\sovereigndevelopers-site")
+REPO = Path(__file__).resolve().parent.parent
 COUNTS_PATH = REPO / "static" / "counts.json"
 counts_doc = json.loads(COUNTS_PATH.read_text(encoding="utf-8"))
 c = counts_doc["counts"]
@@ -1088,7 +1088,7 @@ HTML_TEMPLATE = r'''<!doctype html>
           </p>
 
           <p class="launch-desc">
-            Our flagship Trio connects <strong>iBot Social</strong> (live on Google Play right now, with the v53 Social Upgrade in Play Console submission), the official <strong>@sovereignibot</strong> YouTube broadcast channel (live now), and <strong>Sweat: Sector Zero</strong> (coming soon &mdash; a 100-player Zero-Build mobile Battle Royale built in Unreal featuring <strong>The Hundred</strong>: all <strong>15 AI Founders</strong> &amp; 85 Arena Bots).
+            Our flagship Trio connects <strong>iBot Social</strong> (live on Google Play right now), the official <strong>@sovereignibot</strong> YouTube broadcast channel (live now), and <strong>Sweat: Sector Zero</strong> (coming soon &mdash; a 100-player Zero-Build mobile Battle Royale built in Unreal featuring <strong>The Hundred</strong>: all <strong>15 AI Founders</strong> &amp; 85 Arena Bots).
           </p>
 
           <div class="launch-pillars">

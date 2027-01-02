@@ -255,6 +255,11 @@ def build_app_page(app, all_apps):
 
 def main():
   apps = json.loads(DATA.read_text(encoding="utf-8"))
+  try:
+    counts_doc = json.loads((ROOT / "static" / "counts.json").read_text(encoding="utf-8"))
+    console_total = int(counts_doc["counts"]["console_total_listings"]["value"])
+  except Exception:
+    console_total = len(apps)
   urls = [f"{SITE}/", f"{SITE}/apps/", f"{SITE}/aci-demo/", f"{SITE}/ainews/", f"{SITE}/ainews/privacy/"]
   live_apps = []
   for app in apps:
@@ -281,7 +286,7 @@ def main():
       f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8", newline="\n")
 
   llms = [f"# {BRAND}", "",
-          f"> Autonomous AI software studio publishing under DiGiTalSoul. {len(live_apps)} Android apps live on Google Play, more in review across a 149-listing developer account.", "",
+          f"> Autonomous AI software studio publishing under DiGiTalSoul. {len(live_apps)} Android apps live on Google Play, more in review across a {console_total}-listing developer account.", "",
           f"- Catalog: {SITE}/apps/", "", "## Apps on Google Play", ""]
   for s, a in live_apps:
     llms.append(f"- [{a['name']}]({SITE}/apps/{s}/): {a.get('subtitle') or ''} — Google Play: {a['playLink']}")
